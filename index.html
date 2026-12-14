@@ -1,0 +1,1956 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Catalyst Desk | EOS 2026</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poiret+One&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=Inter:wght@400;500;600;700&amp;display=swap"><style>
+@font-face{font-family:'Poiret One Backup';font-style:normal;font-weight:400;font-display:swap;src:local('Poiret One'),local('PoiretOne-Regular'),url('https://cdn.jsdelivr.net/fontsource/fonts/poiret-one@latest/latin-400-normal.woff2') format('woff2')}
+
+:root{--bg:#FBF7F0;--surface:#FFFFFF;--ink:#1F2330;--ink-muted:#5B6170;--line:#E6DED2;--pink:#F25C8A;--pink-text:#B8325E;--blue:#1E4FA3;--teal:#2BB7B3;--teal-text:#0E7C7B;--gray:#8A8F98;--good:#2E8B57;--bad:#C0392B;--panel:var(--surface);--text:var(--ink);--muted:var(--ink-muted);--gold:var(--blue);--red:var(--bad);--mono:'IBM Plex Mono',ui-monospace,monospace;--display:'Poiret One','Poiret One Backup','Avenir Next Ultra Light','Avenir Next','Century Gothic',sans-serif;--body:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:160px;color-scheme:light}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--body)}a{color:var(--teal-text);text-underline-offset:3px}a:hover{color:var(--blue)}p{margin:10px 0;max-width:70ch}h1,h2{font-family:var(--display);font-weight:400;line-height:1.12;margin:10px 0 24px;letter-spacing:-.02em}h1{font-size:56px}h2{font-size:36px}h3{font-size:22px;line-height:1.3;font-weight:600;margin:0 0 16px}small,.muted,.footer-note{color:var(--ink-muted)}small,.footer-note{font-size:13px}.eyebrow,.tag{font:600 12px/1.5 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-muted)}.mono,.big,.quote strong,.proof b,td:not(:first-child),input[type=number],.barrow b{font-family:var(--mono);font-variant-numeric:tabular-nums}.big{font-size:32px;font-weight:600;line-height:1.25;letter-spacing:-.04em;margin:8px 0}.pos{color:#216E45}.neg{color:var(--bad)}.pending{color:#795124;font-size:13px;font-style:italic}.badge{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-size:12px;color:var(--ink-muted)}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.top{max-width:1120px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}.brand{font:26px/1.1 var(--display);white-space:nowrap;color:var(--blue)}.brand span{font-weight:400}.top .tag{margin-right:auto;font-size:11px}.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.top .actions{flex-wrap:nowrap}#nav{display:flex;gap:20px;overflow-x:auto;max-width:1120px;margin:auto;scrollbar-width:thin;align-items:center;padding:0 0 4px}#nav a{position:relative;display:flex;align-items:center;gap:5px;flex:0 0 auto;min-height:40px;padding:7px 0;color:var(--ink-muted);font-size:14px;font-weight:500;text-decoration:none;white-space:nowrap}#nav a span{font:12px var(--mono);color:var(--ink-muted)}#nav a.active,#nav a:hover{color:var(--teal-text)}#nav a.active:after{content:'';position:absolute;left:0;bottom:2px;width:28px;height:3px;border-radius:3px;background:var(--teal)}.layout{max-width:1120px;margin:auto;padding:36px 0 72px}main{min-width:0}
+button,input,textarea,select{font:inherit}button{cursor:pointer;min-height:40px;border:1.5px solid var(--blue);background:var(--surface);color:var(--blue);border-radius:999px;padding:8px 17px;font-size:13px;font-weight:600;transition:background .2s,color .2s}button:hover,button.primary{background:var(--blue);color:white}button.primary:hover{background:#143a7a}button:disabled{opacity:.5;cursor:not-allowed}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--teal-text);outline-offset:2px}input,textarea,select{width:100%;min-height:40px;background:var(--surface);color:var(--ink);border:1px solid #c8c0b4;border-radius:10px;padding:8px 12px;margin-top:5px}input[type=range]{accent-color:var(--teal-text);padding:0}label{display:block;font-size:13px;color:var(--ink-muted);font-weight:600}.inputs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.spaced{margin-top:24px}
+.hero{position:relative;overflow:hidden;padding:40px 44px 34px;border:1px solid var(--line);border-radius:28px;background:linear-gradient(180deg,#FDE4EC,#DDF4F3);margin:0 0 32px}.hero:before{content:'';position:absolute;top:104px;right:0;width:176px;height:38px;background:repeating-linear-gradient(to bottom,var(--pink) 0 2px,transparent 2px 9px);opacity:.65;border-radius:18px 0 0 18px;pointer-events:none}.hero>*{position:relative}.hero .topline{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid #d6c9ca;padding-bottom:12px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-muted)}.hero .eyebrow{margin-top:24px}.hero h1{max-width:75%;font-size:56px}.hero .hero-glow{color:var(--pink-text);text-shadow:0 0 9px #f25c8a45,0 0 22px #f25c8a35}.hero .grid.four{margin-top:30px;gap:20px;justify-items:center}.hero .card.porthole{width:160px;height:160px;border:3px solid var(--teal);border-radius:50%;padding:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:inset 0 2px 9px #1f23300d;background:#fff}.hero .card.porthole:nth-child(2){border-color:var(--gray)}.hero .card.porthole:nth-child(3){border-color:var(--pink)}.hero .card.porthole:nth-child(4){border-color:var(--blue)}.hero .porthole .big{font-size:24px;letter-spacing:-.07em}.hero .porthole small{font-size:12px;line-height:1.3}.hero .notice{margin-bottom:0;background:#ffffffa8}.hero .muted{font-size:15px}
+.section{position:relative;margin-top:96px;padding-top:36px;scroll-margin-top:120px;--section-accent:var(--pink)}.section:before,footer:before{content:'';position:absolute;top:0;left:50%;transform:translateX(-50%);width:160px;height:9px;background:repeating-linear-gradient(to bottom,var(--line) 0 1px,transparent 1px 4px);pointer-events:none}.section:nth-of-type(3n+2){--section-accent:var(--blue)}.section:nth-of-type(3n){--section-accent:var(--teal)}.section>.eyebrow:before{content:'';display:block;width:48px;height:6px;border-radius:6px;background:var(--section-accent);margin-bottom:16px}.section>h2{margin-bottom:28px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}.grid.four{grid-template-columns:repeat(4,minmax(0,1fr))}.card,.trade{min-width:0;border:1px solid var(--line);border-radius:18px;padding:28px;background:var(--surface);box-shadow:0 2px 12px rgba(31,35,48,.06);transition:transform .25s ease-out,box-shadow .25s ease-out}.card:hover,.trade:hover{transform:translateY(-2px);box-shadow:0 5px 18px rgba(31,35,48,.09)}.section>.card+.card,.section>.grid+.card,.section>.card+.grid{margin-top:32px}.section .card .card{background:#FDFBF7;box-shadow:none;padding:20px}.section .card p:last-child{margin-bottom:0}.trade-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-bottom:32px}.trade{display:grid;gap:12px;border-top:5px solid var(--pink)}.trade:nth-child(2){border-top-color:var(--blue)}.trade .ticker{font:600 32px/1.1 var(--mono)}.trade-header,.trade .quote{display:flex;justify-content:space-between;align-items:center;gap:18px}.trade .quote div{flex:1}.trade .quote strong{display:block;font-size:27px;line-height:1.3}.trade .signal{border-radius:999px;background:#E8F7F6;color:#166b50;font:600 12px var(--body);padding:6px 12px;letter-spacing:.06em}.trade .signal.sell{background:#FDE9EB;color:var(--pink-text)}.notice{border-left:3px solid var(--pink);background:#FFF5F4;color:#65483c;border-radius:0 12px 12px 0;padding:14px 18px;margin:20px 0;font-size:14px;max-width:none}.section details{border:1px solid var(--line);background:var(--surface);border-radius:14px;margin-top:24px;padding:16px 22px}.section summary{cursor:pointer;min-height:40px;display:list-item;font-weight:600;color:var(--blue);font-size:14px}.proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:20px 0}.proof>div{padding:16px;background:#E8F7F6;border:1px solid #c6e6e3;border-radius:14px}.proof b{display:block;font-size:24px;letter-spacing:-.04em;color:var(--teal-text)}
+.tablewrap{overflow-x:auto;max-width:100%;border-radius:10px;scrollbar-width:thin}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px}th,td{padding:12px 10px;border-bottom:1px solid var(--line);text-align:left}th{font:600 12px var(--body);text-transform:uppercase;letter-spacing:.03em;color:var(--ink-muted);border-bottom:2px solid var(--line)}td:not(:first-child),th:not(:first-child){text-align:right}tbody tr:nth-child(even){background:#FDFBF7}tbody tr:hover{background:#E8F7F6}td:has(strong.highlight){background:#E8F7F6;color:var(--teal-text);font-weight:600}.heat{padding:8px!important;text-align:center!important}
+.chart{width:100%;height:auto;display:block;overflow:visible;margin-top:8px}.chart text{font-family:var(--body);font-size:12px;fill:var(--ink-muted)}.legend{display:flex;flex-wrap:wrap;gap:14px;color:var(--ink-muted);font-size:13px;margin-top:8px}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}.barrow{display:grid;grid-template-columns:115px minmax(0,1fr) 76px;gap:10px;align-items:center;margin:12px 0}.bartrack{background:#F0EAE0;height:12px;border-radius:999px;position:relative;overflow:hidden}.barfill{height:12px;position:absolute;border-radius:999px}.video{aspect-ratio:16/9;max-width:820px;width:100%;background:#FDFBF7;display:grid;place-items:center;border:1px solid var(--line);border-radius:14px;overflow:hidden;text-align:center}.video iframe{width:100%;height:100%;border:0}.source-list{font-size:13px;color:var(--ink-muted);padding-left:20px}.source-list li{padding:8px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}dialog{width:min(960px,95vw);max-height:90vh;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 20px 80px #1f233024}dialog::backdrop{background:#1f233045}dialog textarea{height:48vh;font:13px/1.5 var(--mono);resize:vertical}#studentDialog textarea{height:110px;min-height:75px;resize:vertical;font:15px/1.5 var(--body)}#studentFields{max-height:62vh;overflow:auto;padding-right:8px}#excelBlock{min-height:75px;resize:vertical;font:14px var(--mono)}footer{position:relative;margin-top:96px;padding:36px 0 0;background:var(--bg);color:var(--ink-muted);font-size:13px}.section.arrive{animation:arrive .25s ease-out}@keyframes arrive{from{opacity:.65;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:1180px){.layout,.top,#nav{margin-left:24px;margin-right:24px}}@media(max-width:900px){.top{flex-wrap:wrap;gap:8px}.top .tag{display:none}.top .actions{flex-wrap:wrap}.hero .grid.four,.grid.four{grid-template-columns:repeat(2,minmax(0,1fr))}.grid.three{grid-template-columns:repeat(2,minmax(0,1fr))}.hero:before{width:90px}.hero h1{max-width:85%}}@media(max-width:600px){html{scroll-padding-top:165px}body{font-size:15px}.layout,.top,#nav{margin-left:16px;margin-right:16px}.layout{padding-top:20px}.top .brand{font-size:23px}.top .actions{width:100%;gap:6px}.top button{padding:7px 10px;font-size:12px}.hero{padding:22px 18px;border-radius:20px}.hero h1,h1{font-size:45px}.hero .topline{display:block}.hero:before{width:54px;top:135px}.hero .grid.four{gap:12px}.hero .card.porthole{width:130px;height:130px;padding:8px}.hero .porthole .big{font-size:21px}.hero .porthole small{font-size:11px}h2{font-size:29px}h3{font-size:19px}.section{margin-top:72px}.grid,.grid.three,.trade-grid,.proof,.inputs{grid-template-columns:minmax(0,1fr)}.card,.trade{padding:20px}.barrow{grid-template-columns:88px minmax(0,1fr) 62px}.trade .quote strong{font-size:23px}dialog{padding:18px}}@media(max-width:350px){.hero .card.porthole{width:110px;height:110px}.hero .porthole .big{font-size:18px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.card:hover,.trade:hover{transform:none}}@media print{header,button,dialog{display:none!important}body{background:white}.layout{padding:0;margin:0}.card,.trade{break-inside:avoid;box-shadow:none}.section{margin-top:32px;break-inside:auto}}
+
+
+/* Correlation heatmap: positive values blend from white to turquoise; negatives use pale pink. */
+.corr-heat td.heat{font-family:var(--mono);color:var(--ink);font-weight:600}.corr-heat td.heat{border:1px solid var(--line)}.chart-caption{font-size:13px;color:var(--ink-muted);margin-top:12px}
+
+.legend .dot{width:18px;height:3px;border-radius:2px;vertical-align:middle}.legend .dot.benchmark{background:repeating-linear-gradient(to right,var(--gray) 0 5px,transparent 5px 8px)!important}
+
+/* Explicit display typography; body and financial figures unchanged. */
+h1,h2,.brand,.brand span{font-family:var(--display)!important;font-weight:400!important;font-style:normal;font-synthesis:none}
+.video{max-width:900px;margin:12px auto 0}.video iframe{display:block;min-width:0;min-height:0}.video-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:16px 0}.video-actions small{flex:1 1 240px;color:var(--ink-muted)}.video-watch{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border:1.5px solid var(--blue);border-radius:999px;color:var(--blue);font-weight:600;text-decoration:none}.video-watch:hover{background:var(--blue);color:white}.video-watch:focus-visible{outline:2px solid var(--teal-text);outline-offset:2px}
+
+html.public-view header .actions{display:none} html.public-view #saveCase,html.public-view #importBlock,html.public-view #exportBlock{display:none}
+
+/* Video: load only after a click; keep the fallback visible if the provider fails. */
+.video.video-panel{position:relative;display:grid;place-items:center;background:linear-gradient(145deg,#FDE4EC,#DDF4F3);isolation:isolate;min-height:220px}
+.video-panel .video-stage{position:absolute;inset:0;width:100%;height:100%;z-index:0;opacity:0;pointer-events:none;background:#fff}
+.video-panel .video-stage.is-ready{opacity:1;pointer-events:auto;z-index:2}
+.video-panel .video-stage iframe{display:block;width:100%;height:100%;border:0}
+.video-panel .video-poster{position:relative;z-index:1;padding:18px;display:flex;flex-direction:column;align-items:center;gap:9px;max-width:480px;color:var(--ink)}
+.video-poster .video-play{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;background:var(--blue);color:#fff;border:1.5px solid var(--blue);border-radius:999px;padding:10px 24px;font:600 16px var(--body);text-decoration:none;cursor:pointer}
+.video-poster .video-play:hover{background:#163b7d;color:#fff}.video-poster .video-play:focus-visible{outline:2px solid var(--teal-text);outline-offset:2px}.video-poster .video-play:disabled{opacity:.65;cursor:wait}
+.video-poster .video-status{margin:0;font-size:13px;line-height:1.5;color:var(--ink-muted)}
+</style><script>if(location.protocol!=="file:"&&!new URLSearchParams(location.search).has("edit")){document.documentElement.classList.add("public-view")}</script></head><body><header><div class="top"><div class="brand">CATALYST<span style="font-weight:400"> DESK</span></div><div class="tag">Quantitative finance / EOS 2026</div><div class="actions"><button id="studentBtn">Student inputs</button><button id="editBtn">Advanced data</button><button id="exportBtn" class="primary">Export site</button></div></div><nav id="nav" aria-label="Briefing sections"></nav></header><div class="layout"><main id="app"></main></div><dialog id="editor"><h2>Briefing data editor</h2><p class="muted">Edit the JSON fields below. Leave unknown numbers as null. Your changes are saved in this browser when you apply them; Export site embeds them into a publishable HTML file. For price history, import a CSV using the buttons below.</p><div class="actions"><button id="csvBtn">Import price CSV</button><button id="rateBtn">Import Treasury CSV</button><button id="jsonBtn">Import JSON</button><button id="saveJson">Download JSON</button></div><textarea id="jsonText" spellcheck="false" aria-label="JSON data"></textarea><p id="editError" class="neg" role="alert"></p><div class="actions"><button id="apply" class="primary">Apply changes</button><button id="closeEdit">Cancel</button></div><input id="fileInput" type="file" hidden></dialog>
+<dialog id="studentDialog"><h2>Student decision &amp; research inputs</h2><p class="muted">Write your own judgments here. Save to update the briefing; export the site to make the changes portable. Blank fields remain pending.</p><div id="studentFields"></div><div class="actions spaced"><button id="studentSave" class="primary">Save to briefing</button><button id="studentCancel">Cancel</button></div></dialog><script id="briefing-data" type="application/json">{
+  "student": "Andres",
+  "asOf": "2026-12-11",
+  "windowStart": "2026-09-01",
+  "riskFreePct": 4.0486,
+  "current": {
+    "ticker": "TTWO",
+    "name": "Take-Two Interactive",
+    "sector": "Communication Services",
+    "price": 231.96,
+    "decision": "Sell",
+    "target": 240,
+    "trigger": "GTA VI Online launches and recurrent consumer spending increases by more than 20% year over year.",
+    "verdict": "I would sell my position in Take-Two Interactive because I believe its potential return no longer justifies its risk. My 12-month price target of $240, calculated using an assumed forward EPS of $10 and a 24x forward P/E multiple, represents only 3.47% upside from its December 11 closing price of $231.96. This is relatively unattractive considering its annualized historical volatility of 44%. Although GTA VI has been commercially successful, my reverse DCF suggests that substantial future cash flow growth is already reflected in the stock price. I believe reallocating my capital to PepsiCo presents a more attractive opportunity. I would reconsider my decision if GTA VI Online launches and recurrent consumer spending increases by more than 20% year over year.",
+    "reasoning": {
+      "earnings": "",
+      "economy": "",
+      "competition": "",
+      "market": ""
+    }
+  },
+  "newStock": {
+    "ticker": "PEP",
+    "name": "PepsiCo, Inc.",
+    "sector": "Consumer Staples",
+    "price": 133.97,
+    "target": 155,
+    "targetMethod": "Student-selected $155 target, rounded from a cross-check of $160.01 base DCF and illustrative 17\u00d7 $8.89 forward EPS ($151.13). EPS and multiple are assumptions, not verified future results.",
+    "pitch": "I selected PepsiCo because its valuation offers greater potential upside at a lower level of historical volatility. Its forward P/E of 15.82x is approximately 21% below the average of its selected competitors. Although Coca-Cola and Procter & Gamble demonstrated lower correlations with TTWO, I believe PepsiCo's valuation discount presents a more attractive investment opportunity. My $155 price target combines my base-case DCF valuation of $160.01 with an earnings-multiple valuation of approximately $151. This represents potential price appreciation of 15.70%, excluding dividends.\n\nMy greatest concern is PepsiCo's sensitivity to interest rates. Increasing the WACC from 7.25% to 8.25% reduces its estimated intrinsic value to $126.93, demonstrating how dependent the valuation is on its underlying assumptions. Despite this risk, I believe PepsiCo offers a more attractive balance of potential return and risk than TTWO.",
+    "sectorForces": "",
+    "rateBehavior": "",
+    "revenueExplanation": "",
+    "marginExplanation": "",
+    "costExplanation": "",
+    "cashExplanation": "",
+    "returnsExplanation": "",
+    "fundingExplanation": "",
+    "creditRating": "A+ (S&P), A1 (Moody\u2019s), stable outlooks \u2014 SEC senior-note term sheet, Oct 9, 2026 (EUR notes).",
+    "interestCoverage": 14.253164556962025,
+    "creditExplanation": "",
+    "risks": [
+      "",
+      "",
+      ""
+    ],
+    "bearArgument": "",
+    "weightPct": 100,
+    "portfolioDecision": "I would sell my entire TTWO position and reallocate the capital to PepsiCo. Based on historical returns, this reduces annualized portfolio volatility from 44% to 22.28%, a reduction of approximately 49.4%. Although this decision does not eliminate single-stock concentration risk, I believe PepsiCo's lower valuation and greater estimated upside justify the reallocation."
+  },
+  "stats": {
+    "TTWO": {
+      "volatility": 43.99905176647401,
+      "beta": 0.34002830222606645,
+      "correlation": 0.15340470553108343,
+      "sharpe": 0.6737847536757913,
+      "drawdown": -14.687542057332559,
+      "return": 7.0518737308473245
+    },
+    "SPY": {
+      "volatility": 19.850293448206425,
+      "beta": 0.9999999999999997,
+      "correlation": 0.9999999999999999,
+      "sharpe": -1.438375336053544,
+      "drawdown": -11.45952328999218,
+      "return": -7.1852504967824355
+    },
+    "XLC": {
+      "volatility": 22.817510690477754,
+      "beta": 0.7133798418800907,
+      "correlation": 0.6206110470790538,
+      "sharpe": -0.0008775361185325281,
+      "drawdown": -12.941176470588234,
+      "return": 0.4162142598624685
+    },
+    "new": {
+      "return": -2.104493971501642,
+      "volatility": 22.275027009172533,
+      "beta": -0.0617950853015689,
+      "correlation": -0.05506842152819719,
+      "sharpe": -0.4112575320255208,
+      "drawdown": -11.00610642628671
+    },
+    "candidateCorrelation": 0.3103055065799333
+  },
+  "attribution": {
+    "market": -2.443188527489932,
+    "sector": 5.5420271231259655,
+    "company": 3.953035135211291
+  },
+  "maxDrawdownNote": "TTWO peak $222.91 on Sep 14; trough $190.17 on Oct 30.",
+  "events": [
+    {
+      "date": "2026-11-10",
+      "return": 8.3,
+      "label": "Q2 earnings reaction"
+    },
+    {
+      "date": "2026-11-04",
+      "return": 7.1,
+      "label": "Company event (source needed)"
+    },
+    {
+      "date": "2026-11-16",
+      "return": -6.3,
+      "label": "Company event (source needed)"
+    },
+    {
+      "date": "2026-11-18",
+      "return": 6.2,
+      "label": "GTA VI reviews (event attribution not independently verified)"
+    },
+    {
+      "date": "2026-12-10",
+      "label": "Cause not verified",
+      "return": -6.116169805829275
+    },
+    {
+      "date": "2026-11-24",
+      "return": 5.3,
+      "label": "Company event (source needed)"
+    }
+  ],
+  "currentComps": [
+    {
+      "name": "TTWO / Sep 30 (Yahoo historical quarter-end)",
+      "pe": 28.42,
+      "ev": 34.83
+    },
+    {
+      "name": "TTWO / Dec 9 (student\u2019s earlier snapshot)",
+      "pe": 23.72,
+      "ev": 42.2
+    },
+    {
+      "name": "TTWO / Dec 13 Yahoo indexed (Dec 11 close)",
+      "pe": 19.33,
+      "ev": 42.19
+    },
+    {
+      "name": "Nintendo (NTDOY) / earlier snapshot",
+      "pe": 20.88,
+      "ev": 13.41
+    },
+    {
+      "name": "Sony (SONY) / earlier snapshot",
+      "pe": 17.17,
+      "ev": 8.52
+    },
+    {
+      "name": "NetEase (NTES) / Yahoo indexed Dec 13",
+      "pe": 10.74,
+      "ev": 7.8
+    },
+    {
+      "name": "Roblox (RBLX) / unprofitable",
+      "pe": null,
+      "ev": null
+    }
+  ],
+  "newComps": [
+    {
+      "name": "PepsiCo (PEP)",
+      "pe": 15.82,
+      "ev": 11.76
+    },
+    {
+      "name": "Coca-Cola (KO)",
+      "pe": 27.14,
+      "ev": 24.71
+    },
+    {
+      "name": "Keurig Dr Pepper (KDP)",
+      "pe": 13.45,
+      "ev": 14.57
+    },
+    {
+      "name": "Mondelez (MDLZ)",
+      "pe": 19.56,
+      "ev": 14.22
+    }
+  ],
+  "reverse": {
+    "baseFcf": 434.1,
+    "netDebt": 1238,
+    "shares": 187,
+    "discountPct": 9.11,
+    "terminalPct": 2.5,
+    "reportedGrowthPct": 55,
+    "reportedTargetFcfLow": 3700,
+    "reportedTargetFcfHigh": 3900
+  },
+  "prices": [
+    {
+      "date": "2026-09-01",
+      "ttwo": 216.68,
+      "spy": 759.89,
+      "xlc": 110.52,
+      "new": 136.85
+    },
+    {
+      "date": "2026-09-02",
+      "ttwo": 216.14,
+      "spy": 763.26,
+      "xlc": 112.05,
+      "new": 137.56
+    },
+    {
+      "date": "2026-09-03",
+      "ttwo": 214.13,
+      "spy": 771.25,
+      "xlc": 113.01,
+      "new": 137.07
+    },
+    {
+      "date": "2026-09-04",
+      "ttwo": 214.69,
+      "spy": 768.28,
+      "xlc": 111.66,
+      "new": 136.17
+    },
+    {
+      "date": "2026-09-08",
+      "ttwo": 213.29,
+      "spy": 764.06,
+      "xlc": 111.15,
+      "new": 136.98
+    },
+    {
+      "date": "2026-09-09",
+      "ttwo": 211.14,
+      "spy": 760.51,
+      "xlc": 110.47,
+      "new": 135.24
+    },
+    {
+      "date": "2026-09-10",
+      "ttwo": 216.96,
+      "spy": 755.95,
+      "xlc": 111.13,
+      "new": 135.2
+    },
+    {
+      "date": "2026-09-11",
+      "ttwo": 215.47,
+      "spy": 762.4,
+      "xlc": 112.23,
+      "new": 134.87
+    },
+    {
+      "date": "2026-09-14",
+      "ttwo": 222.91,
+      "spy": 759,
+      "xlc": 114.69,
+      "new": 134.89
+    },
+    {
+      "date": "2026-09-15",
+      "ttwo": 211.91,
+      "spy": 755.51,
+      "xlc": 113.66,
+      "new": 134.06
+    },
+    {
+      "date": "2026-09-16",
+      "ttwo": 211.81,
+      "spy": 752.18,
+      "xlc": 112.63,
+      "new": 132.91
+    },
+    {
+      "date": "2026-09-17",
+      "ttwo": 210.62,
+      "spy": 760.71,
+      "xlc": 111.98,
+      "new": 132.24
+    },
+    {
+      "date": "2026-09-18",
+      "ttwo": 205.45,
+      "spy": 761.69,
+      "xlc": 110.45,
+      "new": 128.37
+    },
+    {
+      "date": "2026-09-21",
+      "ttwo": 209.92,
+      "spy": 773.5,
+      "xlc": 114.75,
+      "new": 128.22
+    },
+    {
+      "date": "2026-09-22",
+      "ttwo": 205.53,
+      "spy": 773.38,
+      "xlc": 113.53,
+      "new": 129.8
+    },
+    {
+      "date": "2026-09-23",
+      "ttwo": 206.32,
+      "spy": 767.81,
+      "xlc": 112.56,
+      "new": 128.8
+    },
+    {
+      "date": "2026-09-24",
+      "ttwo": 202.98,
+      "spy": 767.18,
+      "xlc": 113.99,
+      "new": 126.79
+    },
+    {
+      "date": "2026-09-25",
+      "ttwo": 201.44,
+      "spy": 771.35,
+      "xlc": 112.96,
+      "new": 127.27
+    },
+    {
+      "date": "2026-09-28",
+      "ttwo": 202.35,
+      "spy": 765.61,
+      "xlc": 111.18,
+      "new": 127.14
+    },
+    {
+      "date": "2026-09-29",
+      "ttwo": 202.78,
+      "spy": 764.2,
+      "xlc": 111.47,
+      "new": 127.32
+    },
+    {
+      "date": "2026-09-30",
+      "ttwo": 207.5,
+      "spy": 762.63,
+      "xlc": 110.97,
+      "new": 125.38
+    },
+    {
+      "date": "2026-10-01",
+      "ttwo": 203.62,
+      "spy": 763.99,
+      "xlc": 109.94,
+      "new": 124.27
+    },
+    {
+      "date": "2026-10-02",
+      "ttwo": 202.73,
+      "spy": 769.64,
+      "xlc": 110.32,
+      "new": 124.55
+    },
+    {
+      "date": "2026-10-05",
+      "ttwo": 203.46,
+      "spy": 774.83,
+      "xlc": 111.61,
+      "new": 124.32
+    },
+    {
+      "date": "2026-10-06",
+      "ttwo": 202.53,
+      "spy": 779.09,
+      "xlc": 111.65,
+      "new": 124.38
+    },
+    {
+      "date": "2026-10-07",
+      "ttwo": 204.01,
+      "spy": 777.22,
+      "xlc": 111.26,
+      "new": 122.42
+    },
+    {
+      "date": "2026-10-08",
+      "ttwo": 209.37,
+      "spy": 773.93,
+      "xlc": 112.07,
+      "new": 126.98
+    },
+    {
+      "date": "2026-10-09",
+      "ttwo": 213.44,
+      "spy": 778.57,
+      "xlc": 110.38,
+      "new": 124.63
+    },
+    {
+      "date": "2026-10-12",
+      "ttwo": 208.82,
+      "spy": 778.1,
+      "xlc": 111.45,
+      "new": 125.34
+    },
+    {
+      "date": "2026-10-13",
+      "ttwo": 200.32,
+      "spy": 778.01,
+      "xlc": 112.28,
+      "new": 125.95
+    },
+    {
+      "date": "2026-10-14",
+      "ttwo": 201.23,
+      "spy": 769.6,
+      "xlc": 110.82,
+      "new": 127.9
+    },
+    {
+      "date": "2026-10-15",
+      "ttwo": 209.38,
+      "spy": 771.79,
+      "xlc": 112.44,
+      "new": 127.02
+    },
+    {
+      "date": "2026-10-16",
+      "ttwo": 205.28,
+      "spy": 763.25,
+      "xlc": 110.32,
+      "new": 130.1
+    },
+    {
+      "date": "2026-10-19",
+      "ttwo": 204.92,
+      "spy": 766.48,
+      "xlc": 110.09,
+      "new": 132.15
+    },
+    {
+      "date": "2026-10-20",
+      "ttwo": 206.7,
+      "spy": 769.05,
+      "xlc": 110.19,
+      "new": 132.6
+    },
+    {
+      "date": "2026-10-21",
+      "ttwo": 206.16,
+      "spy": 773.09,
+      "xlc": 108.97,
+      "new": 133.27
+    },
+    {
+      "date": "2026-10-22",
+      "ttwo": 207.81,
+      "spy": 763.96,
+      "xlc": 107.42,
+      "new": 137.36
+    },
+    {
+      "date": "2026-10-23",
+      "ttwo": 203.69,
+      "spy": 759.97,
+      "xlc": 105.51,
+      "new": 134.33
+    },
+    {
+      "date": "2026-10-26",
+      "ttwo": 203.35,
+      "spy": 765.37,
+      "xlc": 103.85,
+      "new": 134.02
+    },
+    {
+      "date": "2026-10-27",
+      "ttwo": 201.28,
+      "spy": 769.66,
+      "xlc": 103.58,
+      "new": 132.08
+    },
+    {
+      "date": "2026-10-28",
+      "ttwo": 195.29,
+      "spy": 772.31,
+      "xlc": 103.14,
+      "new": 131.22
+    },
+    {
+      "date": "2026-10-29",
+      "ttwo": 193.39,
+      "spy": 769.36,
+      "xlc": 101.21,
+      "new": 132.37
+    },
+    {
+      "date": "2026-10-30",
+      "ttwo": 190.17,
+      "spy": 755.72,
+      "xlc": 99.9,
+      "new": 135.88
+    },
+    {
+      "date": "2026-11-02",
+      "ttwo": 192.1,
+      "spy": 752.1,
+      "xlc": 100.26,
+      "new": 138.93
+    },
+    {
+      "date": "2026-11-03",
+      "ttwo": 194.99,
+      "spy": 754.35,
+      "xlc": 101.44,
+      "new": 135.81
+    },
+    {
+      "date": "2026-11-04",
+      "ttwo": 208.9,
+      "spy": 766.81,
+      "xlc": 104.96,
+      "new": 140.91
+    },
+    {
+      "date": "2026-11-05",
+      "ttwo": 213.36,
+      "spy": 733,
+      "xlc": 104.34,
+      "new": 141.2
+    },
+    {
+      "date": "2026-11-06",
+      "ttwo": 214.87,
+      "spy": 735.29,
+      "xlc": 104.79,
+      "new": 139.84
+    },
+    {
+      "date": "2026-11-09",
+      "ttwo": 207.4,
+      "spy": 752.69,
+      "xlc": 107.36,
+      "new": 140.37
+    },
+    {
+      "date": "2026-11-10",
+      "ttwo": 224.64,
+      "spy": 749.92,
+      "xlc": 107.76,
+      "new": 142.09
+    },
+    {
+      "date": "2026-11-11",
+      "ttwo": 231.31,
+      "spy": 759.81,
+      "xlc": 108.6,
+      "new": 142.41
+    },
+    {
+      "date": "2026-11-12",
+      "ttwo": 226.95,
+      "spy": 757.12,
+      "xlc": 107.56,
+      "new": 140.75
+    },
+    {
+      "date": "2026-11-13",
+      "ttwo": 227.82,
+      "spy": 754.37,
+      "xlc": 108.69,
+      "new": 143.9
+    },
+    {
+      "date": "2026-11-16",
+      "ttwo": 213.47,
+      "spy": 739.95,
+      "xlc": 106.82,
+      "new": 144.88
+    },
+    {
+      "date": "2026-11-17",
+      "ttwo": 203.93,
+      "spy": 732.44,
+      "xlc": 105.26,
+      "new": 140.51
+    },
+    {
+      "date": "2026-11-18",
+      "ttwo": 216.61,
+      "spy": 730.2,
+      "xlc": 105.58,
+      "new": 140.36
+    },
+    {
+      "date": "2026-11-19",
+      "ttwo": 208.65,
+      "spy": 715.87,
+      "xlc": 102.76,
+      "new": 137.53
+    },
+    {
+      "date": "2026-11-20",
+      "ttwo": 210,
+      "spy": 689.81,
+      "xlc": 100.03,
+      "new": 139.05
+    },
+    {
+      "date": "2026-11-23",
+      "ttwo": 209.36,
+      "spy": 722.29,
+      "xlc": 103.6,
+      "new": 138.72
+    },
+    {
+      "date": "2026-11-24",
+      "ttwo": 220.41,
+      "spy": 718.78,
+      "xlc": 104.45,
+      "new": 141.17
+    },
+    {
+      "date": "2026-11-25",
+      "ttwo": 227.34,
+      "spy": 716.7,
+      "xlc": 105.38,
+      "new": 142.4
+    },
+    {
+      "date": "2026-11-27",
+      "ttwo": 230.22,
+      "spy": 728.32,
+      "xlc": 107.48,
+      "new": 143.07
+    },
+    {
+      "date": "2026-11-30",
+      "ttwo": 237.61,
+      "spy": 732.92,
+      "xlc": 109.26,
+      "new": 140.68
+    },
+    {
+      "date": "2026-12-01",
+      "ttwo": 240.78,
+      "spy": 739.05,
+      "xlc": 110.89,
+      "new": 139.78
+    },
+    {
+      "date": "2026-12-02",
+      "ttwo": 240.29,
+      "spy": 738.86,
+      "xlc": 110.57,
+      "new": 139.87
+    },
+    {
+      "date": "2026-12-03",
+      "ttwo": 229.2,
+      "spy": 739.18,
+      "xlc": 108.63,
+      "new": 138.03
+    },
+    {
+      "date": "2026-12-04",
+      "ttwo": 232.38,
+      "spy": 728.08,
+      "xlc": 108.03,
+      "new": 138.17
+    },
+    {
+      "date": "2026-12-07",
+      "ttwo": 232.03,
+      "spy": 721.14,
+      "xlc": 109.91,
+      "new": 137.65
+    },
+    {
+      "date": "2026-12-08",
+      "ttwo": 237.24,
+      "spy": 724.36,
+      "xlc": 111.77,
+      "new": 137.1
+    },
+    {
+      "date": "2026-12-09",
+      "ttwo": 240.51,
+      "spy": 724.75,
+      "xlc": 111.34,
+      "new": 136.46
+    },
+    {
+      "date": "2026-12-10",
+      "ttwo": 225.8,
+      "spy": 703.5,
+      "xlc": 109.53,
+      "new": 134.17
+    },
+    {
+      "date": "2026-12-11",
+      "ttwo": 231.96,
+      "spy": 705.29,
+      "xlc": 110.98,
+      "new": 133.97
+    }
+  ],
+  "treasury": [
+    {
+      "date": "2026-09-01",
+      "bill": 3.78,
+      "tenYear": null
+    },
+    {
+      "date": "2026-12-07",
+      "bill": 4.26,
+      "tenYear": 5.01
+    },
+    {
+      "date": "2026-12-08",
+      "bill": 4.26,
+      "tenYear": 5.01
+    },
+    {
+      "date": "2026-12-09",
+      "bill": 4.26,
+      "tenYear": 4.92
+    },
+    {
+      "date": "2026-12-10",
+      "bill": 4.25,
+      "tenYear": 4.93
+    }
+  ],
+  "financials": [
+    {
+      "year": "FY2023",
+      "revenue": 91471,
+      "margin": 15.30102436837905,
+      "fcf": 7924
+    },
+    {
+      "year": "FY2024",
+      "revenue": 91854,
+      "margin": 16.200709822108998,
+      "fcf": 7189
+    },
+    {
+      "year": "FY2025",
+      "revenue": 93925,
+      "margin": 15.95208943305829,
+      "fcf": 7672
+    },
+    {
+      "year": "TTM Sep 2026",
+      "revenue": 98241,
+      "margin": 16.046253600838753,
+      "fcf": 10471
+    }
+  ],
+  "candidates": [
+    {
+      "ticker": "PG",
+      "correlation": 0.13419962259438797,
+      "returnPct": 19.146299483648875,
+      "volatility": 20.208893249986833,
+      "beta": -0.011447360822486033,
+      "portfolioVolatility": 32.1787540646931,
+      "portfolioBeta": 0.2345856033115007
+    },
+    {
+      "ticker": "KO",
+      "correlation": 0.12087411861132233,
+      "returnPct": 8.38991828748994,
+      "volatility": 17.30350827766527,
+      "beta": -0.13228722981154664,
+      "portfolioVolatility": 31.846461049304413,
+      "portfolioBeta": 0.1983336426147825
+    },
+    {
+      "ticker": "PEP",
+      "correlation": 0.3103055065799333,
+      "returnPct": -2.104493971501642,
+      "volatility": 22.275027009172536,
+      "beta": -0.06179508530156886,
+      "portfolioVolatility": 33.48114706206069,
+      "portfolioBeta": 0.21948128596777583
+    }
+  ],
+  "dcf": {
+    "baseRevenue": 98241,
+    "netDebt": 40718,
+    "shares": 1364,
+    "years": 5,
+    "taxPct": 20.1,
+    "daPct": 4.25,
+    "capexPct": 5,
+    "nwcPct": 3,
+    "cases": {
+      "bear": {
+        "growth": 1,
+        "margin": 14.5,
+        "discount": 7.25,
+        "terminal": 2
+      },
+      "base": {
+        "growth": 3,
+        "margin": 16,
+        "discount": 7.25,
+        "terminal": 2.5
+      },
+      "bull": {
+        "growth": 4.5,
+        "margin": 17,
+        "discount": 7.25,
+        "terminal": 2.5
+      }
+    },
+    "excelValue": 160.00692365050926,
+    "templateNotes": "Student approved Dec 13, 2026. Custom five-year FCFF model; teacher template unavailable. Tax 20.1%; D&A 4.25% (cash-flow D&A research lead; verify scope); capex 5% normalized; incremental operating NWC 3% of additional revenue. WACC held at 7.25% across scenarios. Excel: PepsiCo_DCF_Final.xlsx, DCF!B23; sensitivity center = Sensitivity!D6. Assumptions are not historical facts.",
+    "excelCases": {
+      "bear": 114.75936732483942,
+      "base": 160.00692365050926,
+      "bull": 185.89150815127962
+    },
+    "excelStress": 126.92727478484606
+  },
+  "tests": {
+    "yahooBetaTTWO": 0.82,
+    "yahooBetaNew": 0.31,
+    "betaExplanation": "Daily stock/SPY covariance divided by daily SPY variance over 71 returns differs from Yahoo\u2019s five-year monthly calculation in sample length, frequency and exposure to recent company-specific events. The published value is not expected to equal the short-window result.",
+    "newBetaExplanation": "Same daily regression calculation as TTWO. The negative short-window estimate does not establish a permanently negative beta. Yahoo\u2019s five-year monthly beta is 0.31; the model uses a separate approved WACC assumption."
+  },
+  "videoUrl": "https://www.youtube.com/watch?v=kl3bj5eEQ-E",
+  "videoCaption": "PepsiCo / Food for Thought: Anne Tse on how local flavors are shaping PepsiCo\u2019s growth story in APAC. Reported duration: 2:50 (confirm on YouTube before submission). The company\u2019s official article is dated September 16, 2026. Management perspective on local consumer tastes, product innovation and international growth; not independent investment research. Confirm embedded playback on the public site.",
+  "buildLogUrl": "",
+  "sources": [
+    {
+      "label": "Excel STOCKHISTORY / TTWO close",
+      "date": "2026-12-09",
+      "url": ""
+    },
+    {
+      "label": "Yahoo Finance / SPY and XLC adjusted close",
+      "date": "2026-12-09",
+      "url": "https://finance.yahoo.com/quote/SPY/history/"
+    },
+    {
+      "label": "Yahoo Finance / Statistics (TTWO and peers)",
+      "date": "2026-12-09",
+      "url": "https://finance.yahoo.com/quote/TTWO/key-statistics/"
+    },
+    {
+      "label": "FRED / DTB3 and DGS10",
+      "date": "2026-12-07",
+      "url": "https://fred.stlouisfed.org/"
+    },
+    {
+      "label": "Stock Analysis / TTWO balance sheet and FCF \u2014 original collection date not recorded",
+      "date": "",
+      "url": "https://stockanalysis.com/stocks/ttwo/financials/"
+    },
+    {
+      "label": "Stock Analysis / TTWO Dec 9\u201311 price extension (all three closing/adjusted closing prices matched Dec 13 audit)",
+      "date": "2026-12-12",
+      "url": "https://stockanalysis.com/stocks/ttwo/history/"
+    },
+    {
+      "label": "Stock Analysis / SPY Dec 9\u201311 price extension (all three closing/adjusted closing prices matched Dec 13 audit)",
+      "date": "2026-12-12",
+      "url": "https://stockanalysis.com/etf/spy/history/"
+    },
+    {
+      "label": "Stock Analysis / XLC Dec 9\u201311 price extension (all three closing/adjusted closing prices matched Dec 13 audit)",
+      "date": "2026-12-12",
+      "url": "https://stockanalysis.com/etf/xlc/history/"
+    },
+    {
+      "label": "Yahoo Finance / PG daily adjusted close, student screenshots",
+      "date": "2026-12-12",
+      "url": "https://finance.yahoo.com/quote/PG/history/"
+    },
+    {
+      "label": "Yahoo Finance / KO daily adjusted close, student screenshots",
+      "date": "2026-12-12",
+      "url": "https://finance.yahoo.com/quote/KO/history/"
+    },
+    {
+      "label": "Yahoo Finance / PEP daily adjusted close, student screenshots",
+      "date": "2026-12-12",
+      "url": "https://finance.yahoo.com/quote/PEP/history/"
+    },
+    {
+      "label": "PepsiCo annual and quarterly reports \u2014 student review pending",
+      "date": "",
+      "url": "https://investors.pepsico.com/investors/earnings/index.html"
+    },
+    {
+      "label": "PepsiCo Q3 2026 Form 10-Q \u2014 research link",
+      "date": "2026-10-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000048/pep-20260905.htm"
+    },
+    {
+      "label": "PEP Yahoo five-year monthly beta 0.31 \u2014 indexed result checked Dec 13",
+      "date": "2026-12-13",
+      "url": "https://finance.yahoo.com/quote/PEP/key-statistics/"
+    },
+    {
+      "label": "PEP financial overview \u2014 student-pasted; TTM Sep 5",
+      "date": "2026-12-13",
+      "url": "https://stockanalysis.com/stocks/pep/financials/"
+    },
+    {
+      "label": "PEP income statement \u2014 student-pasted",
+      "date": "2026-12-13",
+      "url": "https://stockanalysis.com/stocks/pep/financials/income-statement/"
+    },
+    {
+      "label": "PEP balance sheet \u2014 student-pasted",
+      "date": "2026-12-13",
+      "url": "https://stockanalysis.com/stocks/pep/financials/balance-sheet/"
+    },
+    {
+      "label": "PEP cash flow \u2014 D&A, dividends paid and FCF checked against displayed table; student review pending",
+      "date": "2026-12-13",
+      "url": "https://stockanalysis.com/stocks/pep/financials/cash-flow-statement/"
+    },
+    {
+      "label": "PEP statistics \u2014 EV/EBITDA and ROIC; matched displayed provider ratios; provider figures cross-checked Dec 13; student review required",
+      "date": "2026-12-13",
+      "url": "https://stockanalysis.com/stocks/pep/statistics/"
+    },
+    {
+      "label": "KO statistics \u2014 matched displayed provider ratios; provider figures cross-checked Dec 13; student review required",
+      "date": "2026-12-13",
+      "url": "https://stockanalysis.com/stocks/ko/statistics/"
+    },
+    {
+      "label": "KDP statistics \u2014 matched displayed provider ratios; provider figures cross-checked Dec 13; student review required",
+      "date": "2026-12-13",
+      "url": "https://stockanalysis.com/stocks/kdp/statistics/"
+    },
+    {
+      "label": "MDLZ statistics \u2014 matched displayed provider ratios; provider figures cross-checked Dec 13; student review required",
+      "date": "2026-12-13",
+      "url": "https://stockanalysis.com/stocks/mdlz/statistics/"
+    },
+    {
+      "label": "PEP consensus price target $141.36 (not student target) \u2014 checked Dec 13",
+      "date": "2026-12-13",
+      "url": "https://stockanalysis.com/stocks/pep/forecast/"
+    },
+    {
+      "label": "NTES Yahoo indexed ratios 10.74x / 7.80x; Stock Analysis differs (11.29x / 6.68x)",
+      "date": "2026-12-13",
+      "url": "https://finance.yahoo.com/quote/NTES/key-statistics/"
+    },
+    {
+      "label": "TTWO Yahoo indexed ratios 19.33x / 42.19x; original Dec 9 snapshot retained",
+      "date": "2026-12-13",
+      "url": "https://finance.yahoo.com/quote/TTWO/key-statistics/"
+    },
+    {
+      "label": "PEP ratings A+/A1, stable \u2014 SEC Oct 9 EUR note term sheet; checked Dec 13",
+      "date": "2026-12-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/77476/000110465926115063/tm2626837d3_fwp.htm"
+    },
+    {
+      "label": "PEP annual reports 2023\u201325 \u2014 read",
+      "date": "2026-12-13",
+      "url": "https://www.pepsico.com/en/investors/annual-reports-proxy-information"
+    },
+    {
+      "label": "FRED 10-year yield \u2014 Dec 10 observation, matched FRED observation; student review pending",
+      "date": "2026-12-13",
+      "url": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    {
+      "label": "FRED 3-month bill \u2014 Dec 10 observation, matched FRED observation; student review pending",
+      "date": "2026-12-13",
+      "url": "https://fred.stlouisfed.org/series/DTB3"
+    },
+    {
+      "label": "PepsiCo FY2025 Form 10-K (student review)",
+      "date": "2026-12-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm"
+    },
+    {
+      "label": "PepsiCo FY2024 Form 10-K (student review)",
+      "date": "2026-12-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747625000007/pep-20241228.htm"
+    },
+    {
+      "label": "PepsiCo FY2023 historical business discussion (student review)",
+      "date": "2026-12-13",
+      "url": "https://www.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/2023-pepsico-annual-report.pdf"
+    },
+    {
+      "label": "Student decisions and approved model assumptions (not market data)",
+      "date": "2026-12-13",
+      "url": ""
+    },
+    {
+      "label": "PepsiCo official YouTube / Anne Tse on APAC growth strategy (video, 2:50)",
+      "date": "2026-09-15",
+      "url": "https://www.youtube.com/watch?v=kl3bj5eEQ-E"
+    },
+    {
+      "label": "TTWO Q2 FY27 earnings release \u2014 reported Nov 9; official release checked Dec 13; student review required",
+      "date": "2026-11-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/946581/000162828026072175/ttwo2q27earningsrelease.htm"
+    },
+    {
+      "label": "PEP Q3 2026 earnings release \u2014 reported Oct 8; official release checked Dec 13; student review required",
+      "date": "2026-10-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000050/q320268-kxexhibit991.htm"
+    },
+    {
+      "label": "TTWO Stock Analysis alternative valuation 21.18x / 61.61x; provider definitions differ",
+      "url": "https://stockanalysis.com/stocks/ttwo/statistics/",
+      "date": "2026-12-13"
+    },
+    {
+      "label": "NTES Stock Analysis alternative valuation 11.29x / 6.68x",
+      "url": "https://stockanalysis.com/stocks/ntes/statistics/",
+      "date": "2026-12-13"
+    },
+    {
+      "label": "Moody\u2019s TTWO Baa1 / stable \u2014 indexed agency rating action; agency date not established; accessed Dec 13",
+      "url": "https://ratings.moodys.com/news-and-research/416471",
+      "date": "2026-12-13"
+    },
+    {
+      "label": "Yahoo Nintendo statistics \u2014 earlier student snapshot still needs exact-date verification",
+      "url": "https://finance.yahoo.com/quote/NTDOY/key-statistics/",
+      "date": "2026-12-13"
+    },
+    {
+      "label": "Yahoo Sony statistics \u2014 earlier student snapshot still needs exact-date verification",
+      "url": "https://finance.yahoo.com/quote/SONY/key-statistics/",
+      "date": "2026-12-13"
+    },
+    {
+      "label": "PepsiCo official article and transcript \u2014 Anne Tse / Food for Thought, published September 16, 2026",
+      "url": "https://www.pepsico.com/newsroom/stories/2026/ceo-of-asia-pacific-foods-anne-tse-on-how-local-flavors-are-shaping-pepsicos-growth-story-in-apac",
+      "date": "2026-12-13"
+    },
+    {
+      "label": "Investing.com \u2014 Moody\u2019s TTWO upgrade to Baa1, reported December 7, 2026 (secondary report date, not confirmed action date)",
+      "url": "https://uk.investing.com/news/stock-market-news/moodys-upgrades-taketwo-to-baa1-on-record-grand-theft-auto-vi-launch-5022871",
+      "date": "2026-12-07"
+    },
+    {
+      "label": "Stock Analysis / S&P Global historical tables \u2014 15 class holdings, adjusted closes Nov 2\u2013Dec 11; exact ticker links in SOURCES.md",
+      "url": "https://stockanalysis.com/stocks/orcl/history/",
+      "date": "2026-12-14"
+    },
+    {
+      "label": "Take-Two official Q2 FY27 release (Nov 9, 2026) \u2014 GAAP income statement, bookings and guidance",
+      "url": "https://ir.take2games.com/node/32676",
+      "date": "2026-12-14"
+    },
+    {
+      "label": "Federal Reserve December 9, 2026 FOMC statement \u2014 policy rate +25 bp",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "date": "2026-12-14"
+    },
+    {
+      "label": "Federal Reserve December 9, 2026 projections \u2014 median 2027 policy-rate projection",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "date": "2026-12-14"
+    },
+    {
+      "label": "PepsiCo Q3 2026 results (Oct 8) \u2014 GAAP and core margin, volume and organic growth",
+      "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000050/q320268-kxexhibit991.htm",
+      "date": "2026-12-14"
+    }
+  ],
+  "credit": {
+    "ttwoRating": "Baa1 / stable (Moody\u2019s; upgrade reported December 7, 2026; agency action date not independently established)."
+  },
+  "videoCandidate": "https://www.youtube.com/watch?v=SKLGSjqw_KA",
+  "researchNotes": {
+    "earnings": "Official Nov 9 Q2 FY27 release: GAAP revenue $1.497B vs $1.774B (\u221215.6% YoY); gross margin 57.47% vs 55.28%; operating margin \u22127.85% vs \u22125.52%; net loss $54.0M vs $133.9M. Bookings fell 18% to $1.60B; FY27 bookings guidance remained $8.0\u20138.2B. The supplied price series shows a +8.31% next-session move on Nov 10. Bookings and GAAP revenue are different metrics. Gross margin improvement did not translate to operating profitability.",
+    "economy": "On December 9, the FOMC raised its policy-rate target by 25 basis points to 4.00\u20134.25%. The median participant projection for end-2027 rose to 4.6% from 4.1% in September; projections are conditional, not a promise. The supplied Dec 10 Treasury readings are 4.93% (10-year) and 4.25% (3-month bill). Higher discount rates reduce the present value of future game cash flows; tighter household budgets can also constrain discretionary spending.",
+    "competition": "Franchise recognition, recurring in-game spending and development scale are potential advantages. Launch delays, player retention and rival releases are risks. Recurrent spending represented 81% of both Q2 net bookings and GAAP revenue, as separately reported; the two measures declined 9% and 5% year over year, respectively. The earlier Nintendo and Sony valuation snapshots still need exact dates.",
+    "market": "The reverse DCF estimates the cash-flow growth required by the current share price under the stated model. Compare that hurdle with actual bookings and the $240 target. The legacy reverse model mixes equity discounting and net debt; the alternative equity-proxy calculation in Section 4 makes the limitation visible.",
+    "sectorForces": "Three research drivers: consumer purchasing power and pricing, input and logistics costs, and shifting food and beverage preferences. Connect each driver to volume, selling prices or operating margin. Q3 reported revenue rose 5.6%, versus 3.1% organic growth.",
+    "rateBehavior": "Staples demand can be less cyclical than discretionary entertainment, but staples equities are not immune to rate increases. Higher yields can make dividends less competitive and raise refinancing costs. The base DCF falls from $160.01 to $126.93 when WACC rises by one percentage point. The Fed\u2019s December 9 rate increase and higher end-2027 median rate projection provide a dated reason to stress-test discount rates; they do not mechanically imply an identical WACC increase.",
+    "revenueExplanation": "North America Foods and North America Beverages contribute 28.0% and 30.1% of supplied TTM revenue respectively. FY2023\u2013FY2025 revenue increased from $91.471B to $93.925B (1.33% annualized). TTM revenue is $98.241B. October 8 Q3 release: 5.6% reported growth and 3.1% organic growth, with net acquisition/divestiture benefit of 1.7 percentage points and FX benefit of 0.7 points (rounded). Global food volume rose 1% and beverages 3%; North American beverage volume fell 2%.",
+    "marginExplanation": "Operating margin from the supplied standardized statements: 15.30% (FY23), 16.20% (FY24), 15.95% (FY25), and 16.05% (TTM). Margin improved versus FY23 but was not consistently rising. Pricing, costs and product mix can affect this measure. Latest Q3 GAAP operating margin was 16.9% vs 14.9%; core operating margin was 16.9% vs 17.3%. The GAAP improvement therefore does not establish an improvement in underlying core margin.",
+    "costExplanation": "At $98.241B of revenue and $15.764B EBIT, implied operating costs are $82.477B. Assuming 55% of those costs vary with sales, a 10% revenue increase produces $21.052B EBIT, roughly 33.5% higher. This is an illustrative assumption, not a disclosed fixed/variable cost split.",
+    "cashExplanation": "TTM operating cash flow of $14.569B less capex of $4.098B gives $10.471B FCF, about 10.66% of revenue. The $2.799B increase over FY25 comes mainly from $2.482B more operating cash flow, rather than lower capex ($0.317B).",
+    "returnsExplanation": "Supplied ROIC of 20.16% exceeds the approved 7.25% WACC assumption by 12.91 percentage points. This suggests positive economic returns under those definitions; provider ROIC and modeled WACC may use different conventions.",
+    "fundingExplanation": "TTM FCF less cash dividends is $2.590B before buybacks and acquisitions. The source table also shows $1.018B net debt issuance; internal cash generation does not mean the company has no need for borrowing. Net debt/EBITDA is about 2.12\u00d7.",
+    "creditExplanation": "Interest coverage = $15.764B EBIT / $1.106B interest expense = 14.25\u00d7. The cited October 9 note term sheet reports A+/A1 ratings. A hypothetical 6% refinancing of all debt would imply roughly 5.06\u00d7 coverage, not a forecast of near-term interest expense.",
+    "bearArgument": "Stress-test prompt: a skeptic could argue that weak volume or margin pressure justifies the valuation discount. The bear DCF is $114.76 versus a $133.97 close (14.34% downside). The base case assumes 3% growth and a 16% margin; explain why these inputs are more plausible than the bear case using your own filing research. Evidence for both sides: Q3 organic growth was 3.1%, but core operating margin contracted 35 bp and North American beverages volume declined 2%. The annual revenue and margin assumptions are uncertain. Student should assess whether the discount compensates for these risks."
+  },
+  "classRecent": {
+    "rows": [
+      {
+        "date": "2026-11-02",
+        "SPY": 752.1,
+        "PEP": 138.93,
+        "ORCL": 119.22,
+        "SOFI": 16.6,
+        "CEG": 256.86,
+        "NVDA": 201.74,
+        "ELF": 110.68,
+        "CROX": 153.13,
+        "JNJ": 269.22,
+        "WMT": 127.44,
+        "GILD": 170.33,
+        "NBIX": 145.35,
+        "LLY": 1409.28,
+        "TTWO": 192.1,
+        "CVX": 225.89,
+        "AAPL": 338.06,
+        "PLTR": 178.34,
+        "AVGO": 322.23
+      },
+      {
+        "date": "2026-11-03",
+        "SPY": 754.35,
+        "PEP": 135.81,
+        "ORCL": 126.19,
+        "SOFI": 16.77,
+        "CEG": 263.0,
+        "NVDA": 206.36,
+        "ELF": 111.5,
+        "CROX": 153.61,
+        "JNJ": 264.85,
+        "WMT": 124.61,
+        "GILD": 167.47,
+        "NBIX": 164.85,
+        "LLY": 1407.67,
+        "TTWO": 194.99,
+        "CVX": 223.41,
+        "AAPL": 331.65,
+        "PLTR": 175.4,
+        "AVGO": 332.13
+      },
+      {
+        "date": "2026-11-04",
+        "SPY": 766.81,
+        "PEP": 140.91,
+        "ORCL": 123.73,
+        "SOFI": 17.38,
+        "CEG": 245.35,
+        "NVDA": 199.81,
+        "ELF": 113.63,
+        "CROX": 159.84,
+        "JNJ": 274.95,
+        "WMT": 128.91,
+        "GILD": 174.48,
+        "NBIX": 166.05,
+        "LLY": 1416.27,
+        "TTWO": 208.9,
+        "CVX": 215.17,
+        "AAPL": 349.24,
+        "PLTR": 171.7,
+        "AVGO": 325.48
+      },
+      {
+        "date": "2026-11-05",
+        "SPY": 733.0,
+        "PEP": 141.2,
+        "ORCL": 115.16,
+        "SOFI": 16.04,
+        "CEG": 239.29,
+        "NVDA": 181.31,
+        "ELF": 109.85,
+        "CROX": 152.93,
+        "JNJ": 270.97,
+        "WMT": 127.47,
+        "GILD": 167.57,
+        "NBIX": 159.76,
+        "LLY": 1363.08,
+        "TTWO": 213.36,
+        "CVX": 211.18,
+        "AAPL": 343.91,
+        "PLTR": 154.99,
+        "AVGO": 291.53
+      },
+      {
+        "date": "2026-11-06",
+        "SPY": 735.29,
+        "PEP": 139.84,
+        "ORCL": 116.1,
+        "SOFI": 16.21,
+        "CEG": 249.57,
+        "NVDA": 186.34,
+        "ELF": 116.14,
+        "CROX": 151.86,
+        "JNJ": 274.85,
+        "WMT": 125.27,
+        "GILD": 166.89,
+        "NBIX": 164.63,
+        "LLY": 1352.36,
+        "TTWO": 214.87,
+        "CVX": 210.86,
+        "AAPL": 342.11,
+        "PLTR": 160.38,
+        "AVGO": 293.69
+      },
+      {
+        "date": "2026-11-09",
+        "SPY": 752.69,
+        "PEP": 140.37,
+        "ORCL": 119.79,
+        "SOFI": 16.75,
+        "CEG": 275.67,
+        "NVDA": 178.38,
+        "ELF": 119.35,
+        "CROX": 160.23,
+        "JNJ": 280.71,
+        "WMT": 125.41,
+        "GILD": 169.32,
+        "NBIX": 168.86,
+        "LLY": 1410.24,
+        "TTWO": 207.4,
+        "CVX": 209.04,
+        "AAPL": 350.42,
+        "PLTR": 169.2,
+        "AVGO": 319.48
+      },
+      {
+        "date": "2026-11-10",
+        "SPY": 749.92,
+        "PEP": 142.09,
+        "ORCL": 117.98,
+        "SOFI": 16.37,
+        "CEG": 267.35,
+        "NVDA": 168.62,
+        "ELF": 118.51,
+        "CROX": 159.66,
+        "JNJ": 279.39,
+        "WMT": 125.3,
+        "GILD": 170.87,
+        "NBIX": 169.14,
+        "LLY": 1430.55,
+        "TTWO": 224.64,
+        "CVX": 209.48,
+        "AAPL": 348.25,
+        "PLTR": 168.82,
+        "AVGO": 331.98
+      },
+      {
+        "date": "2026-11-11",
+        "SPY": 759.81,
+        "PEP": 142.41,
+        "ORCL": 128.38,
+        "SOFI": 16.27,
+        "CEG": 274.31,
+        "NVDA": 173.45,
+        "ELF": 118.46,
+        "CROX": 159.98,
+        "JNJ": 279.02,
+        "WMT": 125.42,
+        "GILD": 169.73,
+        "NBIX": 174.41,
+        "LLY": 1435.55,
+        "TTWO": 231.31,
+        "CVX": 211.52,
+        "AAPL": 355.36,
+        "PLTR": 172.4,
+        "AVGO": 345.22
+      },
+      {
+        "date": "2026-11-12",
+        "SPY": 757.12,
+        "PEP": 140.75,
+        "ORCL": 127.11,
+        "SOFI": 15.63,
+        "CEG": 281.97,
+        "NVDA": 165.92,
+        "ELF": 113.53,
+        "CROX": 156.88,
+        "JNJ": 282.11,
+        "WMT": 125.94,
+        "GILD": 167.95,
+        "NBIX": 169.4,
+        "LLY": 1425.55,
+        "TTWO": 226.95,
+        "CVX": 214.57,
+        "AAPL": 354.88,
+        "PLTR": 171.58,
+        "AVGO": 364.36
+      },
+      {
+        "date": "2026-11-13",
+        "SPY": 754.37,
+        "PEP": 143.9,
+        "ORCL": 125.35,
+        "SOFI": 15.42,
+        "CEG": 279.77,
+        "NVDA": 162.59,
+        "ELF": 117.98,
+        "CROX": 163.72,
+        "JNJ": 284.33,
+        "WMT": 127.84,
+        "GILD": 168.08,
+        "NBIX": 167.4,
+        "LLY": 1443.5,
+        "TTWO": 227.82,
+        "CVX": 218.08,
+        "AAPL": 356.27,
+        "PLTR": 167.99,
+        "AVGO": 347.01
+      },
+      {
+        "date": "2026-11-16",
+        "SPY": 739.95,
+        "PEP": 144.88,
+        "ORCL": 119.09,
+        "SOFI": 14.85,
+        "CEG": 277.82,
+        "NVDA": 155.89,
+        "ELF": 115.95,
+        "CROX": 160.01,
+        "JNJ": 281.15,
+        "WMT": 128.15,
+        "GILD": 167.58,
+        "NBIX": 165.31,
+        "LLY": 1431.67,
+        "TTWO": 213.47,
+        "CVX": 215.35,
+        "AAPL": 352.78,
+        "PLTR": 160.39,
+        "AVGO": 333.4
+      },
+      {
+        "date": "2026-11-17",
+        "SPY": 732.44,
+        "PEP": 140.51,
+        "ORCL": 115.0,
+        "SOFI": 14.28,
+        "CEG": 268.07,
+        "NVDA": 155.21,
+        "ELF": 111.21,
+        "CROX": 158.79,
+        "JNJ": 277.32,
+        "WMT": 127.27,
+        "GILD": 170.26,
+        "NBIX": 165.92,
+        "LLY": 1415.55,
+        "TTWO": 203.93,
+        "CVX": 214.35,
+        "AAPL": 351.91,
+        "PLTR": 156.56,
+        "AVGO": 341.6
+      },
+      {
+        "date": "2026-11-18",
+        "SPY": 730.2,
+        "PEP": 140.36,
+        "ORCL": 113.89,
+        "SOFI": 14.11,
+        "CEG": 262.74,
+        "NVDA": 150.72,
+        "ELF": 113.77,
+        "CROX": 162.76,
+        "JNJ": 271.35,
+        "WMT": 127.11,
+        "GILD": 168.98,
+        "NBIX": 162.86,
+        "LLY": 1382.75,
+        "TTWO": 216.61,
+        "CVX": 205.88,
+        "AAPL": 352.45,
+        "PLTR": 156.67,
+        "AVGO": 354.05
+      },
+      {
+        "date": "2026-11-19",
+        "SPY": 715.87,
+        "PEP": 137.53,
+        "ORCL": 110.57,
+        "SOFI": 13.53,
+        "CEG": 252.03,
+        "NVDA": 145.75,
+        "ELF": 108.93,
+        "CROX": 157.31,
+        "JNJ": 265.81,
+        "WMT": 125.79,
+        "GILD": 166.53,
+        "NBIX": 156.59,
+        "LLY": 1351.12,
+        "TTWO": 208.65,
+        "CVX": 206.5,
+        "AAPL": 349.21,
+        "PLTR": 153.68,
+        "AVGO": 346.65
+      },
+      {
+        "date": "2026-11-20",
+        "SPY": 689.81,
+        "PEP": 139.05,
+        "ORCL": 101.19,
+        "SOFI": 12.48,
+        "CEG": 237.41,
+        "NVDA": 125.33,
+        "ELF": 103.47,
+        "CROX": 154.67,
+        "JNJ": 269.13,
+        "WMT": 127.7,
+        "GILD": 166.43,
+        "NBIX": 150.57,
+        "LLY": 1347.11,
+        "TTWO": 210.0,
+        "CVX": 208.37,
+        "AAPL": 342.56,
+        "PLTR": 143.49,
+        "AVGO": 304.41
+      },
+      {
+        "date": "2026-11-23",
+        "SPY": 722.29,
+        "PEP": 138.72,
+        "ORCL": 113.68,
+        "SOFI": 13.09,
+        "CEG": 251.72,
+        "NVDA": 164.79,
+        "ELF": 107.68,
+        "CROX": 157.78,
+        "JNJ": 268.71,
+        "WMT": 129.32,
+        "GILD": 170.59,
+        "NBIX": 158.08,
+        "LLY": 1364.6,
+        "TTWO": 209.36,
+        "CVX": 206.17,
+        "AAPL": 349.08,
+        "PLTR": 159.36,
+        "AVGO": 313.55
+      },
+      {
+        "date": "2026-11-24",
+        "SPY": 718.78,
+        "PEP": 141.17,
+        "ORCL": 109.5,
+        "SOFI": 12.86,
+        "CEG": 244.84,
+        "NVDA": 155.13,
+        "ELF": 108.05,
+        "CROX": 159.24,
+        "JNJ": 276.46,
+        "WMT": 132.05,
+        "GILD": 178.29,
+        "NBIX": 163.47,
+        "LLY": 1407.59,
+        "TTWO": 220.41,
+        "CVX": 208.73,
+        "AAPL": 354.07,
+        "PLTR": 161.18,
+        "AVGO": 301.08
+      },
+      {
+        "date": "2026-11-25",
+        "SPY": 716.7,
+        "PEP": 142.4,
+        "ORCL": 103.88,
+        "SOFI": 13.07,
+        "CEG": 235.28,
+        "NVDA": 149.06,
+        "ELF": 108.93,
+        "CROX": 159.93,
+        "JNJ": 273.94,
+        "WMT": 131.68,
+        "GILD": 176.74,
+        "NBIX": 166.0,
+        "LLY": 1392.22,
+        "TTWO": 227.34,
+        "CVX": 210.95,
+        "AAPL": 355.58,
+        "PLTR": 163.59,
+        "AVGO": 300.86
+      },
+      {
+        "date": "2026-11-27",
+        "SPY": 728.32,
+        "PEP": 143.07,
+        "ORCL": 107.13,
+        "SOFI": 13.37,
+        "CEG": 238.1,
+        "NVDA": 150.25,
+        "ELF": 112.98,
+        "CROX": 162.02,
+        "JNJ": 275.51,
+        "WMT": 132.87,
+        "GILD": 177.0,
+        "NBIX": 165.18,
+        "LLY": 1392.38,
+        "TTWO": 230.22,
+        "CVX": 212.45,
+        "AAPL": 358.54,
+        "PLTR": 172.17,
+        "AVGO": 312.34
+      },
+      {
+        "date": "2026-11-30",
+        "SPY": 732.92,
+        "PEP": 140.68,
+        "ORCL": 110.44,
+        "SOFI": 13.48,
+        "CEG": 239.7,
+        "NVDA": 152.31,
+        "ELF": 115.72,
+        "CROX": 160.93,
+        "JNJ": 270.96,
+        "WMT": 129.77,
+        "GILD": 175.06,
+        "NBIX": 166.82,
+        "LLY": 1394.32,
+        "TTWO": 237.61,
+        "CVX": 211.99,
+        "AAPL": 354.0,
+        "PLTR": 168.39,
+        "AVGO": 324.3
+      },
+      {
+        "date": "2026-12-01",
+        "SPY": 739.05,
+        "PEP": 139.78,
+        "ORCL": 109.23,
+        "SOFI": 13.85,
+        "CEG": 253.43,
+        "NVDA": 156.42,
+        "ELF": 119.88,
+        "CROX": 162.03,
+        "JNJ": 265.81,
+        "WMT": 127.1,
+        "GILD": 174.36,
+        "NBIX": 166.96,
+        "LLY": 1376.94,
+        "TTWO": 240.78,
+        "CVX": 213.61,
+        "AAPL": 351.19,
+        "PLTR": 180.55,
+        "AVGO": 341.86
+      },
+      {
+        "date": "2026-12-02",
+        "SPY": 738.86,
+        "PEP": 139.87,
+        "ORCL": 107.19,
+        "SOFI": 13.78,
+        "CEG": 261.14,
+        "NVDA": 151.72,
+        "ELF": 119.99,
+        "CROX": 163.43,
+        "JNJ": 267.53,
+        "WMT": 126.39,
+        "GILD": 174.21,
+        "NBIX": 172.99,
+        "LLY": 1410.55,
+        "TTWO": 240.29,
+        "CVX": 215.67,
+        "AAPL": 350.95,
+        "PLTR": 183.84,
+        "AVGO": 340.36
+      },
+      {
+        "date": "2026-12-03",
+        "SPY": 739.18,
+        "PEP": 138.03,
+        "ORCL": 107.69,
+        "SOFI": 13.48,
+        "CEG": 263.5,
+        "NVDA": 150.57,
+        "ELF": 125.23,
+        "CROX": 164.61,
+        "JNJ": 264.38,
+        "WMT": 125.79,
+        "GILD": 171.8,
+        "NBIX": 172.54,
+        "LLY": 1390.95,
+        "TTWO": 229.2,
+        "CVX": 212.33,
+        "AAPL": 346.85,
+        "PLTR": 181.77,
+        "AVGO": 344.08
+      },
+      {
+        "date": "2026-12-04",
+        "SPY": 728.08,
+        "PEP": 138.17,
+        "ORCL": 97.52,
+        "SOFI": 12.94,
+        "CEG": 248.05,
+        "NVDA": 138.81,
+        "ELF": 123.65,
+        "CROX": 161.09,
+        "JNJ": 268.29,
+        "WMT": 126.51,
+        "GILD": 174.92,
+        "NBIX": 174.66,
+        "LLY": 1424.07,
+        "TTWO": 232.38,
+        "CVX": 212.31,
+        "AAPL": 345.87,
+        "PLTR": 177.92,
+        "AVGO": 317.18
+      },
+      {
+        "date": "2026-12-07",
+        "SPY": 721.14,
+        "PEP": 137.65,
+        "ORCL": 94.8,
+        "SOFI": 12.69,
+        "CEG": 243.23,
+        "NVDA": 130.87,
+        "ELF": 119.77,
+        "CROX": 156.98,
+        "JNJ": 267.91,
+        "WMT": 125.47,
+        "GILD": 173.35,
+        "NBIX": 165.43,
+        "LLY": 1428.54,
+        "TTWO": 232.03,
+        "CVX": 212.02,
+        "AAPL": 349.46,
+        "PLTR": 177.56,
+        "AVGO": 310.22
+      },
+      {
+        "date": "2026-12-08",
+        "SPY": 724.36,
+        "PEP": 137.1,
+        "ORCL": 97.18,
+        "SOFI": 13.08,
+        "CEG": 240.12,
+        "NVDA": 129.86,
+        "ELF": 123.16,
+        "CROX": 157.34,
+        "JNJ": 267.84,
+        "WMT": 126.06,
+        "GILD": 171.72,
+        "NBIX": 163.65,
+        "LLY": 1424.1,
+        "TTWO": 237.24,
+        "CVX": 212.45,
+        "AAPL": 354.05,
+        "PLTR": 184.42,
+        "AVGO": 312.04
+      },
+      {
+        "date": "2026-12-09",
+        "SPY": 724.75,
+        "PEP": 136.46,
+        "ORCL": 99.35,
+        "SOFI": 13.33,
+        "CEG": 242.32,
+        "NVDA": 132.82,
+        "ELF": 122.66,
+        "CROX": 156.56,
+        "JNJ": 266.58,
+        "WMT": 125.97,
+        "GILD": 171.57,
+        "NBIX": 168.93,
+        "LLY": 1407.69,
+        "TTWO": 240.51,
+        "CVX": 212.37,
+        "AAPL": 352.27,
+        "PLTR": 188.41,
+        "AVGO": 316.37
+      },
+      {
+        "date": "2026-12-10",
+        "SPY": 703.5,
+        "PEP": 134.17,
+        "ORCL": 96.76,
+        "SOFI": 12.65,
+        "CEG": 233.16,
+        "NVDA": 125.57,
+        "ELF": 113.82,
+        "CROX": 153.67,
+        "JNJ": 257.19,
+        "WMT": 124.37,
+        "GILD": 169.39,
+        "NBIX": 165.35,
+        "LLY": 1369.98,
+        "TTWO": 225.8,
+        "CVX": 210.08,
+        "AAPL": 341.43,
+        "PLTR": 180.87,
+        "AVGO": 322.66
+      },
+      {
+        "date": "2026-12-11",
+        "SPY": 705.29,
+        "PEP": 133.97,
+        "ORCL": 97.18,
+        "SOFI": 12.74,
+        "CEG": 225.93,
+        "NVDA": 127.53,
+        "ELF": 114.96,
+        "CROX": 153.76,
+        "JNJ": 258.48,
+        "WMT": 124.17,
+        "GILD": 166.23,
+        "NBIX": 166.64,
+        "LLY": 1374.86,
+        "TTWO": 231.96,
+        "CVX": 198.47,
+        "AAPL": 338.65,
+        "PLTR": 179.83,
+        "AVGO": 350.8
+      }
+    ],
+    "snapshot": [
+      {
+        "ticker": "ORCL",
+        "sep1_close": 141.32,
+        "dec11_close": 97.18,
+        "price_return_pct": -31.234078686668543,
+        "dec11_weight_pct": 4.370577447018048
+      },
+      {
+        "ticker": "SOFI",
+        "sep1_close": 17.05,
+        "dec11_close": 12.74,
+        "price_return_pct": -25.27859237536657,
+        "dec11_weight_pct": 4.749092177295572
+      },
+      {
+        "ticker": "CEG",
+        "sep1_close": 280.31,
+        "dec11_close": 225.93,
+        "price_return_pct": -19.39995005529592,
+        "dec11_weight_pct": 5.122722909677043
+      },
+      {
+        "ticker": "NVDA",
+        "sep1_close": 217.44,
+        "dec11_close": 127.53,
+        "price_return_pct": -41.349337748344375,
+        "dec11_weight_pct": 3.7276787221647165
+      },
+      {
+        "ticker": "ELF",
+        "sep1_close": 105.54,
+        "dec11_close": 114.96,
+        "price_return_pct": 8.925525866969863,
+        "dec11_weight_pct": 6.923014156817028
+      },
+      {
+        "ticker": "CROX",
+        "sep1_close": 115.28,
+        "dec11_close": 153.76,
+        "price_return_pct": 33.37959750173489,
+        "dec11_weight_pct": 8.477249335135618
+      },
+      {
+        "ticker": "JNJ",
+        "sep1_close": 271.19,
+        "dec11_close": 258.48,
+        "price_return_pct": -4.686750986393296,
+        "dec11_weight_pct": 6.057854364268143
+      },
+      {
+        "ticker": "WMT",
+        "sep1_close": 105.92,
+        "dec11_close": 124.17,
+        "price_return_pct": 17.22998489425982,
+        "dec11_weight_pct": 7.45082329019546
+      },
+      {
+        "ticker": "GILD",
+        "sep1_close": 149.92,
+        "dec11_close": 166.23,
+        "price_return_pct": 10.87913553895412,
+        "dec11_weight_pct": 7.047180345673068
+      },
+      {
+        "ticker": "NBIX",
+        "sep1_close": 156.76,
+        "dec11_close": 166.64,
+        "price_return_pct": 6.302628221485063,
+        "dec11_weight_pct": 6.75630982018844
+      },
+      {
+        "ticker": "LLY",
+        "sep1_close": 1160.0,
+        "dec11_close": 1374.86,
+        "price_return_pct": 18.522413793103443,
+        "dec11_weight_pct": 7.5329666031807125
+      },
+      {
+        "ticker": "TTWO",
+        "sep1_close": 216.68,
+        "dec11_close": 231.96,
+        "price_return_pct": 7.0518737308473245,
+        "dec11_weight_pct": 6.8039298543995335
+      },
+      {
+        "ticker": "CVX",
+        "sep1_close": 211.05,
+        "dec11_close": 198.47,
+        "price_return_pct": -5.960672826344471,
+        "dec11_weight_pct": 5.976887310288238
+      },
+      {
+        "ticker": "AAPL",
+        "sep1_close": 325.13,
+        "dec11_close": 338.65,
+        "price_return_pct": 4.1583366653338505,
+        "dec11_weight_pct": 6.620024402409433
+      },
+      {
+        "ticker": "PLTR",
+        "sep1_close": 179.92,
+        "dec11_close": 179.83,
+        "price_return_pct": -0.05002223210314183,
+        "dec11_weight_pct": 6.352552402691892
+      },
+      {
+        "ticker": "AVGO",
+        "sep1_close": 369.68,
+        "dec11_close": 350.8,
+        "price_return_pct": -5.107119671066862,
+        "dec11_weight_pct": 6.031136858597049
+      }
+    ],
+    "metrics": {
+      "start": "2026-11-02",
+      "end": "2026-12-11",
+      "observations": 29,
+      "returns": 28,
+      "before": {
+        "volatility_pct": 29.644307825901173,
+        "beta": 0.9915618121546649
+      },
+      "after": {
+        "volatility_pct": 28.830483736605604,
+        "beta": 0.9681725802056192
+      },
+      "pep_corr_class": 0.1814956912081717,
+      "pep_corr_ex_tt": 0.11365879878892318,
+      "ttwo_weight_pct": 6.8039298543995335,
+      "class_since_purchase_price_return_pct": -1.6635642730559175
+    }
+  }
+}</script><script>
+'use strict';const $=id=>document.getElementById(id), E=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])), num=v=>typeof v==='number'&&Number.isFinite(v), fmt=(v,d=1)=>num(v)?v.toFixed(d):'—',pct=(v,d=1)=>num(v)?`${v.toFixed(d)}%`:'—',money=v=>num(v)?'$'+v.toFixed(2):'—',sign=v=>num(v)?`${v>0?'+':''}${v.toFixed(1)}%`:'—',cl=v=>num(v)?v>=0?'pos':'neg':'', pending=t=>`<span class="pending">${E(t||'Awaiting student input')}</span>`, text=(v,t)=>v?E(v).replace(/\n/g,'<br>'):pending(t), safeUrl=v=>{try{let u=new URL(v);return ['http:','https:'].includes(u.protocol)?u.href:''}catch{return''}}, link=(url,label)=>safeUrl(url)?`<a href="${E(safeUrl(url))}" target="_blank" rel="noopener">${E(label)}</a>`:pending('Link needed');
+const original=JSON.parse($('briefing-data').textContent); let D=structuredClone(original);try{let saved=localStorage.getItem('catalyst-eos-2026-final-merged-v1');if(saved&&(location.protocol==='file:'||new URLSearchParams(location.search).get('edit')==='1'))D=JSON.parse(saved)}catch{};let scenario='base';let live=null;let trialWeight=null;
+const evidence=(v,k)=>v?text(v):`<p>${E(D.researchNotes?.[k]||'')}</p><small class="muted">AI-assisted supporting analysis / interpretation prompt. Student assessment not independently supplied.</small>`;const sections=['Verdict','Related video','Price performance','Risk and return','Business fundamentals','Interactive DCF','Credit and rates','Portfolio impact','Model verification','Sources and build log'];const sec=(i,body)=>`<section class="section" id="s${i}"><div class="eyebrow">${String(i).padStart(2,'0')} / Investment briefing</div><h2>${sections[i-1]}</h2>${body}</section>`;const card=(title,body)=>`<div class="card"><h3>${title}</h3>${body}</div>`;const table=(heads,rows)=>`<div class="tablewrap"><table><thead><tr>${heads.map(h=>`<th>${E(h)}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;const kpi=(label,value,sub='',color='')=>`<div class="card porthole"><small>${label}</small><div class="big ${color}">${value}</div><small>${sub}</small></div>`;
+function lines(rows,series,opts={}){let usable=rows.filter(r=>series.some(s=>num(r[s.key])));if(!usable.length)return pending('Import the actual data series to populate this chart.');let vals=usable.flatMap(r=>series.map(s=>r[s.key])).filter(num),lo=Math.min(...vals),hi=Math.max(...vals);if(opts.includeZero)lo=Math.min(lo,0);let spread=hi-lo||1;lo-=spread*.10;hi+=spread*.10;let W=790,H=265,L=58,R=20,T=17,B=38, x=i=>L+(usable.length===1?.5:i/(usable.length-1))*(W-L-R),y=v=>T+(hi-v)/(hi-lo)*(H-T-B);let svg='';for(let i=0;i<5;i++){let v=lo+(hi-lo)*i/4,yy=y(v);svg+=`<line x1="${L}" x2="${W-R}" y1="${yy}" y2="${yy}" stroke="#E6DED2"/><text x="${L-8}" y="${yy+4}" text-anchor="end" fill="#5B6170" font-size="11">${fmt(v,opts.digits??1)}${opts.suffix||''}</text>`}let ticks=[...new Set([0,Math.floor((usable.length-1)/4),Math.floor((usable.length-1)/2),Math.floor((usable.length-1)*3/4),usable.length-1])];ticks.forEach(i=>{svg+=`<text x="${x(i)}" y="${H-12}" text-anchor="${i===0?'start':i===usable.length-1?'end':'middle'}" fill="#5B6170" font-size="11">${E(usable[i].date||usable[i].year||'')}</text>`});series.forEach((s,si)=>{s={...s,color:s.key==='spy'?'#8A8F98':si===0?'#F25C8A':'#1E4FA3'};let paths=[],seg=[];usable.forEach((r,i)=>{if(num(r[s.key]))seg.push([x(i),y(r[s.key]),r[s.key]]);else if(seg.length){paths.push(seg);seg=[]}});if(seg.length)paths.push(seg);paths.forEach(p=>{if(si===0&&p.length>1)svg+=`<polygon points="${p[0][0]},${H-B} ${p.map(a=>a.slice(0,2).join(',')).join(' ')} ${p[p.length-1][0]},${H-B}" fill="${s.color}" opacity=".10"/>`;if(p.length>1)svg+=`<polyline points="${p.map(a=>a.slice(0,2).join(',')).join(' ')}" fill="none" stroke="${s.color}" stroke-width="2" ${s.key==='spy'?'stroke-dasharray="6 5"':''} stroke-linejoin="round"/>`;p.forEach((a,i)=>{if(p.length<10||i===p.length-1)svg+=`<circle cx="${a[0]}" cy="${a[1]}" r="3.5" fill="${s.color}"><title>${E(s.label)}: ${fmt(a[2],2)}</title></circle>`})})});return `<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="${E(opts.label||'Data chart')}">${svg}</svg><div class="legend">${series.map((s,si)=>`<span><i class="dot ${s.key==='spy'?'benchmark':''}" style="background:${s.key==='spy'?'#8A8F98':si===0?'#F25C8A':'#1E4FA3'}"></i>${E(s.label)}</span>`).join('')}</div>`}
+function bars(items){let max=Math.max(1,...items.map(i=>Math.abs(i.value||0)));return items.map(i=>`<div class="barrow"><small>${E(i.label)}</small><div class="bartrack"><div class="barfill" style="width:${num(i.value)?Math.abs(i.value)/max*100:0}%;background:${i.value<0?'var(--red)':'var(--teal)'}"></div></div><b class="${cl(i.value)}">${sign(i.value)}</b></div>`).join('')}
+function normalizePrices(){let rows=D.prices.filter(r=>r.date>=D.windowStart&&r.date<=D.asOf).sort((a,b)=>a.date.localeCompare(b.date));let keys=['ttwo','spy','xlc','new'];let first=Object.fromEntries(keys.map(k=>[k,rows[0]?.[k]]));return rows.map(r=>({date:r.date,...Object.fromEntries(keys.map(k=>[k,num(r[k])&&num(first[k])&&first[k]>0?r[k]/first[k]*100:null]))}))}
+function dcf(c){let m=D.dcf,required=[m.baseRevenue,m.netDebt,m.shares,m.taxPct,m.daPct,m.capexPct,m.nwcPct,c.growth,c.margin,c.discount,c.terminal];if(!required.every(num)||m.baseRevenue<=0||m.shares<=0||!Number.isInteger(m.years)||m.years<1||m.years>30||c.discount<=c.terminal||c.discount<=-100||c.growth<=-100||c.terminal<=-100)return null;let rev=m.baseRevenue,pv=0,fcf=0,rows=[];for(let t=1;t<=m.years;t++){let prev=rev;rev*=1+c.growth/100;let ebit=rev*c.margin/100;fcf=ebit*(1-m.taxPct/100)+rev*(m.daPct-m.capexPct)/100-(rev-prev)*m.nwcPct/100;let discounted=fcf/Math.pow(1+c.discount/100,t);pv+=discounted;rows.push({t,rev,fcf,discounted})}let tv=fcf*(1+c.terminal/100)/((c.discount-c.terminal)/100);let pvt=tv/Math.pow(1+c.discount/100,m.years);return{price:(pv+pvt-m.netDebt)/m.shares,pv,pvt,rows}}
+function reversePrice(g){let r=D.reverse,rate=r.discountPct/100,t=r.terminalPct/100;let f=r.baseFcf,pv=0;for(let i=1;i<=5;i++){f*=1+g;pv+=f/(1+rate)**i}return{price:(pv+f*(1+t)/(rate-t)/(1+rate)**5-r.netDebt)/r.shares,fcf:f}}
+function reverseSolve(){let r=D.reverse;if(![r.baseFcf,r.netDebt,r.shares,r.discountPct,r.terminalPct,D.current.price].every(num)||r.baseFcf<=0||r.shares<=0||r.discountPct<=r.terminalPct||r.discountPct<=-100)return null;let lo=-.999,hi=5;if(reversePrice(lo).price>D.current.price||reversePrice(hi).price<D.current.price)return null;for(let i=0;i<90;i++){let mid=(lo+hi)/2;if(reversePrice(mid).price<D.current.price)lo=mid;else hi=mid}let g=(lo+hi)/2;return{growth:g*100,fcf:reversePrice(g).fcf}}
+function equityProxySolve(){let r=D.reverse, rate=r.discountPct/100,t=r.terminalPct/100;function calc(g){let f=r.baseFcf,pv=0;for(let i=1;i<=5;i++){f*=1+g;pv+=f/(1+rate)**i}return{price:(pv+f*(1+t)/(rate-t)/(1+rate)**5)/r.shares,fcf:f}}let lo=-.999,hi=5;for(let i=0;i<90;i++){let mid=(lo+hi)/2;if(calc(mid).price<D.current.price)lo=mid;else hi=mid}let g=(lo+hi)/2;return{growth:g*100,fcf:calc(g).fcf}}
+function portfolio(){let w=trialWeight??D.newStock.weightPct,a=D.stats.TTWO,b=D.stats.new,r=D.stats.candidateCorrelation;if(!num(w)||w<0||w>100||!num(b.volatility)||!num(b.beta)||!num(r)||Math.abs(r)>1||!num(a.volatility)||!num(a.beta)||a.volatility<0||b.volatility<0)return null;let n=w/100,o=1-n;return{w,vol:Math.sqrt(o*o*a.volatility**2+n*n*b.volatility**2+2*o*n*r*a.volatility*b.volatility),beta:o*a.beta+n*b.beta}}
+function comp(rows){return table(['Company','Forward P/E','EV/EBITDA'],rows.map(r=>[E(r.name||'Pending'),fmt(r.pe,2),fmt(r.ev,2)]))}
+function videoCanEmbed(){return /^https?:$/.test(location.protocol)&&window.origin!=='null'}
+function video(){let v=safeUrl(D.videoUrl);if(!v)return `<div class="video">${pending('Add a 1–3 minute embeddable video URL.')}</div>`;let u=new URL(v),id='';if(u.hostname==='youtu.be')id=u.pathname.slice(1);else if(['www.youtube.com','youtube.com','www.youtube-nocookie.com','youtube-nocookie.com'].includes(u.hostname))id=u.searchParams.get('v')||u.pathname.split('/').pop();if(!/^[\w-]{11}$/.test(id))return `<p>${link(v,'Open related video')}</p><p class="pending">Use an embeddable YouTube URL to play from this page.</p>`;let watch='https://www.youtube.com/watch?v='+id, hosted=videoCanEmbed();return `<div class="video video-panel" data-video-id="${id}"><div class="video-stage"></div><div class="video-poster"><span class="eyebrow">PEPSICO · FOOD FOR THOUGHT</span><h3 style="margin:0">Anne Tse on international growth</h3>${hosted?`<button type="button" class="video-play" data-video-play><span aria-hidden="true">▶</span> Play video</button>`:`<a class="video-play" href="${watch}" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> Watch video</a>`}<p class="video-status" role="status" aria-live="polite">${hosted?'Play the interview here.':'To watch inside this website, open the published URL or start the included local web server.'}</p></div></div><div class="video-actions"><a class="video-watch" href="${watch}" target="_blank" rel="noopener">Watch on YouTube ↗</a><a href="https://www.pepsico.com/newsroom/stories/2026/ceo-of-asia-pacific-foods-anne-tse-on-how-local-flavors-are-shaping-pepsicos-growth-story-in-apac" target="_blank" rel="noopener">Official PepsiCo article ↗</a></div>`}
+function startRelatedVideo(button){
+ const panel=button.closest('.video-panel'),stage=panel.querySelector('.video-stage'),status=panel.querySelector('.video-status');
+ if(!videoCanEmbed()){status.textContent='Open the website over HTTP(S) to play inside the page.';return;}
+ const id=panel.dataset.videoId;if(!/^[\w-]{11}$/.test(id))return;
+ const iframe=document.createElement('iframe');
+ iframe.title='PepsiCo: Anne Tse on local flavors and Asia Pacific growth';
+ iframe.referrerPolicy='strict-origin-when-cross-origin';
+ iframe.setAttribute('allow','accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen');iframe.allowFullscreen=true;
+ iframe.src='https://www.youtube.com/embed/'+id+'?autoplay=1&playsinline=1&rel=0';
+ stage.replaceChildren(iframe);stage.classList.add('is-ready');
+ const controls=panel.nextElementSibling;
+ if(controls?.classList.contains('video-actions')&&!controls.querySelector('[data-video-reload]')){
+ const reload=document.createElement('button');reload.type='button';reload.className='video-watch';reload.dataset.videoReload='';reload.textContent='Reload embedded player';reload.addEventListener('click',()=>startRelatedVideo(button));controls.append(reload);
+ }
+ status.textContent='Embedded video loaded. If YouTube reports an error, try reloading or use the direct link.';
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-video-play]');if(b)startRelatedVideo(b)});
+
+const CLASS_TICKERS=["ORCL", "SOFI", "CEG", "NVDA", "ELF", "CROX", "JNJ", "WMT", "GILD", "NBIX", "LLY", "TTWO", "CVX", "AAPL", "PLTR", "AVGO"], CLASS_DATES=["2026-08-03", "2026-08-04", "2026-08-05", "2026-08-06", "2026-08-07", "2026-08-10", "2026-08-11", "2026-08-12", "2026-08-13", "2026-08-14", "2026-08-17", "2026-08-18", "2026-08-19", "2026-08-20", "2026-08-21", "2026-08-24", "2026-08-25", "2026-08-26", "2026-08-27", "2026-08-28", "2026-08-31", "2026-09-01", "2026-09-02", "2026-09-03", "2026-09-04", "2026-09-08", "2026-09-09", "2026-09-10", "2026-09-11", "2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17", "2026-09-18", "2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11"]; let classInput=D.classImported?.rows||null,classKind=D.classImported?.kind||'';
+function classCard(){return card('Class portfolio / 16 holdings',`<p>Class holdings recovered from the earlier Portfolio Monitor project. Initial equal-dollar allocation (6.25% each) is inferred from September 9 weights, which agree to within 0.05 percentage points. Share counts and dollar amounts were not available. The recovered export lists 16 distinct tickers; actual duplicate student holdings and share weights have not been independently confirmed.</p><div class="notice"><b>Data coverage:</b> All 16 holdings now have observed November 2–December 11 adjusted closing prices (29 sessions / 28 returns), plus September 1, September 9 and December 11 raw price snapshots. Earlier daily class history is still incomplete. No missing prices are estimated.</div><p><b>Sep 1–9 observed class price return: +1.74%</b> (equal initial dollars, unadjusted closes, not the full holding-period return).</p>${table(['Ticker','Sector','Sep 1 close','Sep 9 close','Initial weight'],[["ORCL", "Information Technology", "141.32", "158.78", "6.25%"], ["SOFI", "Financials", "17.05", "18.22", "6.25%"], ["CEG", "Utilities", "280.31", "298.96", "6.25%"], ["NVDA", "Information Technology", "217.44", "230.36", "6.25%"], ["ELF", "Consumer Staples", "105.54", "109.67", "6.25%"], ["CROX", "Consumer Discretionary", "115.28", "117.53", "6.25%"], ["JNJ", "Health Care", "271.19", "275.23", "6.25%"], ["WMT", "Consumer Staples", "105.92", "107.14", "6.25%"], ["GILD", "Health Care", "149.92", "151.00", "6.25%"], ["NBIX", "Health Care", "156.76", "155.64", "6.25%"], ["LLY", "Health Care", "1160.00", "1149.36", "6.25%"], ["TTWO", "Communication Services", "216.68", "211.14", "6.25%"], ["CVX", "Energy", "211.05", "208.60", "6.25%"], ["AAPL", "Information Technology", "325.13", "319.97", "6.25%"], ["PLTR", "Information Technology", "179.92", "174.33", "6.25%"], ["AVGO", "Information Technology", "369.68", "357.89", "6.25%"]])}<h3>Sector allocation / hypothetical equal-weight replacement</h3>${table(['Sector','Before','After'],[["Communication Services", "6.25%", "0.00%"], ["Consumer Discretionary", "6.25%", "6.25%"], ["Consumer Staples", "12.50%", "18.75%"], ["Energy", "6.25%", "6.25%"], ["Financials", "6.25%", "6.25%"], ["Health Care", "25.00%", "25.00%"], ["Information Technology", "31.25%", "31.25%"], ["Utilities", "6.25%", "6.25%"]])}<p class="muted">Replacing the entire TTWO slot moves 6.25 percentage points from communication services to consumer staples at initial equal weights. This is a hypothetical comparison, not the current December weight or realized diversification effect.</p><h3>Class-wide analysis / latest available daily window</h3><div id="classRecentSummary"></div><h3>Candidate diversification / class portfolio</h3>${table(['Candidate','Corr. with class','Corr. excluding TTWO'],[["PG", "0.175", "0.157"], ["KO", "0.008", "-0.029"], ["PEP", "0.181", "0.114"]])}<p class="muted">November 2–December 11, 2026; 28 matched daily adjusted-price returns. Fixed estimated December weights; excluding TTWO renormalizes the other 15 weights. KO has the lowest correlation in this sample. Correlation alone does not establish expected returns or determine the preferred investment. <a href="data/class-portfolio/class_candidate_correlations.csv">Download calculated correlations</a>.</p><label>Fraction of current TTWO slot replaced by PEP (%)<input id="recentWeight" type="range" min="0" max="100" step="1" value="100"></label><div id="recentRisk" aria-live="polite"></div><h3>Class return heatmap</h3><p class="muted">Adjusted-price performance from November 2. Move the date slider or play through the observed trading sessions. September 1–December 11 price returns are shown separately below.</p><div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><button type="button" id="recentPlay">Play</button><label style="flex:1;min-width:160px">Date <span id="recentDate"></span><input id="recentDay" type="range" min="0" max="28" step="1" value="28"></label></div><div id="recentHeat" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:10px;margin:12px 0"></div><div id="recentSnapshot"></div><p><a href="data/class-portfolio/class_recent_adjusted_prices.csv">Daily price CSV</a> · <a href="data/class-portfolio/class_recent_metrics.json">Independent risk results</a> · <a href="data/class-portfolio/class_dec11_snapshot.csv">December weights / returns CSV</a></p><h3>Optional full-period class risk calculator</h3><p>Import all 93 daily observations, August 3–December 11, with 16 holdings, PEP and SPY. Use one consistent price convention. The calculator rejects missing dates and values, never forward-fills. The actual proposed trade remains a full replacement of the TTWO position; the simulation compares alternative allocations starting September 1.</p><p><a href="data/class-portfolio/class_prices_template.csv">Download CSV template</a> · <a href="data/class-portfolio/README.md">Data recovery and Excel instructions</a> · <a href="data/class-portfolio/class_historical_prices.csv">Recovered observations</a></p><div class="inputs"><label>Price convention<select id="classKind"><option value="">Select consistent convention</option><option value="adjusted">Adjusted closing prices</option><option value="raw">Unadjusted closing prices (price returns only)</option></select></label><label>Complete daily prices CSV<input id="classFile" type="file" accept=".csv,text/csv"></label><label>Fraction of TTWO slot replaced by PEP (%)<input id="classWeight" type="range" min="0" max="100" step="1" value="100"></label></div><div id="classResult" aria-live="polite">Awaiting complete dataset.</div><button id="classExport" type="button" disabled>Export website with imported data</button>`)}
+function classParse(txt){const lines=txt.replace(/^\uFEFF/,'').trim().split(/\r?\n/).filter(x=>x.trim());const split=x=>x.split(',').map(v=>v.trim().replace(/^"|"$/g,''));const hdr=split(lines.shift()).map(s=>s.toUpperCase());const need=['DATE','SPY','PEP',...CLASS_TICKERS];if(new Set(hdr).size!==hdr.length||need.some(k=>!hdr.includes(k)))throw Error('Missing or duplicate CSV columns. Use the supplied template.');const map=new Map();for(const ln of lines){const a=split(ln),date=a[hdr.indexOf('DATE')];if(map.has(date)||!CLASS_DATES.includes(date))throw Error('Duplicate or unexpected date '+date);let row={date};for(const t of need.slice(1)){let v=a[hdr.indexOf(t)];if(!v||!Number.isFinite(Number(v))||Number(v)<=0)throw Error('Missing or invalid '+t+' price on '+date);row[t]=Number(v)}map.set(date,row)}if(map.size!==CLASS_DATES.length)throw Error('Expected all '+CLASS_DATES.length+' trading dates; received '+map.size+'.');return CLASS_DATES.map(d=>map.get(d))}
+function classStats(rows,w){const start=rows[0],base=rows.map(r=>CLASS_TICKERS.reduce((s,t)=>s+r[t]/start[t]/16,0)),alt=rows.map(r=>CLASS_TICKERS.reduce((s,t)=>s+(t==='TTWO'?((1-w)*r.TTWO/start.TTWO+w*r.PEP/start.PEP):r[t]/start[t])/16,0)),spy=rows.map(r=>r.SPY/start.SPY),rest=rows.map(r=>CLASS_TICKERS.filter(t=>t!=='TTWO').reduce((s,t)=>s+r[t]/start[t]/15,0)),pep=rows.map(r=>r.PEP/start.PEP);const rets=a=>a.slice(1).map((v,i)=>v/a[i]-1),mean=a=>a.reduce((s,v)=>s+v,0)/a.length,cov=(a,b)=>{let x=mean(a),y=mean(b);return a.reduce((s,v,i)=>s+(v-x)*(b[i]-y),0)/(a.length-1)},sd=a=>Math.sqrt(cov(a,a)),corr=(a,b)=>{let den=sd(a)*sd(b);return den?cov(a,b)/den:NaN};const m=rets(spy),metrics=a=>{let r=rets(a),v=sd(r)*Math.sqrt(252);return [(a.at(-1)/a[0]-1)*100,v*100,cov(r,m)/cov(m,m),(mean(r)*252-.040486)/v,Math.min(...a.map((x,i)=>x/Math.max(...a.slice(0,i+1))-1))*100]};return {b:metrics(base),a:metrics(alt),c:corr(rets(rest),rets(pep)),corr,rets}}
+function updateClass(){const el=$('classResult');if(!el||!classInput)return;let weight=Number($('classWeight').value),w=weight/100,hold=classInput.filter(r=>r.date>='2026-09-01'),m=classStats(hold,w),full=classStats(classInput,w),names=['Return (%)','Annualized volatility (%)','Beta vs SPY','Sharpe','Max drawdown (%)'];let out=`<p>Replacing ${weight}% of TTWO’s initial 6.25% slot gives PEP ${fmt(6.25*w,2)}% initial class weight. ${E(classKind==='raw'?'Price returns only; dividends excluded.':'Adjusted-price return proxy.')}</p>${table(['Sep 1–Dec 11','Before','After'],names.map((n,i)=>[n,fmt(m.b[i],3),fmt(m.a[i],3)]))}${table(['Aug 3–Dec 11 / supplemental','Before','After'],names.slice(1,3).map((n,i)=>[n,fmt(full.b[i+1],3),fmt(full.a[i+1],3)]))}<p>PEP correlation with the other 15 holdings: ${fmt(m.c,3)}.</p>`;const ticks=[...CLASS_TICKERS,'PEP','SPY'],rs=ticks.map(t=>m.rets(hold.map(r=>r[t])));out+=`<h3>Class correlation matrix</h3>${table(['Ticker',...ticks],ticks.map((t,i)=>[t,...ticks.map((u,j)=>fmt(m.corr(rs[i],rs[j]),2))]))}`;el.innerHTML=out;let tb=el.querySelector('table:last-of-type');let tables=el.querySelectorAll('table');tb=tables[tables.length-1];tb?.querySelectorAll('tbody tr').forEach(row=>[...row.cells].slice(1).forEach(cell=>{let v=Number(cell.textContent);if(Number.isFinite(v))cell.style.backgroundColor=v<0?`rgba(242,92,138,${Math.abs(v)*.3})`:`rgba(43,183,179,${v*.65})`}))}
+function bindRecentClass(){const q=D.classRecent;if(!q||!$('recentWeight'))return;const rows=q.rows, snap=q.snapshot, ws=Object.fromEntries(snap.map(x=>[x.ticker,x.dec11_weight_pct/100]));const mean=a=>a.reduce((s,x)=>s+x,0)/a.length,cov=(a,b)=>{let x=mean(a),y=mean(b);return a.reduce((s,v,i)=>s+(v-x)*(b[i]-y),0)/(a.length-1)},sd=a=>Math.sqrt(cov(a,a)),corr=(a,b)=>cov(a,b)/(sd(a)*sd(b));const rs=rows.slice(1).map((r,i)=>Object.fromEntries([...CLASS_TICKERS,'PEP','SPY'].map(t=>[t,r[t]/rows[i][t]-1]))),base=rs.map(r=>CLASS_TICKERS.reduce((z,t)=>z+ws[t]*r[t],0)),sp=rs.map(r=>r.SPY),pep=rs.map(r=>r.PEP),rest=rs.map(r=>CLASS_TICKERS.filter(t=>t!=='TTWO').reduce((z,t)=>z+ws[t]*r[t]/(1-ws.TTWO),0));const metric=a=>[100*sd(a)*Math.sqrt(252),cov(a,sp)/cov(sp,sp)];const full=metric(base),up=()=>{let f=Number($('recentWeight').value)/100,alt=metric(base.map((r,i)=>r+ws.TTWO*f*(pep[i]-rs[i].TTWO)));$('recentRisk').innerHTML=`<p><b>TTWO slot replaced: ${fmt(f*100,0)}%</b> · PEP allocation: ${pct(100*ws.TTWO*f,2)} of the class portfolio (estimated current weights).</p>${table(['Nov 2–Dec 11 risk estimate','Before','After'],[['Annualized volatility',pct(full[0],2),pct(alt[0],2)],['Beta vs SPY',fmt(full[1],3),fmt(alt[1],3)]])}<p>PEP correlation with the current-weight class portfolio: <b>${fmt(corr(pep,base),3)}</b>; with the other 15 positions: <b>${fmt(corr(pep,rest),3)}</b>. TTWO correlation with the other 15 positions: <b>${fmt(corr(rs.map(r=>r.TTWO),rest),3)}</b> (same 28 returns).</p><p class="muted">Fixed December 11 price-only weights inferred from equal initial dollars; daily adjusted-price returns; sample covariance, volatility × √252. This is an illustrative historical risk estimate, not a realized portfolio return or future risk forecast.</p>`};$('classRecentSummary').innerHTML=`<p>29 complete observed price rows, 28 daily returns. The original September 1 acquisition date remains unchanged. December 11 TTWO weight is estimated at <b>${pct(100*ws.TTWO,2)}</b>, rather than its initial 6.25%. Selling it and buying PEP transfers that weight.</p>`;$('recentWeight').oninput=up;up();let timer=null;const slider=$('recentDay'),play=$('recentPlay'),paint=()=>{let i=Number(slider.value),row=rows[i];$('recentDate').textContent=row.date;$('recentHeat').innerHTML=[...CLASS_TICKERS,'PEP'].map(t=>{let v=100*(row[t]/rows[0][t]-1),alpha=Math.min(.60,Math.abs(v)/25*.60);return `<div style="border:1px ${t==='PEP'?'dashed':'solid'} var(--line);border-radius:12px;padding:12px;background:${v>=0?`rgba(43,183,179,${alpha})`:`rgba(242,92,138,${alpha})`}"><b>${t}</b>${t==='PEP'?' <small>(candidate)</small>':''}<div class="${cl(v)}">${sign(v)}</div></div>`}).join('')};slider.oninput=paint;paint();play.onclick=()=>{if(timer){clearInterval(timer);timer=null;play.textContent='Play';return}slider.value=0;paint();play.textContent='Pause';timer=setInterval(()=>{if(!slider.isConnected||Number(slider.value)>=rows.length-1){clearInterval(timer);timer=null;play.textContent='Play';return}slider.value=Number(slider.value)+1;paint()},420)};$('recentSnapshot').innerHTML=`<h3>Since acquisition / price-only snapshot</h3><p>September 1 to December 11 class price return: <b>${sign(q.metrics.class_since_purchase_price_return_pct)}</b>, assuming equal initial dollars, dividends excluded.</p>${table(['Holding','Sep 1 close','Dec 11 close','Price return','Dec 11 weight'],snap.map(x=>[E(x.ticker),money(x.sep1_close),money(x.dec11_close),sign(x.price_return_pct),pct(x.dec11_weight_pct,2)]))}`;}
+function bindClass(){bindRecentClass();let f=$('classFile');if(!f)return;$('classExport').disabled=!classInput;$('classExport').onclick=()=>{if(classInput){D.classImported={rows:classInput,kind:classKind};exportSite()}};if(classInput){$('classKind').value=classKind;updateClass()}$('classWeight').oninput=updateClass;$('classKind').onchange=()=>{classInput=null;delete D.classImported;$('classExport').disabled=true;$('classResult').textContent='Select the complete CSV again after changing price convention.';f.value=''};f.onchange=async()=>{try{classInput=null;delete D.classImported;$('classExport').disabled=true;classKind=$('classKind').value;if(!classKind)throw Error('Select the price convention first.');if(!f.files[0])return;classInput=classParse(await f.files[0].text());$('classExport').disabled=false;updateClass()}catch(e){$('classResult').textContent=e.message}}}
+
+function render(){let c=D.current,n=D.newStock,s=D.stats,rev=reverseSolve(),p=portfolio(),names=[c.ticker,n.ticker||'New stock','SPY','XLC'];let content=`<div class="hero"><div class="topline"><span>Equity research · EOS 2026</span><span>Market close / ${E(D.asOf)}</span></div><div class="eyebrow spaced">Investment committee / Merrick + Jaffee</div><h1>From growth<br>to <span class="hero-glow">value.</span></h1><p class="muted">${E(D.student)} · Current holding ${E(c.ticker)} · Acquisition / holding-period price window ${E(D.windowStart)} through ${E(D.asOf)} (rubric requests August–December) · Due December 14, 11:30 AM</p><div class="grid four spaced">${kpi('TTWO return',sign(s.TTWO.return),'Since purchase',cl(s.TTWO.return))}${kpi('SPY return',sign(s.SPY.return),'Dividend-adjusted',cl(s.SPY.return))}${kpi('TTWO beta',fmt(s.TTWO.beta,2),'71 daily returns')}${kpi('TTWO close',money(c.price),E(D.asOf))}</div><p class="notice">Investment briefing · Approved decisions and assumptions. AI-assisted evidence and verdict provenance are identified below. Data coverage and source limitations are disclosed throughout.</p></div>`;
+content+=`<div class="trade-grid"><div class="trade"><div class="trade-header"><span class="ticker">${E(c.ticker)}</span><span class="signal sell">${E(c.decision).toUpperCase()}</span></div><small>Take-Two Interactive · Communication Services</small><div class="quote"><div><small>Market close</small><strong>${money(c.price)}</strong></div><div><small>12-month target</small><strong>${money(c.target)}</strong></div></div></div><div class="trade"><div class="trade-header"><span class="ticker">${E(n.ticker)}</span><span class="signal">PROPOSED BUY</span></div><small>PepsiCo · Consumer Staples</small><div class="quote"><div><small>Market close</small><strong>${money(n.price)}</strong></div><div><small>12-month target</small><strong>${money(n.target)}</strong></div></div></div></div>`;
+content+=sec(1,`<div class="grid">${card(E(c.ticker)+': '+E(c.decision||'Pending')+' | 12-Month Price Target: '+(num(c.target)?'$'+fmt(c.target,0):'—'),`<div class="big">${c.decision?E(c.decision):pending('Keep / sell not entered')}</div><p>${E(c.name)} · ${E(c.sector)}</p><small>12-month price target</small><div class="big">${money(c.target)}</div><p>Target price return: ${num(c.target)?sign((c.target/c.price-1)*100):'—'}</p><p>Decision trigger: ${text(c.trigger)}</p><p class="muted"><small>Verdict text supplied by student; previously AI-assisted wording. Review against the course AI rules before submission.</small></p><p>${text(c.verdict,'Student verdict pending.')}</p>`)}${card(E(n.ticker||'New stock')+': Buy | 12-Month Price Target: '+(num(n.target)?'$'+fmt(n.target,0):'—'),`<div class="big">${n.ticker?E(n.ticker):pending('Stock not selected')}</div><p>${text(n.name)} · ${text(n.sector)}</p><small>12-month price target</small><div class="big">${money(n.target)}</div><p>Upside: ${num(n.target)&&num(n.price)&&n.price>0?sign((n.target/n.price-1)*100):'—'}</p><p>Target method: ${text(n.targetMethod)}</p><p class="muted"><small>Verdict text supplied by student; previously AI-assisted wording. Review against the course AI rules before submission.</small></p><p>${text(n.pitch,'Student pitch pending.')}</p><p class="muted">Illustrative annual dividend $5.92/share (student-pasted overview); target price return ${sign((n.target/n.price-1)*100)}, potential total return including that dividend ${sign(((n.target+5.92)/n.price-1)*100)}. Dividend and price target are not guaranteed.</p>`)}</div><div class="grid spaced">${Object.entries(c.reasoning).map(([k,v])=>card(k[0].toUpperCase()+k.slice(1),evidence(v,k))).join('')}</div>`);
+content+=card('TTWO earnings evidence / official results',`<div class="proof"><div><small>Q2 FY27 bookings</small><b>$1.60B</b></div><div><small>Year-over-year bookings</small><b>−18%</b></div><div><small>FY27 bookings guidance</small><b>$8.0–8.2B</b></div></div>${table(['GAAP Q2 results','FY27','FY26'],[['Net revenue ($B)','1.497','1.774'],['Gross margin','57.47%','55.28%'],['Operating margin','−7.85%','−5.52%'],['Net loss ($M)','54.0','133.9']])}<p class="muted">Reported Nov 9, 2026. Margins = profit divided by GAAP revenue. <a href="https://ir.take2games.com/node/32676" target="_blank" rel="noopener">Official earnings release</a>. Figures are research evidence, not the student's verdict.</p>`);
+content+=card('Source audit / December 13',`<p>TTWO’s September 30 Yahoo ratios (28.42× forward P/E, 34.83× EV/EBITDA) match indexed historical data. The newer Yahoo snapshot is 19.33× / 42.19×, versus Stock Analysis at 21.18× / 61.61×. Earlier student snapshots are preserved and not represented as current. NetEase’s Yahoo figures are 10.74× / 7.80×; Stock Analysis reports 11.29× / 6.68×. Different estimates and definitions are not interchangeable.</p><p>PepsiCo’s source shows $4.176B cash-flow D&A versus $3.407B EBITDA-derived D&A; the approved model uses 4.25% of sales as a forecast proxy. The balance-sheet share count of 1.364B is used as of September 5, 2026; the statistics page rounds a different share count to 1.38B. No silent changes to approved assumptions.</p><p>PepsiCo Q3 2026: reported sales +5.6%, organic sales +3.1%, reported EPS +17%, core EPS +2% (SEC release, October 8). TTWO Q2 recurrent consumer spending accounted for 81% of net bookings and, separately, 81% of GAAP net revenue (official release, November 9). These facts are evidence for student analysis, not a submitted verdict.</p><p class="muted">Remaining checks: exact historical Nintendo/Sony ratios, original TTWO collection dates, full candidate price transcription and student source review. Public video playback not tested.</p>`);
+content+=card('Macroeconomic evidence / December 9',`<div class="proof"><div><small>Fed target range</small><b>4.00–4.25%</b></div><div><small>December change</small><b>+25 bp</b></div><div><small>2027 median projection</small><b>4.6%</b></div></div><p>September's median 2027 projection was 4.1%. These are policy-rate projections, not a forecast of WACC. <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">FOMC statement</a> · <a href="https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm">Economic projections</a>.</p>`);
+content+=sec(2,card('PepsiCo / Food for Thought — Anne Tse',`${video()}<p class="muted">${text(D.videoCaption,'Add the video title, source and duration.')+(!D.videoUrl&&D.videoCandidate?' · '+link(D.videoCandidate,'Candidate: CEO discusses PepsiCo growth strategy (check duration and embedding)'):'')}</p>`));let priceRows=normalizePrices();content+=sec(3,card('Indexed total return / start = 100',`${priceRows.length>=2?lines(priceRows,[{key:'ttwo',label:c.ticker,color:'#F25C8A'},{key:'new',label:n.ticker||'New stock',color:'#1E4FA3'},{key:'spy',label:'SPY',color:'#8A8F98'}],{label:'Indexed stock performance'}):`<p class="pending">Daily price data not imported. These are the supplied period returns, not a daily price chart.</p>${bars([{label:c.ticker,value:s.TTWO.return},{label:'SPY',value:s.SPY.return},{label:'XLC',value:s.XLC.return}])}`}<p class="muted">As of ${E(D.asOf)}. TTWO: Excel STOCKHISTORY close (no dividend per supplied notes). SPY/XLC: Yahoo adjusted close. PEP: student-supplied Yahoo adjusted close screenshots; verify transcription. Dec 9–11 TTWO/SPY/XLC extension: Stock Analysis; all nine values cross-checked Dec 13. Earlier series and screenshot transcription still require student review.</p>`));
+content+=`<div class="grid spaced">${card('Investment value / adjustable starting amount',`<div class="inputs"><label>Starting investment ($)<input id="investAmount" type="number" min="1" step="100" value="10000"></label><label>Show benchmark<select id="investBench"><option value="yes">Include SPY</option><option value="no">Hide SPY</option></select></label></div><div id="investmentPlot"></div><small>Adjusted closes model dividend reinvestment; no fees or taxes. This chart starts Sep 1 (purchase date); the separate supplemental chart covers August–December.</small>`)}${card('Drawdown from running peak',`<div id="drawdownPlot"></div><small>Each series is the percentage below its own historical peak, using the same aligned daily prices.</small>`)}</div>`;
+content+=card('August–December price history / supplemental',`${lines([{"date": "2026-08-03", "ttwo": 100.0, "new": 100.0, "spy": 100.0}, {"date": "2026-08-04", "ttwo": 97.989, "new": 99.62, "spy": 101.803}, {"date": "2026-08-05", "ttwo": 95.823, "new": 99.391, "spy": 101.6}, {"date": "2026-08-06", "ttwo": 94.828, "new": 99.148, "spy": 101.437}, {"date": "2026-08-07", "ttwo": 100.551, "new": 99.563, "spy": 102.058}, {"date": "2026-08-10", "ttwo": 103.435, "new": 98.639, "spy": 102.027}, {"date": "2026-08-11", "ttwo": 102.182, "new": 99.126, "spy": 101.701}, {"date": "2026-08-12", "ttwo": 99.123, "new": 99.334, "spy": 101.956}, {"date": "2026-08-13", "ttwo": 98.678, "new": 100.709, "spy": 102.667}, {"date": "2026-08-14", "ttwo": 100.734, "new": 100.831, "spy": 102.464}, {"date": "2026-08-17", "ttwo": 98.556, "new": 99.004, "spy": 101.98}, {"date": "2026-08-18", "ttwo": 98.878, "new": 100.358, "spy": 101.291}, {"date": "2026-08-19", "ttwo": 96.692, "new": 102.113, "spy": 101.503}, {"date": "2026-08-20", "ttwo": 97.96, "new": 101.755, "spy": 100.651}, {"date": "2026-08-21", "ttwo": 97.744, "new": 102.757, "spy": 101.062}, {"date": "2026-08-24", "ttwo": 95.248, "new": 103.61, "spy": 100.766}, {"date": "2026-08-25", "ttwo": 95.015, "new": 101.891, "spy": 101.088}, {"date": "2026-08-26", "ttwo": 95.227, "new": 101.833, "spy": 101.11}, {"date": "2026-08-27", "ttwo": 95.044, "new": 100.064, "spy": 101.773}, {"date": "2026-08-28", "ttwo": 96.019, "new": 101.031, "spy": 101.542}, {"date": "2026-08-31", "ttwo": 89.619, "new": 100.508, "spy": 101.238}, {"date": "2026-09-01", "ttwo": 88.387, "new": 100.115, "spy": 100.542}, {"date": "2026-09-02", "ttwo": 88.166, "new": 100.634, "spy": 100.988}, {"date": "2026-09-03", "ttwo": 87.347, "new": 100.276, "spy": 102.046}, {"date": "2026-09-04", "ttwo": 87.575, "new": 99.617, "spy": 101.653}, {"date": "2026-09-08", "ttwo": 87.004, "new": 100.21, "spy": 101.094}, {"date": "2026-09-09", "ttwo": 86.127, "new": 98.937, "spy": 100.624}, {"date": "2026-09-10", "ttwo": 88.501, "new": 98.907, "spy": 100.021}, {"date": "2026-09-11", "ttwo": 87.893, "new": 98.666, "spy": 100.875}, {"date": "2026-09-14", "ttwo": 90.928, "new": 98.681, "spy": 100.425}, {"date": "2026-09-15", "ttwo": 86.441, "new": 98.073, "spy": 99.963}, {"date": "2026-09-16", "ttwo": 86.4, "new": 97.232, "spy": 99.522}, {"date": "2026-09-17", "ttwo": 85.915, "new": 96.742, "spy": 100.651}, {"date": "2026-09-18", "ttwo": 83.806, "new": 93.911, "spy": 100.781}, {"date": "2026-09-21", "ttwo": 85.629, "new": 93.801, "spy": 102.343}, {"date": "2026-09-22", "ttwo": 83.838, "new": 94.957, "spy": 102.327}, {"date": "2026-09-23", "ttwo": 84.161, "new": 94.225, "spy": 101.59}, {"date": "2026-09-24", "ttwo": 82.798, "new": 92.755, "spy": 101.507}, {"date": "2026-09-25", "ttwo": 82.17, "new": 93.106, "spy": 102.059}, {"date": "2026-09-28", "ttwo": 82.541, "new": 93.011, "spy": 101.299}, {"date": "2026-09-29", "ttwo": 82.717, "new": 93.143, "spy": 101.113}, {"date": "2026-09-30", "ttwo": 84.642, "new": 91.724, "spy": 100.905}, {"date": "2026-10-01", "ttwo": 83.059, "new": 90.911, "spy": 101.085}, {"date": "2026-10-02", "ttwo": 82.696, "new": 91.116, "spy": 101.832}, {"date": "2026-10-05", "ttwo": 82.994, "new": 90.948, "spy": 102.519}, {"date": "2026-10-06", "ttwo": 82.615, "new": 90.992, "spy": 103.083}, {"date": "2026-10-07", "ttwo": 83.218, "new": 89.558, "spy": 102.835}, {"date": "2026-10-08", "ttwo": 85.405, "new": 92.894, "spy": 102.4}, {"date": "2026-10-09", "ttwo": 87.065, "new": 91.175, "spy": 103.014}, {"date": "2026-10-12", "ttwo": 85.181, "new": 91.694, "spy": 102.952}, {"date": "2026-10-13", "ttwo": 81.713, "new": 92.141, "spy": 102.94}, {"date": "2026-10-14", "ttwo": 82.084, "new": 93.567, "spy": 101.827}, {"date": "2026-10-15", "ttwo": 85.409, "new": 92.923, "spy": 102.117}, {"date": "2026-10-16", "ttwo": 83.736, "new": 95.177, "spy": 100.987}, {"date": "2026-10-19", "ttwo": 83.59, "new": 96.676, "spy": 101.414}, {"date": "2026-10-20", "ttwo": 84.316, "new": 97.005, "spy": 101.754}, {"date": "2026-10-21", "ttwo": 84.095, "new": 97.496, "spy": 102.289}, {"date": "2026-10-22", "ttwo": 84.769, "new": 100.488, "spy": 101.081}, {"date": "2026-10-23", "ttwo": 83.088, "new": 98.271, "spy": 100.553}, {"date": "2026-10-26", "ttwo": 82.949, "new": 98.044, "spy": 101.268}, {"date": "2026-10-27", "ttwo": 82.105, "new": 96.625, "spy": 101.835}, {"date": "2026-10-28", "ttwo": 79.661, "new": 95.996, "spy": 102.186}, {"date": "2026-10-29", "ttwo": 78.886, "new": 96.837, "spy": 101.795}, {"date": "2026-10-30", "ttwo": 77.573, "new": 99.405, "spy": 99.991}, {"date": "2026-11-02", "ttwo": 78.36, "new": 101.636, "spy": 99.512}, {"date": "2026-11-03", "ttwo": 79.539, "new": 99.354, "spy": 99.809}, {"date": "2026-11-04", "ttwo": 85.213, "new": 103.085, "spy": 101.458}, {"date": "2026-11-05", "ttwo": 87.032, "new": 103.297, "spy": 96.985}, {"date": "2026-11-06", "ttwo": 87.648, "new": 102.302, "spy": 97.288}, {"date": "2026-11-09", "ttwo": 84.601, "new": 102.69, "spy": 99.59}, {"date": "2026-11-10", "ttwo": 91.634, "new": 103.948, "spy": 99.223}, {"date": "2026-11-11", "ttwo": 94.354, "new": 104.182, "spy": 100.532}, {"date": "2026-11-12", "ttwo": 92.576, "new": 102.968, "spy": 100.176}, {"date": "2026-11-13", "ttwo": 92.931, "new": 105.272, "spy": 99.812}, {"date": "2026-11-16", "ttwo": 87.077, "new": 105.989, "spy": 97.904}, {"date": "2026-11-17", "ttwo": 83.186, "new": 102.792, "spy": 96.91}, {"date": "2026-11-18", "ttwo": 88.358, "new": 102.682, "spy": 96.614}, {"date": "2026-11-19", "ttwo": 85.111, "new": 100.612, "spy": 94.718}, {"date": "2026-11-20", "ttwo": 85.662, "new": 101.724, "spy": 91.27}, {"date": "2026-11-23", "ttwo": 85.401, "new": 101.483, "spy": 95.568}, {"date": "2026-11-24", "ttwo": 89.908, "new": 103.275, "spy": 95.103}, {"date": "2026-11-25", "ttwo": 92.735, "new": 104.175, "spy": 94.828}, {"date": "2026-11-27", "ttwo": 93.91, "new": 104.665, "spy": 96.365}, {"date": "2026-11-30", "ttwo": 96.924, "new": 102.916, "spy": 96.974}, {"date": "2026-12-01", "ttwo": 98.217, "new": 102.258, "spy": 97.785}, {"date": "2026-12-02", "ttwo": 98.018, "new": 102.324, "spy": 97.76}, {"date": "2026-12-03", "ttwo": 93.494, "new": 100.978, "spy": 97.802}, {"date": "2026-12-04", "ttwo": 94.791, "new": 101.08, "spy": 96.334}, {"date": "2026-12-07", "ttwo": 94.648, "new": 100.7, "spy": 95.415}, {"date": "2026-12-08", "ttwo": 96.773, "new": 100.297, "spy": 95.841}, {"date": "2026-12-09", "ttwo": 98.107, "new": 99.829, "spy": 95.893}, {"date": "2026-12-10", "ttwo": 92.107, "new": 98.154, "spy": 93.081}, {"date": "2026-12-11", "ttwo": 94.62, "new": 98.008, "spy": 93.318}],[{key:'ttwo',label:'TTWO',color:'#F25C8A'},{key:'new',label:'PEP',color:'#1E4FA3'},{key:'spy',label:'SPY',color:'#8A8F98'}],{label:'Indexed extended series'})}<p class="muted">Indexed to August 3 = 100. Derived August adjustment factors need verification. September 1 remains the purchase date, so this does not replace the since-purchase chart.</p>`);
+let statRows=[['Return','return',sign],['Annualized volatility','volatility',pct],['Beta vs SPY','beta',v=>fmt(v,2)],['Correlation vs SPY','correlation',v=>fmt(v,2)],['Sharpe ratio','sharpe',v=>fmt(v,2)],['Maximum drawdown','drawdown',pct]];let corr=D.stats.candidateCorrelation;content+=sec(4,`${card('Risk statistics',table(['Measure',c.ticker,n.ticker||'New stock','SPY','XLC'],statRows.map(([a,k,f])=>[a,...['TTWO','new','SPY','XLC'].map(x=>f(s[x][k]))]))+`<p class="muted">Risk-free rate: ${pct(D.riskFreePct,2)} (average DTB3 through Dec 7, unchanged). ${E(D.maxDrawdownNote)}</p>`)}<div class="grid spaced">${card('Correlation matrix',table(['Asset',c.ticker,n.ticker||'New stock','SPY'],[[E(c.ticker),'1.00',fmt(corr,2),fmt(s.TTWO.correlation,2)],[E(n.ticker||'New stock'),fmt(corr,2),n.ticker?'1.00':'—',fmt(s.new.correlation,2)],['SPY',fmt(s.TTWO.correlation,2),fmt(s.new.correlation,2),'1.00']]))}${card('Return attribution / TTWO',bars(Object.entries(D.attribution).map(([label,value])=>({label,value})))+`<small>Components sum to ${sign(Object.values(D.attribution).reduce((a,b)=>a+b,0))}; supplied return ${sign(s.TTWO.return)}. Approximate attribution, not a fitted factor model.</small>`)}</div><div class="grid spaced">${card('Largest TTWO daily moves',table(['Date / event','Return'],D.events.map(e=>[E(e.date)+' · '+E(e.label),`<span class="${cl(e.return)}">${sign(e.return)}</span>`])))}${card('TTWO valuation comparison',comp(D.currentComps)+`<p class="muted">Sep 30 is a quarter-end proxy, not the exact purchase date. Dec 9 and Dec 13 indexed snapshots are labeled separately; do not mix providers or dates.</p>`)}</div>${card('Reverse DCF / TTWO',`<div class="grid three">${kpi('Base annual FCF','$'+fmt(D.reverse.baseFcf,1)+'M')}${kpi('Implied growth',rev?pct(rev.growth,1):'—','Calculated from stated inputs')}${kpi('Year 5 FCF',rev?'$'+fmt(rev.fcf/1000,2)+'B':'—','Calculated from stated inputs')}</div><p class="muted">Five years, ${pct(D.reverse.discountPct,2)} discount rate, ${pct(D.reverse.terminalPct,1)} terminal growth. Legacy workbook convention: CAPM cost of equity with net debt subtracted is methodologically mixed. Alternative equity cash-flow proxy assumes zero net borrowing, discounts at cost of equity and does not subtract net debt: ${pct(equityProxySolve().growth,2)} implied annual growth and $${fmt(equityProxySolve().fcf/1000,2)}B year-five cash flow. OCF minus capex is not strictly FCFE; use FCFF/WACC for an enterprise valuation.</p><p class="notice">Supplied summary: ~${fmt(D.reverse.reportedGrowthPct,0)}% growth and $${fmt(D.reverse.reportedTargetFcfLow/1000,1)}–${fmt(D.reverse.reportedTargetFcfHigh/1000,1)}B year-five FCF. Reconcile the computed outputs against your Excel model before submission.</p>`)}`);
+content+=card('August–December supplemental risk window',`<p>93 prices, 92 daily returns, Aug 3–Dec 11. August closes were rescaled to align with the existing adjusted-close series; corporate-action alignment requires confirmation. The Sep 1 acquisition and verdict remain unchanged.</p>${table(['Ticker','Annualized volatility','Beta vs SPY'],[["TTWO", "43.21%", "0.325"], ["PEP", "20.95%", "-0.059"], ["SPY", "17.99%", "1.000"], ["XLC", "21.29%", "0.705"], ["PG", "19.05%", "0.010"], ["KO", "16.69%", "-0.132"]])}<p>TTWO–PEP correlation: 0.268. <a href="data/August_December_2026_Aligned_Prices.csv">Extended series</a> · <a href="data/August_2026_Price_Notes.txt">Method and sources</a>.</p>`);
+content+=card('TTWO price-target workbench / student assumptions',`<p class="muted">Illustrative forward-earnings method. December 8 price $237.24 divided by the December 9 forward P/E 23.72 implies forward EPS of $10.00. Enter your own future EPS and target multiple; this tool does not set your verdict or target.</p><div class="inputs"><label>Future EPS ($)<input id="targetEPS" type="number" step="0.01" min="0" value="10"></label><label>Target P/E (×)<input id="targetPE" type="number" step="0.1" min="0" value="24"></label></div><div id="ttwoTargetPreview" class="spaced"></div>`);
+let fundamentals=[['Revenue','revenue','$M','#087c71'],['Operating margin','margin','%','#5070a9'],['Free cash flow','fcf','$M','#bf8533']];content+=sec(5,`<div class="grid three">${fundamentals.map(([label,key,unit,color])=>card(label+' ('+unit+')',lines(D.financials,[{key,label,color}],{includeZero:true,label}))).join('')}</div>${card('Financial statement evidence / student-supplied',table(['Metric ($M unless noted)','FY23','FY24','FY25','TTM'],[['Revenue','91,471','91,854','93,925','98,241'],['Gross profit','49,739','50,419','51,152','53,371'],['Operating income','13,996','14,881','14,983','15,764'],['Net income','9,074','9,578','8,240','10,896'],['Operating cash flow','13,442','12,507','12,087','14,569'],['Capex','5,518','5,318','4,415','4,098'],['Net debt','37,058','38,485','43,498','40,718'],['Interest expense','828','926','1,121','1,106']])+`<p class="muted">TTM ended Sep 5, 2026. Historical standardized data supplied by Andres from Stock Analysis; compare with the annual reports and 10-Q. FCF = operating cash flow minus capital expenditures, not FCFF.</p>`)}${card('Segment revenue / TTM ($M)',table(['Segment','Revenue','Share'],[['North America Foods','27,517','28.0%'],['North America Beverages','29,538','30.1%'],['International Beverage Franchise','5,327','5.4%'],['EMEA','19,298','19.6%'],['Latin America Foods','11,579','11.8%'],['Asia Pacific Foods','4,982','5.1%']])+`<p class="muted">Source: student-pasted overview, Sep 5, 2026 TTM.</p>`)}<p class="muted">Use the last three annual reports and latest quarterly report for ${E(n.ticker||'your new stock')}. Enter yearly revenue and FCF in millions, margin in percent.</p><div class="grid spaced">${[['Sector forces','sectorForces'],['Rate behavior','rateBehavior'],['Revenue','revenueExplanation'],['Profit margins','marginExplanation'],['Costs / +10% sales','costExplanation'],['Cash generation','cashExplanation'],['ROIC vs cost of capital','returnsExplanation'],['Funding','fundingExplanation']].map(([a,k])=>card(a,evidence(n[k],k))).join('')}</div>`);
+content+=card('Business evidence / calculations',`<div class="proof"><div><small>FY23–25 revenue CAGR</small><b>${pct((Math.pow(93925/91471,1/2)-1)*100,2)}</b></div><div><small>TTM FCF margin</small><b>${pct(10471/98241*100,2)}</b></div><div><small>Net debt / EBITDA</small><b>${fmt(40718/19171,2)}×</b></div></div><p><b>Operating leverage test:</b> assuming 55% of operating costs vary with unit sales, a 10% increase in revenue raises EBIT from $15.764B to $${fmt((15764+98241*.10-(98241-15764)*.55*.10)/1000,2)}B (+${pct((98241*.10-(98241-15764)*.55*.10)/15764*100,1)}). This is a sensitivity assumption, not PepsiCo's disclosed cost structure.</p><p><b>Cash-flow bridge:</b> FY2025 to TTM operating cash flow rose $2.482B; capex declined $0.317B. Together these explain the $2.799B increase in FCF.</p><p><b>Credit illustration:</b> total debt $51.881B; if all debt hypothetically refinanced at 6%, annual interest would be $${fmt(51.881*.06,2)}B and EBIT coverage ${fmt(15.764/(51.881*.06),2)}×. Not an immediate maturity forecast.</p><p class="muted">Sources: student-pasted Stock Analysis financial statements (TTM Sep 5, 2026); calculations use those supplied figures. Provider ROIC 20.16% cross-checked; 7.25% WACC is a student-approved assumption, not a provider estimate. Definitions may differ.</p>`);
+content+=card('Cash flow and funding / source cross-check',table(['$M','FY2023','FY2024','FY2025','TTM Sep 2026'],[['Reported FCF','7,924','7,189','7,672','10,471'],['Cash dividends paid','6,682','7,229','7,638','7,881'],['FCF less dividends','1,242','−40','34','2,590'],['Net debt issued (repaid)','4,770','695','3,748','1,018'],['Cash-flow D&A','3,359','3,616','3,918','4,176']])+`<p class="muted">Stock Analysis cash flow statement, checked Dec 13, 2026. <a href="https://stockanalysis.com/stocks/pep/financials/cash-flow-statement/" target="_blank" rel="noopener">Review original data</a>. FCF excludes borrowing; FCF less dividends is before buybacks and acquisitions. D&A convention remains a forecast assumption.</p>`);
+content+=sec(6,`<div class="notice">Custom five-year FCFF model; the teacher's template was unavailable. Enter student-sourced inputs and reconcile against the accompanying Excel model before submission. All currency inputs are in millions except value per share. Approved assumptions dated Dec 13: tax 20.1%, D&A 4.25%, capex 5%, incremental NWC 3%. Historical D&A scope and WACC rationale require review. Use the editor to test alternative assumptions.</div><div class="grid">${card('Scenario assumptions',`<label>Scenario<select id="scenario">${['bear','base','bull'].map(x=>`<option value="${x}" ${x===scenario?'selected':''}>${x[0].toUpperCase()+x.slice(1)}</option>`).join('')}</select></label><div class="inputs spaced">${[['Revenue growth (%)','growth'],['EBIT margin (%)','margin'],['Discount rate (%)','discount'],['Terminal growth (%)','terminal']].map(([a,k])=>`<label>${a}<input type="number" step="0.1" id="dcf-${k}" value="${live&&num(live[k])?live[k]:''}" placeholder="Enter %"></label>`).join('')}</div><p><button id="resetCase">Reset scenario</button> <button id="saveCase">Save scenario to data</button></p><h3 class="spaced">Shared model inputs</h3><div class="inputs">${[['Base revenue ($M)','baseRevenue'],['Net debt ($M)','netDebt'],['Shares outstanding (M)','shares'],['Tax rate (%)','taxPct'],['D&A / revenue (%)','daPct'],['Capex / revenue (%)','capexPct'],['Incremental NWC / change in revenue (%)','nwcPct']].map(([a,k])=>`<label>${a}<input type="number" step="any" id="shared-${k}" value="${num(D.dcf[k])?D.dcf[k]:''}"></label>`).join('')}</div><small>Use unlevered cash flow and WACC. Changes are saved locally; export when finished.</small>`)}${card('Estimated equity value / share',`<div class="big pos" id="dcfPrice">—</div><p id="dcfUpside" class="muted"></p><div id="dcfDetail"></div>`)}</div><div class="grid spaced">${card('Three-case valuation',`<div id="caseTable"></div>`)}${card('Sensitivity / selected scenario',`<div id="sensitivity"></div><small>Discount rate and terminal growth vary by 0.5 and 1 percentage point.</small>`)}</div>${card('Excel ↔ website input handoff',`<p class="muted">In PepsiCo_DCF_Final.xlsx, enter your shared inputs in Inputs B7:B10 and assumptions in B14:D17 (bear/base/bull). Paste the 4×3 Excel assumptions block below. Enter the same tax, D&A, capex and working-capital percentages in the shared inputs above.</p><textarea id="excelBlock" rows="4" placeholder="Paste 4 rows × 3 columns from Excel"></textarea><div class="actions spaced"><button id="importBlock">Import assumptions</button><button id="exportBlock">Download assumptions TSV</button></div><p id="blockStatus" class="muted"></p><small>Excel base-case output: DCF!B23. Copy that value into section 9 for reconciliation.</small>`)}${card('DCF projection',`<div id="projection"></div>`)}${card('New stock competitors / provisional research',comp(D.newComps)+`<p class="muted">PEP forward P/E is student-supplied; other multiples are data pulls awaiting student verification. Stock Analysis, December 11 closing-price snapshot.</p>`)}`);
+content+=card('Scenario assumption rationale / technical notes',`<p><b>Bear:</b> 1% growth, 14.5% operating margin and 2% terminal growth test slower growth and margin compression. <b>Base:</b> 3% growth and 16% margin approximate recent organic growth and the supplied TTM operating margin. <b>Bull:</b> 4.5% growth and 17% margin test stronger demand and operating leverage. WACC is held constant at 7.25% so the operating assumptions drive the scenario comparison. These are illustrative model assumptions, not predictions. Confirm your rationale against company filings.</p>`);content+=card('Discount rate construction / assumptions',`<p>Market equity = $133.97 × 1.364B = $182.73B; gross debt proxy = $51.881B. Weights are approximately 77.9% equity and 22.1% debt.</p><p>Illustrative CAPM: 4.93% + 0.60 × 5% = 7.93%. Estimated marginal borrowing cost: 6.0%; after tax = 4.794%. Weighted result ≈ 7.24%, rounded to the approved 7.25% model input.</p><p class="muted">0.60 beta is a conservative modeling assumption, not the observed short-window beta. ERP and borrowing cost are assumptions. Book debt proxies for market debt. FRED 10-year yield observed Dec 10, 2026.</p>`);
+content+=sec(7,`<div class="grid">${card('Credit & funding',`<p><small>Current holding rating</small><br>${E(D.credit.ttwoRating)}</p><p><small>New stock rating</small><br>${text(n.creditRating)}</p><p>Interest coverage: ${num(n.interestCoverage)?fmt(n.interestCoverage,2)+'×':'—'}</p>${evidence(n.creditExplanation,'creditExplanation')}`)}${card('+100 bp discount-rate stress',`<div class="big" id="rateStress">—</div><div id="rateDetail" class="muted"></div><small>Only the discount rate changes; operating assumptions are held constant. Uses the selected DCF scenario.</small>`)}</div>${card('Treasury yields / observed points',`${lines(D.treasury,[{key:'bill',label:'3-month T-bill (DTB3)',color:'#087c71'},{key:'tenYear',label:'10-year Treasury (DGS10)',color:'#bf8533'}],{suffix:'%',digits:2,label:'Treasury yields'})}<p class="muted">FRED observed points only; December 8–10 extension awaits student verification. Latest displayed observation December 10 (released December 11). Lines connect available points; not a complete daily series.</p><p><small>Feature inspired by Brandon’s earlier class briefing.</small></p>`)}`);
+content+=sec(8,`<div class="grid">${card('Candidate screening',table(['Candidate','Corr. vs TTWO','Return','Volatility','Beta','70/30 vol.'],D.candidates.map(r=>[E(r.ticker||'Pending'),fmt(r.correlation,3),sign(r.returnPct),pct(r.volatility,2),fmt(r.beta,3),pct(r.portfolioVolatility,2)]))+`<p class="muted">Student-supplied Yahoo adjusted closes, Sep 1–Dec 11, 2026; 71 daily returns. 70/30 weights are a comparison assumption only. Screenshot transcription should be checked against original data.</p>`)}${card('Proposed allocation',`<label>Illustrative new stock weight (%)<input type="number" min="0" max="100" step="1" id="weight" value="${num(trialWeight??n.weightPct)?(trialWeight??n.weightPct):''}" placeholder="Enter your allocation"></label><p class="muted">TTWO weight = 100% minus new stock weight. This models a two-stock portfolio with no cash; use 100% new stock for a full sale/replacement. The class holdings are recovered; the class-wide risk calculator below includes a shorter observed daily window and accepts complete daily prices. This control models the position only.</p><div id="allocation"></div>`)}</div>${card('Portfolio Decision',`<p>${text(n.portfolioDecision,'Student portfolio explanation pending.')}</p>`)}${card('Before versus after',`<div id="portfolioTable"></div><p class="muted">Portfolio variance uses both volatilities and their pairwise return correlation. Portfolio beta is the weighted average. The correlation is calculated from the supplied daily returns; allocation is your decision.</p><div class="notice">The preceding verdict describes volatility of the individual holding, not the whole class portfolio. Student-approved trade: sell TTWO and hold 100% PEP. Changing the control only explores alternative weights. This is a lower-volatility single-stock replacement, not a diversified portfolio. The hypothetical 50/50 mix below is a separate test of the diversification requirement.</div><div class="spaced">${table(['Comparison','TTWO weight','PEP weight','Volatility','Beta'],[['Original','100%','0%',pct(s.TTWO.volatility,2),fmt(s.TTWO.beta,3)],['Hypothetical mix','50%','50%',pct(Math.sqrt(.25*s.TTWO.volatility**2+.25*s.new.volatility**2+.5*s.TTWO.volatility*s.new.volatility*D.stats.candidateCorrelation),2),fmt((s.TTWO.beta+s.new.beta)/2,3)],['Approved replacement','0%','100%',pct(s.new.volatility,2),fmt(s.new.beta,3)]])}</div>`)}<div class="grid spaced">${card('Risks, ranked',`<ol>${n.risks.map((x,i)=>`<li>${x?text(x):i===0?E('Interest-rate sensitivity: identified as the greatest concern in the supplied verdict; +100 bp WACC lowers base value to $126.93.'):E(i===1?'Rank 2 to decide: consider consumer volume/pricing weakness and margin pressure.':'Rank 3 to decide: consider input-cost, debt/refinancing or execution risk.')}</li>`).join('')}</ol>`)}${card('Bear case / response',evidence(n.bearArgument,'bearArgument'))}</div>`);
+content=content.slice(0,-10)+classCard()+"</section>";
+content+=sec(9,`<div class="grid">${card('Beta model test',table(['Stock','Calculated','Yahoo'],[[E(c.ticker),fmt(s.TTWO.beta,2),fmt(D.tests.yahooBetaTTWO,2)],[E(n.ticker||'New stock'),fmt(s.new.beta,2),fmt(D.tests.yahooBetaNew,2)]])+`<p>TTWO explanation: ${text(D.tests.betaExplanation,'Your interpretation pending. Method: covariance of daily stock and SPY returns divided by SPY variance; 71 daily observations versus Yahoo’s five years of monthly returns. A single volatile session can materially change a short-window estimate.')}</p><p>New stock explanation: ${text(D.tests.newBetaExplanation,'Your interpretation pending. The same short-window versus long-window comparison applies to PEP.')} <small>PEP Yahoo 0.31 confirmed in indexed results; Stock Analysis separately reports 0.30. Full Yahoo page access was limited.</small></p>`)}${card('Excel reconciliation / base case',`<label>Excel base-case value per share<input id="excelVal" type="number" step="0.01" value="${num(D.dcf.excelValue)?D.dcf.excelValue:''}" placeholder="Enter verified Excel value"></label><div id="reconciliation" class="spaced"></div><p class="muted">Compare both outputs rounded to cents. Excel cells DCF!B11, B23, B35, B24. A match tests implementation, not forecast accuracy. The original workbook’s cached formula values and an independent FCFF calculation were compared on December 13; Excel itself was not rerun. <a href="spreadsheets/PepsiCo_DCF_Final.xlsx">Download DCF workbook</a> · <a href="MODEL_VERIFICATION.md">Verification notes</a>.</p><p>${text(D.dcf.templateNotes,'Enter formula mapping / model notes.')}</p>`)}</div>`);
+content+=sec(10,`<div class="grid">${card('Source register',`<ul class="source-list">${D.sources.map(x=>`<li>${safeUrl(x.url)?link(x.url,x.label):E(x.label)} · ${x.date?E(x.date):pending('Date needed')}</li>`).join('')}</ul><p class="muted">Confirm exact filing links, price download dates and original source values. AI cross-checks are not independent student verification.</p><p><a href="SOURCES.md">Source audit</a> · <a href="REASONING_REFERENCE.md">AI-assisted supporting notes</a> · <a href="data/Candidate_Prices_Dec11.csv">Candidate prices CSV</a> · <a href="spreadsheets/TTWO_Part1_Dec11.xlsx">TTWO workbook</a></p>`)}${card('Build log and development record',`<p><a href="BUILD_LOG.md">Open repository build log (Markdown)</a></p>${D.buildLogUrl?`<p>${link(D.buildLogUrl,'Open student-maintained build log')}</p>`:''}<p class="muted">The linked and embedded record is AI-assisted; student-maintained entries remain separate.</p>`)}</div>${card('Development timeline and technical record',`<p>AI-assisted reconstruction of the project development record, assembled from the conversation, supplied files and technical audits. Dates describe the project stages, not a claim of independent daily logging. This record is not a substitute for the student-maintained log required by the assignment.</p><h4>December 14 update</h4><p>AI-assisted recovery of 29 complete daily observations for all 16 class holdings, PEP and SPY; current-weight class risk comparison and date-slider heatmap added. Source register and data files document the limited observation window.</p><h4>Development timeline</h4><ul><li><strong>December 9 — TTWO valuation and risk:</strong> Initial historical return, volatility, beta, peer multiples and reverse DCF work. The Dec. 9 valuation observations were retained as dated snapshots rather than represented as Dec. 11 values.</li><li><strong>December 11 — Website and model update:</strong> Updated the equity analysis through the December 11 close. The website framework linked the price series, risk measures and valuation calculations.</li><li><strong>December 12 — Candidate screening:</strong> Compared PepsiCo, Coca-Cola and Procter &amp; Gamble using supplied historical prices and valuation evidence. Separated the acquisition window from the requested full August–December window.</li><li><strong>December 13 — PEP DCF and investment decision:</strong> Reviewed PepsiCo financial statements and challenged the forecast assumptions. Andres selected TTWO SELL ($240), PEP BUY ($155), and full replacement with PEP. He approved the three DCF scenarios and chose interest-rate sensitivity as his primary risk.</li><li><strong>December 13 — Website revisions and verification:</strong> Implemented the requested Miami Art Deco styling, Poiret One headings, the selected PepsiCo interview, and the supplied verdict. Reconciled cached spreadsheet outputs against independent calculations. Prepared a static repository with supporting files and source documentation.</li></ul><h4>AI prompts (paraphrased)</h4><ul><li>Compare volatility, beta and correlations of candidate investments.</li><li>Build an interactive bear/base/bull DCF and WACC sensitivity test.</li><li>Challenge growth, operating margins and discount-rate assumptions.</li><li>Verify the website outputs against the spreadsheet and identify source inconsistencies.</li><li>Apply the Miami Streamline design, change the heading font to Poiret One, embed the video and organize the GitHub repository.</li></ul><h4>Corrections and checks</h4><ul><li><strong>Price series and beta:</strong> Adjusted prices were used for the return comparison. The short-window beta calculation was distinguished from Yahoo’s five-year monthly beta.</li><li><strong>Reverse DCF:</strong> An earlier formula issue was corrected; remaining cash-flow-definition and discount-rate limitations were documented rather than hidden.</li><li><strong>Operating cash flow:</strong> Corrected an earlier attribution of the free cash flow improvement to capital expenditure. Approximately 89% of the increase came from operating cash flow.</li><li><strong>Recurring spending:</strong> Corrected the denominator: TTWO recurrent consumer spending was 81% of bookings, not revenue.</li><li><strong>Valuation assumptions:</strong> The initial bull estimate of $274.86 fell to $185.89 after revising assumptions. Kept WACC constant across the final scenarios.</li><li><strong>Credit and valuation sources:</strong> Distinguished provider-specific multiples and dated observations. December 7 is the reported TTWO upgrade date, not a verified Moody’s action date.</li></ul><h4>Source register and timing</h4><ul><li><strong>Yahoo Finance:</strong> Supplied adjusted price observations and external beta comparisons; direct access was limited during cross-checking.</li><li><strong>Stock Analysis:</strong> Financial statement figures and peer multiples; dates vary by observation. See source register.</li><li><strong>SEC and company investor relations:</strong> Earnings releases and credit evidence; see linked filings in SOURCES.md.</li><li><strong>FRED:</strong> Treasury yield observations; Dec. 10 rates released Dec. 11. Full daily series not supplied to this version.</li><li><strong>PepsiCo video:</strong> Selected interview: https://www.youtube.com/watch?v=kl3bj5eEQ-E; hosted playback and duration remain to be tested.</li></ul><p><a href="SOURCES.md">Source register and dated observations</a>.</p><h4>Model verification</h4><p>Bear $114.76 · Base $160.01 · Bull $185.89 · WACC +1 pp $126.93. <a href="MODEL_VERIFICATION.md">Verification notes</a>.</p><h4>Reflection reference</h4><p>Andres identified DCF assumption sensitivity as a key lesson. The base value moves from $160.01 to $126.93 when WACC rises from 7.25% to 8.25%; the revised bull value is $185.89. These are supporting examples for his own reflection, not a claim that he independently wrote this entry.</p><h4>AI assistance and student decisions</h4><p>ChatGPT and Claude assisted with coding, formulas, research and source cross-checking, technical audits, explanations, stress-testing and drafting portions of the verdict and supporting analysis. Andres provided research material, chose the investments, price targets, allocation and reconsideration trigger, and approved the final model assumptions. This record was assembled with AI assistance.</p><h4>Classmate acknowledgment</h4><p>Brandon’s Treasury yield chart from an earlier market briefing inspired the credit and interest-rate chart.</p><h4>Limitations</h4><p>August equity observations for six series and inferred class initial weights were recovered; full class daily prices, the teacher’s original DCF template and independently written student assessments remain incomplete. The model uses a custom spreadsheet. The exact date of the Moody’s action and some historical multiples remain unverified. The public website, external fonts and video playback have not been tested on a hosted URL.</p>`)}`);$('app').innerHTML=content+`<footer>CATALYST DESK / Educational briefing · Student data as supplied · No live market feed</footer>`;const corrCard=[...document.querySelectorAll('#s4 .card')].find(el=>el.querySelector('h3')?.textContent==='Correlation matrix');if(corrCard){const t=corrCard.querySelector('table');t.classList.add('corr-heat');t.querySelectorAll('tbody tr').forEach(row=>[...row.cells].slice(1).forEach(cell=>{let v=Number(cell.textContent);if(Number.isFinite(v)){cell.classList.add('heat');let a=Math.min(1,Math.abs(v));cell.style.backgroundColor=v<0?`rgba(242,92,138,${a*.3})`:`rgba(43,183,179,${a})`;}}));let caption=document.createElement('p');caption.className='chart-caption';caption.textContent='Correlation: white = zero; turquoise = positive; pale pink = negative.';corrCard.append(caption);}bind();bindExtras();bindClass();updateDcf();updatePortfolio()}
+function updateDcf(){let m=D.dcf,c=live||m.cases[scenario],r=dcf(c);$('dcfPrice').textContent=r?money(r.price):'—';$('dcfUpside').textContent=r&&num(D.newStock.price)&&D.newStock.price>0?'Implied upside: '+sign((r.price/D.newStock.price-1)*100):'Enter model assumptions and current price.';$('dcfDetail').innerHTML=r?`<p>PV explicit cash flows: $${fmt(r.pv,1)}M</p><p>PV terminal value: $${fmt(r.pvt,1)}M</p>`:pending('Missing or invalid inputs (discount rate must exceed terminal growth).');$('caseTable').innerHTML=table(['Case','Value/share'],['bear','base','bull'].map(k=>[E(k),money(dcf(k===scenario?c:m.cases[k])?.price)]));$('sensitivity').innerHTML=[c.discount,c.terminal].every(num)?table(['WACC / g',...[-1,-.5,0,.5,1].map(x=>pct(c.terminal+x,2))],[-1,-.5,0,.5,1].map(a=>[pct(c.discount+a,2),...[-1,-.5,0,.5,1].map(b=>{let v=dcf({...c,discount:c.discount+a,terminal:c.terminal+b});return v?(a===0&&b===0?`<strong class="highlight">${money(v.price)}</strong>`:money(v.price)):'—'})])):pending('Enter discount and terminal growth.');$('projection').innerHTML=r?table(['Year','Revenue ($M)','FCFF ($M)','PV FCFF ($M)'],r.rows.map(x=>[x.t,fmt(x.rev,1),fmt(x.fcf,1),fmt(x.discounted,1)])):pending();let stress=r?dcf({...c,discount:c.discount+1}):null;$('rateStress').textContent=stress&&r?money(stress.price):'—';$('rateDetail').textContent=stress&&r?`Selected case ${money(r.price)} → stressed ${money(stress.price)} (${r.price!==0?sign((stress.price/r.price-1)*100):'n/a'})`:'Enter the DCF assumptions to run the test.';let base=dcf(scenario==='base'?c:m.cases.base),excel=m.excelValue;let match=base&&num(excel)&&base.price.toFixed(2)===excel.toFixed(2);$('reconciliation').innerHTML=base&&num(excel)?`<p>Website ${money(base.price)} · Excel ${money(excel)}</p><b class="${match?'pos':'neg'}">${match?'BASE CASE MATCH TO CENT':'BASE CASE DOES NOT MATCH'}</b>${table(['Test','Website','Excel','Result'],[...['bear','base','bull'].map(k=>{let v=dcf(k===scenario?c:m.cases[k])?.price,x=k==='base'?excel:m.excelCases?.[k];return [k,money(v),money(x),num(v)&&num(x)?(v.toFixed(2)===x.toFixed(2)?'Match':'Mismatch'):'Pending']}),['Base +1 pp WACC',money(dcf({...((scenario==='base'?c:m.cases.base)),discount:(scenario==='base'?c:m.cases.base).discount+1})?.price),money(m.excelStress),dcf({...((scenario==='base'?c:m.cases.base)),discount:(scenario==='base'?c:m.cases.base).discount+1})?.price?.toFixed(2)===m.excelStress?.toFixed(2)?'Match':'Mismatch']])}`:pending('Awaiting both model values. Excel base value: DCF!B23.');}
+function updatePortfolio(){let p=portfolio(),w=trialWeight??D.newStock.weightPct;$('allocation').innerHTML=num(w)&&w>=0&&w<=100?`<div class="bartrack spaced" style="height:18px;display:flex"><div style="background:var(--teal);width:${100-w}%;border-radius:3px"></div><div style="background:var(--gold);width:${w}%;border-radius:3px"></div></div><p class="legend">TTWO ${pct(100-w,0)} · ${E(D.newStock.ticker||'New stock')} ${pct(w,0)}</p>`:pending('Enter allocation.');$('portfolioTable').innerHTML=table(['Metric','Before','After'],[['Volatility',pct(D.stats.TTWO.volatility),p?pct(p.vol):'—'],['Beta',fmt(D.stats.TTWO.beta,2),p?fmt(p.beta,2):'—']])+(p?`<p class="${p.vol<D.stats.TTWO.volatility?'pos':'neg'}">Volatility change: ${p.vol-D.stats.TTWO.volatility>0?'+':''}${fmt(p.vol-D.stats.TTWO.volatility,1)} percentage points.</p>`:'<p class="pending">Need new stock volatility, beta and correlation with TTWO.</p>')}
+function val(el){return el.value.trim()===''?null:Number(el.value)}function persist(){try{localStorage.setItem('catalyst-eos-2026-final-merged-v1',JSON.stringify(D))}catch{}}function bind(){ ['baseRevenue','netDebt','shares','taxPct','daPct','capexPct','nwcPct'].forEach(k=>$('shared-'+k).oninput=()=>{D.dcf[k]=val($('shared-'+k));persist();updateDcf()}); $('scenario').onchange=e=>{scenario=e.target.value;live=structuredClone(D.dcf.cases[scenario]);render()};['growth','margin','discount','terminal'].forEach(k=>$('dcf-'+k).oninput=()=>{live[k]=val($('dcf-'+k));updateDcf()});$('resetCase').onclick=()=>{live=structuredClone(D.dcf.cases[scenario]);render()};$('saveCase').onclick=()=>{D.dcf.cases[scenario]=structuredClone(live);persist();updateDcf();$('saveCase').textContent='Saved';};$('weight').oninput=()=>{trialWeight=val($('weight'));updatePortfolio()};$('excelVal').oninput=()=>{D.dcf.excelValue=val($('excelVal'));persist();updateDcf()}}
+function download(name,body,mime){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([body],{type:mime}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+function exportSite(){let root=document.documentElement.cloneNode(true);root.querySelector('#briefing-data').textContent=JSON.stringify(D,null,2).replace(/</g,'\\u003c');root.querySelector('#app').innerHTML='';root.querySelector('#nav').innerHTML='';root.querySelector('#editor').removeAttribute('open');root.querySelector('#studentDialog').removeAttribute('open');root.querySelector('#studentFields').innerHTML='';root.querySelector('#jsonText').textContent='';download('index.html','<!doctype html>'+root.outerHTML,'text/html')}
+function openEditor(){ $('jsonText').value=JSON.stringify(D,null,2);$('editError').textContent='';$('editor').showModal() }
+function parseCsv(t,mode){let rows=t.trim().replace(/^\uFEFF/,'').split(/\r?\n/).map(l=>l.split(',').map(s=>s.trim().replace(/^"|"$/g,'')));let heads=rows.shift().map(s=>s.toLowerCase());let fields=mode==='rate'?['date','bill','tenyear']:['date','ttwo','spy','xlc','new'];if(!heads.includes('date')||!fields.slice(1).some(k=>heads.includes(k)))throw Error('Headers: '+fields.join(', '));let seen=new Set();return rows.filter(r=>r[0]).map(r=>{let obj={};fields.forEach(k=>{let i=heads.indexOf(k),v=i<0?'':r[i]??'';let key=k==='tenyear'?'tenYear':k;obj[key]=k==='date'?v:v===''?null:Number(v);if(k!=='date'&&obj[key]!==null&&!num(obj[key]))throw Error('Non-numeric '+key+' value: '+v)});if(!/^\d{4}-\d{2}-\d{2}$/.test(obj.date)||seen.has(obj.date))throw Error('Use unique YYYY-MM-DD dates.');seen.add(obj.date);return obj}).sort((a,b)=>a.date.localeCompare(b.date))}
+let importMode='';function pick(mode){importMode=mode;$('fileInput').accept=mode==='json'?'.json':'.csv,text/csv';$('fileInput').value='';$('fileInput').click()};$('fileInput').onchange=async()=>{try{let f=$('fileInput').files[0];if(!f)return;let body=await f.text(),draft=JSON.parse($('jsonText').value);if(importMode==='json')draft=JSON.parse(body);else draft[importMode==='rate'?'treasury':'prices']=parseCsv(body,importMode);$('jsonText').value=JSON.stringify(draft,null,2);$('editError').textContent='';}catch(e){$('editError').textContent=e.message}};$('editBtn').onclick=openEditor;$('exportBtn').onclick=exportSite;$('closeEdit').onclick=()=>$('editor').close();$('csvBtn').onclick=()=>pick('prices');$('rateBtn').onclick=()=>pick('rate');$('jsonBtn').onclick=()=>pick('json');$('saveJson').onclick=()=>download('briefing-data.json',$('jsonText').value,'application/json');$('apply').onclick=()=>{let old=D;try{let candidate=JSON.parse($('jsonText').value);D=candidate;live=structuredClone(D.dcf.cases[scenario]);render();persist();$('editor').close()}catch(e){D=old;live=structuredClone(D.dcf.cases[scenario]);render();$('editError').textContent='Check data structure: '+e.message}};$('nav').innerHTML=sections.map((s,i)=>`<a href="#s${i+1}"><span>${String(i+1).padStart(2,'0')}</span>${E(s)}</a>`).join('');live=structuredClone(D.dcf.cases[scenario]);
+const studentFields=[['TTWO decision (Keep or Sell)','current.decision','select'],['TTWO price target ($)','current.target','number'],['TTWO change-of-mind trigger','current.trigger','text'],['TTWO verdict paragraph','current.verdict','textarea'],...['earnings','economy','competition','market'].map(k=>['TTWO reasoning: '+k,'current.reasoning.'+k,'textarea']),['PEP price target ($)','newStock.target','number'],['PEP price target method','newStock.targetMethod','text'],['PEP portfolio weight (%)','newStock.weightPct','number'],['PEP investment pitch','newStock.pitch','textarea'],['Portfolio decision explanation','newStock.portfolioDecision','textarea'],...Object.entries({sectorForces:'Sector forces',rateBehavior:'Interest rates',revenueExplanation:'Revenue drivers',marginExplanation:'Margins',costExplanation:'Costs and +10% sales scenario',cashExplanation:'Cash generation',returnsExplanation:'ROIC versus WACC',fundingExplanation:'Funding',creditExplanation:'Credit',bearArgument:'Bear argument and response'}).map(([k,v])=>['PEP: '+v,'newStock.'+k,'textarea']),...['0','1','2'].map((k,i)=>['PEP ranked risk '+(i+1),'newStock.risks.'+k,'text']),['TTWO beta explanation','tests.betaExplanation','textarea'],['PEP beta explanation','tests.newBetaExplanation','textarea'],['Video URL (1–3 minutes)','videoUrl','text'],['Video title / duration / source','videoCaption','text'],['Your build log URL','buildLogUrl','text']];
+function pathGet(path){return path.split('.').reduce((o,k)=>o?.[k],D)}
+function pathSet(path,value){let keys=path.split('.'),last=keys.pop(),o=keys.reduce((o,k)=>o[k],D);o[last]=value}
+function openStudent(){ $('studentFields').innerHTML=studentFields.map(([label,path,type],i)=>{let v=pathGet(path);return `<label style="display:block;margin:12px 0">${E(label)}${type==='textarea'?`<textarea id="student-${i}" rows="3">${E(v??'')}</textarea>`:type==='select'?`<select id="student-${i}">${['','Keep','Sell'].map(x=>`<option value="${x}" ${x===v?'selected':''}>${x||'Choose yourself'}</option>`).join('')}</select>`:`<input id="student-${i}" type="${type==='number'?'number':'text'}" ${type==='number'?'step="any"':''} value="${E(v??'')}">`}</label>`}).join('');$('studentDialog').showModal()}
+function bindExtras(){
+ let r=normalizePrices(),series=[{key:'ttwo',label:'TTWO',color:'#087c71'},{key:'new',label:'PEP',color:'#bf8533'},{key:'spy',label:'SPY',color:'#5070a9'}];
+ const plot=()=>{let a=Number($('investAmount').value);if(!Number.isFinite(a)||a<=0){$('investmentPlot').innerHTML=pending('Enter a positive starting value.');return}let chosen=$('investBench').value==='yes'?series:series.slice(0,2);let data=r.map(row=>({date:row.date,...Object.fromEntries(chosen.map(x=>[x.key,num(row[x.key])?a*row[x.key]/100:null]))}));$('investmentPlot').innerHTML=lines(data,chosen,{label:'Growth of investment',digits:0})+`<p>${chosen.map(x=>`${x.label}: <b>${money(data.at(-1)?.[x.key])}</b>`).join(' · ')}</p>`};
+ $('investAmount').oninput=plot;$('investBench').onchange=plot;plot();let peaks={};let dd=r.map(row=>({date:row.date,...Object.fromEntries(series.map(x=>{let v=row[x.key];if(!num(v))return [x.key,null];peaks[x.key]=Math.max(peaks[x.key]??v,v);return [x.key,100*(v/peaks[x.key]-1)]}))}));$('drawdownPlot').innerHTML=lines(dd,series,{suffix:'%',label:'Drawdown'});
+ const pricePreview=()=>{let eps=val($('targetEPS')),pe=val($('targetPE'));$('ttwoTargetPreview').innerHTML=num(eps)&&num(pe)&&eps>=0&&pe>0?`<div class="big">${money(eps*pe)}</div><p>Upside versus Dec 11 close: ${sign((eps*pe/D.current.price-1)*100)}</p>`:pending('Enter your own EPS and target multiple.')};$('targetEPS').oninput=pricePreview;$('targetPE').oninput=pricePreview;pricePreview();
+ const keys=['growth','margin','discount','terminal'],names=['bear','base','bull'];$('importBlock').onclick=()=>{let rows=$('excelBlock').value.trim().split(/\r?\n/).map(r=>r.trim().split(/\t|,| +/).map(x=>x.trim()===''?NaN:Number(x)));if(rows.length!==4||rows.some(r=>r.length!==3||r.some(v=>!Number.isFinite(v)))||names.some((_,i)=>rows[2][i]<=rows[3][i]||rows[0][i]<=-100||rows[2][i]<=-100||rows[3][i]<=-100)){ $('blockStatus').textContent='Expected four numeric rows of three values. WACC must exceed terminal growth.';return}for(let i=0;i<3;i++)D.dcf.cases[names[i]]=Object.fromEntries(keys.map((k,j)=>[k,rows[j][i]]));live=structuredClone(D.dcf.cases[scenario]);persist();render();$('blockStatus').textContent='Imported all three cases. Check the shared model inputs.'};$('exportBlock').onclick=()=>download('DCF_assumptions.tsv',keys.map(k=>names.map(n=>D.dcf.cases[n][k]??'').join('\t')).join('\n'),'text/tab-separated-values');
+}
+$('studentBtn').onclick=openStudent;$('studentCancel').onclick=()=>$('studentDialog').close();$('studentSave').onclick=()=>{studentFields.forEach(([_,path,type],i)=>{let el=$('student-'+i);pathSet(path,type==='number'?val(el):el.value.trim())});trialWeight=null;persist();$('studentDialog').close();render()};
+
+render();
+const navLinks=[...document.querySelectorAll('#nav a')];
+if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{entries.filter(e=>e.isIntersecting).forEach(e=>{e.target.classList.add('arrive');navLinks.forEach(a=>a.classList.toggle('active',a.hash==='#'+e.target.id))})},{rootMargin:'-15% 0px -65% 0px'});document.querySelectorAll('.section').forEach(el=>observer.observe(el));}
+</script></body></html>
