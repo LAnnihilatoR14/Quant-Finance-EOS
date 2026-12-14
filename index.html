@@ -33,7 +33,8 @@ html.public-view header .actions{display:none} html.public-view #saveCase,html.p
 .video-poster .video-play:hover{background:#163b7d;color:#fff}.video-poster .video-play:focus-visible{outline:2px solid var(--teal-text);outline-offset:2px}.video-poster .video-play:disabled{opacity:.65;cursor:wait}
 .video-poster .video-status{margin:0;font-size:13px;line-height:1.5;color:var(--ink-muted)}
 </style><script>if(location.protocol!=="file:"&&!new URLSearchParams(location.search).has("edit")){document.documentElement.classList.add("public-view")}</script></head><body><header><div class="top"><div class="brand">CATALYST<span style="font-weight:400"> DESK</span></div><div class="tag">Quantitative finance / EOS 2026</div><div class="actions"><button id="studentBtn">Student inputs</button><button id="editBtn">Advanced data</button><button id="exportBtn" class="primary">Export site</button></div></div><nav id="nav" aria-label="Briefing sections"></nav></header><div class="layout"><main id="app"></main></div><dialog id="editor"><h2>Briefing data editor</h2><p class="muted">Edit the JSON fields below. Leave unknown numbers as null. Your changes are saved in this browser when you apply them; Export site embeds them into a publishable HTML file. For price history, import a CSV using the buttons below.</p><div class="actions"><button id="csvBtn">Import price CSV</button><button id="rateBtn">Import Treasury CSV</button><button id="jsonBtn">Import JSON</button><button id="saveJson">Download JSON</button></div><textarea id="jsonText" spellcheck="false" aria-label="JSON data"></textarea><p id="editError" class="neg" role="alert"></p><div class="actions"><button id="apply" class="primary">Apply changes</button><button id="closeEdit">Cancel</button></div><input id="fileInput" type="file" hidden></dialog>
-<dialog id="studentDialog"><h2>Student decision &amp; research inputs</h2><p class="muted">Write your own judgments here. Save to update the briefing; export the site to make the changes portable. Blank fields remain pending.</p><div id="studentFields"></div><div class="actions spaced"><button id="studentSave" class="primary">Save to briefing</button><button id="studentCancel">Cancel</button></div></dialog><script id="briefing-data" type="application/json">{
+<dialog id="studentDialog"><h2>Student decision &amp; research inputs</h2><p class="muted">Write your own judgments here. Save to update the briefing; export the site to make the changes portable. Blank fields remain pending.</p><div id="studentFields"></div><div class="actions spaced"><button id="studentSave" class="primary">Save to briefing</button><button id="studentCancel">Cancel</button></div></dialog><script id="briefing-data" type="application/json">
+{
   "student": "Andres",
   "asOf": "2026-12-11",
   "windowStart": "2026-09-01",
@@ -60,7 +61,7 @@ html.public-view header .actions{display:none} html.public-view #saveCase,html.p
     "sector": "Consumer Staples",
     "price": 133.97,
     "target": 155,
-    "targetMethod": "Student-selected $155 target, rounded from a cross-check of $160.01 base DCF and illustrative 17\u00d7 $8.89 forward EPS ($151.13). EPS and multiple are assumptions, not verified future results.",
+    "targetMethod": "Student-selected $155 target, rounded from a cross-check of $160.01 base DCF and illustrative 17× $8.89 forward EPS ($151.13). EPS and multiple are assumptions, not verified future results.",
     "pitch": "I selected PepsiCo because its valuation offers greater potential upside at a lower level of historical volatility. Its forward P/E of 15.82x is approximately 21% below the average of its selected competitors. Although Coca-Cola and Procter & Gamble demonstrated lower correlations with TTWO, I believe PepsiCo's valuation discount presents a more attractive investment opportunity. My $155 price target combines my base-case DCF valuation of $160.01 with an earnings-multiple valuation of approximately $151. This represents potential price appreciation of 15.70%, excluding dividends.\n\nMy greatest concern is PepsiCo's sensitivity to interest rates. Increasing the WACC from 7.25% to 8.25% reduces its estimated intrinsic value to $126.93, demonstrating how dependent the valuation is on its underlying assumptions. Despite this risk, I believe PepsiCo offers a more attractive balance of potential return and risk than TTWO.",
     "sectorForces": "",
     "rateBehavior": "",
@@ -70,15 +71,15 @@ html.public-view header .actions{display:none} html.public-view #saveCase,html.p
     "cashExplanation": "",
     "returnsExplanation": "",
     "fundingExplanation": "",
-    "creditRating": "A+ (S&P), A1 (Moody\u2019s), stable outlooks \u2014 SEC senior-note term sheet, Oct 9, 2026 (EUR notes).",
+    "creditRating": "A+ (S&P), A1 (Moody’s), stable outlooks — SEC senior-note term sheet, Oct 9, 2026 (EUR notes).",
     "interestCoverage": 14.253164556962025,
     "creditExplanation": "",
     "risks": [
-      "",
-      "",
-      ""
+      "Interest-rate and valuation sensitivity. Raising WACC from 7.25% to 8.25% lowers the base DCF from $160.01 to $126.93, a 20.7% decline in modeled value. The stressed value is 5.3% below the December 11 share price. Higher borrowing costs and more attractive bond yields could also pressure the stock.",
+      "Weak demand and limited pricing power. North American beverage volume declined 2% in Q3. Further price increases could weaken demand or encourage customers to switch to competitors or private-label alternatives. Sustained volume weakness would undermine the base case's 3% annual revenue growth assumption.",
+      "Margin compression and operating execution. Q3 core operating margin contracted by about 35 basis points. Higher ingredient, packaging or distribution costs, or increased promotional spending, could prevent PepsiCo from sustaining a 16% operating margin. The bear scenario's 14.5% margin and 1% growth illustrate how weaker operations could reduce intrinsic value."
     ],
-    "bearArgument": "",
+    "bearArgument": "Bear case: PepsiCo's valuation discount may reflect weaker growth rather than a mispriced stock. North American beverage volume declined 2% and core operating margin contracted by about 35 basis points in Q3. If revenue grows only 1% annually and operating margin falls to 14.5%, with 2% terminal growth, the bear DCF falls to $114.76, approximately 14.3% below the $133.97 share price.\n\nCounterargument: Q3 organic revenue growth of 3.1% and TTM operating margin of 16.05% support the base assumptions of 3% growth and a 16% margin, although neither guarantees future performance. TTM free cash flow of $10.47B and interest coverage of 14.25x indicate capacity to absorb some operating pressure. The $155 target implies 15.7% price upside, compared with the modeled bear-case downside of 14.3%, so the margin of safety is modest rather than overwhelming. PepsiCo's lower historical volatility strengthens the relative case against TTWO, but persistent volume weakness, margin deterioration or rising discount rates would warrant reassessing the thesis.",
     "weightPct": 100,
     "portfolioDecision": "I would sell my entire TTWO position and reallocate the capital to PepsiCo. Based on historical returns, this reduces annualized portfolio volatility from 44% to 22.28%, a reduction of approximately 49.4%. Although this decision does not eliminate single-stock concentration risk, I believe PepsiCo's lower valuation and greater estimated upside justify the reallocation."
   },
@@ -162,7 +163,7 @@ html.public-view header .actions{display:none} html.public-view #saveCase,html.p
       "ev": 34.83
     },
     {
-      "name": "TTWO / Dec 9 (student\u2019s earlier snapshot)",
+      "name": "TTWO / Dec 9 (student’s earlier snapshot)",
       "pe": 23.72,
       "ev": 42.2
     },
@@ -853,11 +854,11 @@ html.public-view header .actions{display:none} html.public-view #saveCase,html.p
   "tests": {
     "yahooBetaTTWO": 0.82,
     "yahooBetaNew": 0.31,
-    "betaExplanation": "Daily stock/SPY covariance divided by daily SPY variance over 71 returns differs from Yahoo\u2019s five-year monthly calculation in sample length, frequency and exposure to recent company-specific events. The published value is not expected to equal the short-window result.",
-    "newBetaExplanation": "Same daily regression calculation as TTWO. The negative short-window estimate does not establish a permanently negative beta. Yahoo\u2019s five-year monthly beta is 0.31; the model uses a separate approved WACC assumption."
+    "betaExplanation": "Daily stock/SPY covariance divided by daily SPY variance over 71 returns differs from Yahoo’s five-year monthly calculation in sample length, frequency and exposure to recent company-specific events. The published value is not expected to equal the short-window result.",
+    "newBetaExplanation": "Same daily regression calculation as TTWO. The negative short-window estimate does not establish a permanently negative beta. Yahoo’s five-year monthly beta is 0.31; the model uses a separate approved WACC assumption."
   },
   "videoUrl": "https://www.youtube.com/watch?v=kl3bj5eEQ-E",
-  "videoCaption": "PepsiCo / Food for Thought: Anne Tse on how local flavors are shaping PepsiCo\u2019s growth story in APAC. Reported duration: 2:50 (confirm on YouTube before submission). The company\u2019s official article is dated September 16, 2026. Management perspective on local consumer tastes, product innovation and international growth; not independent investment research. Confirm embedded playback on the public site.",
+  "videoCaption": "PepsiCo / Food for Thought: Anne Tse on how local flavors are shaping PepsiCo’s growth story in APAC. Reported duration: 2:50 (confirm on YouTube before submission). The company’s official article is dated September 16, 2026. Management perspective on local consumer tastes, product innovation and international growth; not independent investment research. Confirm embedded playback on the public site.",
   "buildLogUrl": "",
   "sources": [
     {
@@ -881,22 +882,22 @@ html.public-view header .actions{display:none} html.public-view #saveCase,html.p
       "url": "https://fred.stlouisfed.org/"
     },
     {
-      "label": "Stock Analysis / TTWO balance sheet and FCF \u2014 original collection date not recorded",
+      "label": "Stock Analysis / TTWO balance sheet and FCF — original collection date not recorded",
       "date": "",
       "url": "https://stockanalysis.com/stocks/ttwo/financials/"
     },
     {
-      "label": "Stock Analysis / TTWO Dec 9\u201311 price extension (all three closing/adjusted closing prices matched Dec 13 audit)",
+      "label": "Stock Analysis / TTWO Dec 9–11 price extension (all three closing/adjusted closing prices matched Dec 13 audit)",
       "date": "2026-12-12",
       "url": "https://stockanalysis.com/stocks/ttwo/history/"
     },
     {
-      "label": "Stock Analysis / SPY Dec 9\u201311 price extension (all three closing/adjusted closing prices matched Dec 13 audit)",
+      "label": "Stock Analysis / SPY Dec 9–11 price extension (all three closing/adjusted closing prices matched Dec 13 audit)",
       "date": "2026-12-12",
       "url": "https://stockanalysis.com/etf/spy/history/"
     },
     {
-      "label": "Stock Analysis / XLC Dec 9\u201311 price extension (all three closing/adjusted closing prices matched Dec 13 audit)",
+      "label": "Stock Analysis / XLC Dec 9–11 price extension (all three closing/adjusted closing prices matched Dec 13 audit)",
       "date": "2026-12-12",
       "url": "https://stockanalysis.com/etf/xlc/history/"
     },
@@ -916,62 +917,62 @@ html.public-view header .actions{display:none} html.public-view #saveCase,html.p
       "url": "https://finance.yahoo.com/quote/PEP/history/"
     },
     {
-      "label": "PepsiCo annual and quarterly reports \u2014 student review pending",
+      "label": "PepsiCo annual and quarterly reports — student review pending",
       "date": "",
       "url": "https://investors.pepsico.com/investors/earnings/index.html"
     },
     {
-      "label": "PepsiCo Q3 2026 Form 10-Q \u2014 research link",
+      "label": "PepsiCo Q3 2026 Form 10-Q — research link",
       "date": "2026-10-08",
       "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000048/pep-20260905.htm"
     },
     {
-      "label": "PEP Yahoo five-year monthly beta 0.31 \u2014 indexed result checked Dec 13",
+      "label": "PEP Yahoo five-year monthly beta 0.31 — indexed result checked Dec 13",
       "date": "2026-12-13",
       "url": "https://finance.yahoo.com/quote/PEP/key-statistics/"
     },
     {
-      "label": "PEP financial overview \u2014 student-pasted; TTM Sep 5",
+      "label": "PEP financial overview — student-pasted; TTM Sep 5",
       "date": "2026-12-13",
       "url": "https://stockanalysis.com/stocks/pep/financials/"
     },
     {
-      "label": "PEP income statement \u2014 student-pasted",
+      "label": "PEP income statement — student-pasted",
       "date": "2026-12-13",
       "url": "https://stockanalysis.com/stocks/pep/financials/income-statement/"
     },
     {
-      "label": "PEP balance sheet \u2014 student-pasted",
+      "label": "PEP balance sheet — student-pasted",
       "date": "2026-12-13",
       "url": "https://stockanalysis.com/stocks/pep/financials/balance-sheet/"
     },
     {
-      "label": "PEP cash flow \u2014 D&A, dividends paid and FCF checked against displayed table; student review pending",
+      "label": "PEP cash flow — D&A, dividends paid and FCF checked against displayed table; student review pending",
       "date": "2026-12-13",
       "url": "https://stockanalysis.com/stocks/pep/financials/cash-flow-statement/"
     },
     {
-      "label": "PEP statistics \u2014 EV/EBITDA and ROIC; matched displayed provider ratios; provider figures cross-checked Dec 13; student review required",
+      "label": "PEP statistics — EV/EBITDA and ROIC; matched displayed provider ratios; provider figures cross-checked Dec 13; student review required",
       "date": "2026-12-13",
       "url": "https://stockanalysis.com/stocks/pep/statistics/"
     },
     {
-      "label": "KO statistics \u2014 matched displayed provider ratios; provider figures cross-checked Dec 13; student review required",
+      "label": "KO statistics — matched displayed provider ratios; provider figures cross-checked Dec 13; student review required",
       "date": "2026-12-13",
       "url": "https://stockanalysis.com/stocks/ko/statistics/"
     },
     {
-      "label": "KDP statistics \u2014 matched displayed provider ratios; provider figures cross-checked Dec 13; student review required",
+      "label": "KDP statistics — matched displayed provider ratios; provider figures cross-checked Dec 13; student review required",
       "date": "2026-12-13",
       "url": "https://stockanalysis.com/stocks/kdp/statistics/"
     },
     {
-      "label": "MDLZ statistics \u2014 matched displayed provider ratios; provider figures cross-checked Dec 13; student review required",
+      "label": "MDLZ statistics — matched displayed provider ratios; provider figures cross-checked Dec 13; student review required",
       "date": "2026-12-13",
       "url": "https://stockanalysis.com/stocks/mdlz/statistics/"
     },
     {
-      "label": "PEP consensus price target $141.36 (not student target) \u2014 checked Dec 13",
+      "label": "PEP consensus price target $141.36 (not student target) — checked Dec 13",
       "date": "2026-12-13",
       "url": "https://stockanalysis.com/stocks/pep/forecast/"
     },
@@ -986,22 +987,22 @@ html.public-view header .actions{display:none} html.public-view #saveCase,html.p
       "url": "https://finance.yahoo.com/quote/TTWO/key-statistics/"
     },
     {
-      "label": "PEP ratings A+/A1, stable \u2014 SEC Oct 9 EUR note term sheet; checked Dec 13",
+      "label": "PEP ratings A+/A1, stable — SEC Oct 9 EUR note term sheet; checked Dec 13",
       "date": "2026-12-13",
       "url": "https://www.sec.gov/Archives/edgar/data/77476/000110465926115063/tm2626837d3_fwp.htm"
     },
     {
-      "label": "PEP annual reports 2023\u201325 \u2014 read",
+      "label": "PEP annual reports 2023–25 — read",
       "date": "2026-12-13",
       "url": "https://www.pepsico.com/en/investors/annual-reports-proxy-information"
     },
     {
-      "label": "FRED 10-year yield \u2014 Dec 10 observation, matched FRED observation; student review pending",
+      "label": "FRED 10-year yield — Dec 10 observation, matched FRED observation; student review pending",
       "date": "2026-12-13",
       "url": "https://fred.stlouisfed.org/series/DGS10"
     },
     {
-      "label": "FRED 3-month bill \u2014 Dec 10 observation, matched FRED observation; student review pending",
+      "label": "FRED 3-month bill — Dec 10 observation, matched FRED observation; student review pending",
       "date": "2026-12-13",
       "url": "https://fred.stlouisfed.org/series/DTB3"
     },
@@ -1031,12 +1032,12 @@ html.public-view header .actions{display:none} html.public-view #saveCase,html.p
       "url": "https://www.youtube.com/watch?v=kl3bj5eEQ-E"
     },
     {
-      "label": "TTWO Q2 FY27 earnings release \u2014 reported Nov 9; official release checked Dec 13; student review required",
+      "label": "TTWO Q2 FY27 earnings release — reported Nov 9; official release checked Dec 13; student review required",
       "date": "2026-11-09",
       "url": "https://www.sec.gov/Archives/edgar/data/946581/000162828026072175/ttwo2q27earningsrelease.htm"
     },
     {
-      "label": "PEP Q3 2026 earnings release \u2014 reported Oct 8; official release checked Dec 13; student review required",
+      "label": "PEP Q3 2026 earnings release — reported Oct 8; official release checked Dec 13; student review required",
       "date": "2026-10-08",
       "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000050/q320268-kxexhibit991.htm"
     },
@@ -1051,74 +1052,74 @@ html.public-view header .actions{display:none} html.public-view #saveCase,html.p
       "date": "2026-12-13"
     },
     {
-      "label": "Moody\u2019s TTWO Baa1 / stable \u2014 indexed agency rating action; agency date not established; accessed Dec 13",
+      "label": "Moody’s TTWO Baa1 / stable — indexed agency rating action; agency date not established; accessed Dec 13",
       "url": "https://ratings.moodys.com/news-and-research/416471",
       "date": "2026-12-13"
     },
     {
-      "label": "Yahoo Nintendo statistics \u2014 earlier student snapshot still needs exact-date verification",
+      "label": "Yahoo Nintendo statistics — earlier student snapshot still needs exact-date verification",
       "url": "https://finance.yahoo.com/quote/NTDOY/key-statistics/",
       "date": "2026-12-13"
     },
     {
-      "label": "Yahoo Sony statistics \u2014 earlier student snapshot still needs exact-date verification",
+      "label": "Yahoo Sony statistics — earlier student snapshot still needs exact-date verification",
       "url": "https://finance.yahoo.com/quote/SONY/key-statistics/",
       "date": "2026-12-13"
     },
     {
-      "label": "PepsiCo official article and transcript \u2014 Anne Tse / Food for Thought, published September 16, 2026",
+      "label": "PepsiCo official article and transcript — Anne Tse / Food for Thought, published September 16, 2026",
       "url": "https://www.pepsico.com/newsroom/stories/2026/ceo-of-asia-pacific-foods-anne-tse-on-how-local-flavors-are-shaping-pepsicos-growth-story-in-apac",
       "date": "2026-12-13"
     },
     {
-      "label": "Investing.com \u2014 Moody\u2019s TTWO upgrade to Baa1, reported December 7, 2026 (secondary report date, not confirmed action date)",
+      "label": "Investing.com — Moody’s TTWO upgrade to Baa1, reported December 7, 2026 (secondary report date, not confirmed action date)",
       "url": "https://uk.investing.com/news/stock-market-news/moodys-upgrades-taketwo-to-baa1-on-record-grand-theft-auto-vi-launch-5022871",
       "date": "2026-12-07"
     },
     {
-      "label": "Stock Analysis / S&P Global historical tables \u2014 15 class holdings, adjusted closes Nov 2\u2013Dec 11; exact ticker links in SOURCES.md",
+      "label": "Stock Analysis / S&P Global historical tables — 15 class holdings, adjusted closes Nov 2–Dec 11; exact ticker links in SOURCES.md",
       "url": "https://stockanalysis.com/stocks/orcl/history/",
       "date": "2026-12-14"
     },
     {
-      "label": "Take-Two official Q2 FY27 release (Nov 9, 2026) \u2014 GAAP income statement, bookings and guidance",
+      "label": "Take-Two official Q2 FY27 release (Nov 9, 2026) — GAAP income statement, bookings and guidance",
       "url": "https://ir.take2games.com/node/32676",
       "date": "2026-12-14"
     },
     {
-      "label": "Federal Reserve December 9, 2026 FOMC statement \u2014 policy rate +25 bp",
+      "label": "Federal Reserve December 9, 2026 FOMC statement — policy rate +25 bp",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "date": "2026-12-14"
     },
     {
-      "label": "Federal Reserve December 9, 2026 projections \u2014 median 2027 policy-rate projection",
+      "label": "Federal Reserve December 9, 2026 projections — median 2027 policy-rate projection",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
       "date": "2026-12-14"
     },
     {
-      "label": "PepsiCo Q3 2026 results (Oct 8) \u2014 GAAP and core margin, volume and organic growth",
+      "label": "PepsiCo Q3 2026 results (Oct 8) — GAAP and core margin, volume and organic growth",
       "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000050/q320268-kxexhibit991.htm",
       "date": "2026-12-14"
     }
   ],
   "credit": {
-    "ttwoRating": "Baa1 / stable (Moody\u2019s; upgrade reported December 7, 2026; agency action date not independently established)."
+    "ttwoRating": "Baa1 / stable (Moody’s; upgrade reported December 7, 2026; agency action date not independently established)."
   },
   "videoCandidate": "https://www.youtube.com/watch?v=SKLGSjqw_KA",
   "researchNotes": {
-    "earnings": "Official Nov 9 Q2 FY27 release: GAAP revenue $1.497B vs $1.774B (\u221215.6% YoY); gross margin 57.47% vs 55.28%; operating margin \u22127.85% vs \u22125.52%; net loss $54.0M vs $133.9M. Bookings fell 18% to $1.60B; FY27 bookings guidance remained $8.0\u20138.2B. The supplied price series shows a +8.31% next-session move on Nov 10. Bookings and GAAP revenue are different metrics. Gross margin improvement did not translate to operating profitability.",
-    "economy": "On December 9, the FOMC raised its policy-rate target by 25 basis points to 4.00\u20134.25%. The median participant projection for end-2027 rose to 4.6% from 4.1% in September; projections are conditional, not a promise. The supplied Dec 10 Treasury readings are 4.93% (10-year) and 4.25% (3-month bill). Higher discount rates reduce the present value of future game cash flows; tighter household budgets can also constrain discretionary spending.",
+    "earnings": "Official Nov 9 Q2 FY27 release: GAAP revenue $1.497B vs $1.774B (−15.6% YoY); gross margin 57.47% vs 55.28%; operating margin −7.85% vs −5.52%; net loss $54.0M vs $133.9M. Bookings fell 18% to $1.60B; FY27 bookings guidance remained $8.0–8.2B. The supplied price series shows a +8.31% next-session move on Nov 10. Bookings and GAAP revenue are different metrics. Gross margin improvement did not translate to operating profitability.",
+    "economy": "On December 9, the FOMC raised its policy-rate target by 25 basis points to 4.00–4.25%. The median participant projection for end-2027 rose to 4.6% from 4.1% in September; projections are conditional, not a promise. The supplied Dec 10 Treasury readings are 4.93% (10-year) and 4.25% (3-month bill). Higher discount rates reduce the present value of future game cash flows; tighter household budgets can also constrain discretionary spending.",
     "competition": "Franchise recognition, recurring in-game spending and development scale are potential advantages. Launch delays, player retention and rival releases are risks. Recurrent spending represented 81% of both Q2 net bookings and GAAP revenue, as separately reported; the two measures declined 9% and 5% year over year, respectively. The earlier Nintendo and Sony valuation snapshots still need exact dates.",
     "market": "The reverse DCF estimates the cash-flow growth required by the current share price under the stated model. Compare that hurdle with actual bookings and the $240 target. The legacy reverse model mixes equity discounting and net debt; the alternative equity-proxy calculation in Section 4 makes the limitation visible.",
     "sectorForces": "Three research drivers: consumer purchasing power and pricing, input and logistics costs, and shifting food and beverage preferences. Connect each driver to volume, selling prices or operating margin. Q3 reported revenue rose 5.6%, versus 3.1% organic growth.",
-    "rateBehavior": "Staples demand can be less cyclical than discretionary entertainment, but staples equities are not immune to rate increases. Higher yields can make dividends less competitive and raise refinancing costs. The base DCF falls from $160.01 to $126.93 when WACC rises by one percentage point. The Fed\u2019s December 9 rate increase and higher end-2027 median rate projection provide a dated reason to stress-test discount rates; they do not mechanically imply an identical WACC increase.",
-    "revenueExplanation": "North America Foods and North America Beverages contribute 28.0% and 30.1% of supplied TTM revenue respectively. FY2023\u2013FY2025 revenue increased from $91.471B to $93.925B (1.33% annualized). TTM revenue is $98.241B. October 8 Q3 release: 5.6% reported growth and 3.1% organic growth, with net acquisition/divestiture benefit of 1.7 percentage points and FX benefit of 0.7 points (rounded). Global food volume rose 1% and beverages 3%; North American beverage volume fell 2%.",
+    "rateBehavior": "Staples demand can be less cyclical than discretionary entertainment, but staples equities are not immune to rate increases. Higher yields can make dividends less competitive and raise refinancing costs. The base DCF falls from $160.01 to $126.93 when WACC rises by one percentage point. The Fed’s December 9 rate increase and higher end-2027 median rate projection provide a dated reason to stress-test discount rates; they do not mechanically imply an identical WACC increase.",
+    "revenueExplanation": "North America Foods and North America Beverages contribute 28.0% and 30.1% of supplied TTM revenue respectively. FY2023–FY2025 revenue increased from $91.471B to $93.925B (1.33% annualized). TTM revenue is $98.241B. October 8 Q3 release: 5.6% reported growth and 3.1% organic growth, with net acquisition/divestiture benefit of 1.7 percentage points and FX benefit of 0.7 points (rounded). Global food volume rose 1% and beverages 3%; North American beverage volume fell 2%.",
     "marginExplanation": "Operating margin from the supplied standardized statements: 15.30% (FY23), 16.20% (FY24), 15.95% (FY25), and 16.05% (TTM). Margin improved versus FY23 but was not consistently rising. Pricing, costs and product mix can affect this measure. Latest Q3 GAAP operating margin was 16.9% vs 14.9%; core operating margin was 16.9% vs 17.3%. The GAAP improvement therefore does not establish an improvement in underlying core margin.",
     "costExplanation": "At $98.241B of revenue and $15.764B EBIT, implied operating costs are $82.477B. Assuming 55% of those costs vary with sales, a 10% revenue increase produces $21.052B EBIT, roughly 33.5% higher. This is an illustrative assumption, not a disclosed fixed/variable cost split.",
     "cashExplanation": "TTM operating cash flow of $14.569B less capex of $4.098B gives $10.471B FCF, about 10.66% of revenue. The $2.799B increase over FY25 comes mainly from $2.482B more operating cash flow, rather than lower capex ($0.317B).",
     "returnsExplanation": "Supplied ROIC of 20.16% exceeds the approved 7.25% WACC assumption by 12.91 percentage points. This suggests positive economic returns under those definitions; provider ROIC and modeled WACC may use different conventions.",
-    "fundingExplanation": "TTM FCF less cash dividends is $2.590B before buybacks and acquisitions. The source table also shows $1.018B net debt issuance; internal cash generation does not mean the company has no need for borrowing. Net debt/EBITDA is about 2.12\u00d7.",
-    "creditExplanation": "Interest coverage = $15.764B EBIT / $1.106B interest expense = 14.25\u00d7. The cited October 9 note term sheet reports A+/A1 ratings. A hypothetical 6% refinancing of all debt would imply roughly 5.06\u00d7 coverage, not a forecast of near-term interest expense.",
+    "fundingExplanation": "TTM FCF less cash dividends is $2.590B before buybacks and acquisitions. The source table also shows $1.018B net debt issuance; internal cash generation does not mean the company has no need for borrowing. Net debt/EBITDA is about 2.12×.",
+    "creditExplanation": "Interest coverage = $15.764B EBIT / $1.106B interest expense = 14.25×. The cited October 9 note term sheet reports A+/A1 ratings. A hypothetical 6% refinancing of all debt would imply roughly 5.06× coverage, not a forecast of near-term interest expense.",
     "bearArgument": "Stress-test prompt: a skeptic could argue that weak volume or margin pressure justifies the valuation discount. The bear DCF is $114.76 versus a $133.97 close (14.34% downside). The base case assumes 3% growth and a 16% margin; explain why these inputs are more plausible than the bear case using your own filing research. Evidence for both sides: Q3 organic growth was 3.1%, but core operating margin contracted 35 bp and North American beverages volume declined 2%. The annual revenue and margin assumptions are uncertain. Student should assess whether the discount compensates for these risks."
   },
   "classRecent": {
@@ -1150,7 +1151,7 @@ html.public-view header .actions{display:none} html.public-view #saveCase,html.p
         "PEP": 135.81,
         "ORCL": 126.19,
         "SOFI": 16.77,
-        "CEG": 263.0,
+        "CEG": 263,
         "NVDA": 206.36,
         "ELF": 111.5,
         "CROX": 153.61,
@@ -1188,7 +1189,7 @@ html.public-view header .actions{display:none} html.public-view #saveCase,html.p
       },
       {
         "date": "2026-11-05",
-        "SPY": 733.0,
+        "SPY": 733,
         "PEP": 141.2,
         "ORCL": 115.16,
         "SOFI": 16.04,
@@ -1358,7 +1359,7 @@ html.public-view header .actions{display:none} html.public-view #saveCase,html.p
         "date": "2026-11-17",
         "SPY": 732.44,
         "PEP": 140.51,
-        "ORCL": 115.0,
+        "ORCL": 115,
         "SOFI": 14.28,
         "CEG": 268.07,
         "NVDA": 155.21,
@@ -1432,7 +1433,7 @@ html.public-view header .actions{display:none} html.public-view #saveCase,html.p
         "GILD": 166.43,
         "NBIX": 150.57,
         "LLY": 1347.11,
-        "TTWO": 210.0,
+        "TTWO": 210,
         "CVX": 208.37,
         "AAPL": 342.56,
         "PLTR": 143.49,
@@ -1493,7 +1494,7 @@ html.public-view header .actions{display:none} html.public-view #saveCase,html.p
         "JNJ": 273.94,
         "WMT": 131.68,
         "GILD": 176.74,
-        "NBIX": 166.0,
+        "NBIX": 166,
         "LLY": 1392.22,
         "TTWO": 227.34,
         "CVX": 210.95,
@@ -1513,7 +1514,7 @@ html.public-view header .actions{display:none} html.public-view #saveCase,html.p
         "CROX": 162.02,
         "JNJ": 275.51,
         "WMT": 132.87,
-        "GILD": 177.0,
+        "GILD": 177,
         "NBIX": 165.18,
         "LLY": 1392.38,
         "TTWO": 230.22,
@@ -1539,7 +1540,7 @@ html.public-view header .actions{display:none} html.public-view #saveCase,html.p
         "LLY": 1394.32,
         "TTWO": 237.61,
         "CVX": 211.99,
-        "AAPL": 354.0,
+        "AAPL": 354,
         "PLTR": 168.39,
         "AVGO": 324.3
       },
@@ -1806,7 +1807,7 @@ html.public-view header .actions{display:none} html.public-view #saveCase,html.p
       },
       {
         "ticker": "LLY",
-        "sep1_close": 1160.0,
+        "sep1_close": 1160,
         "dec11_close": 1374.86,
         "price_return_pct": 18.522413793103443,
         "dec11_weight_pct": 7.5329666031807125
@@ -1866,7 +1867,8 @@ html.public-view header .actions{display:none} html.public-view #saveCase,html.p
       "class_since_purchase_price_return_pct": -1.6635642730559175
     }
   }
-}</script><script>
+}
+</script><script>
 'use strict';const $=id=>document.getElementById(id), E=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])), num=v=>typeof v==='number'&&Number.isFinite(v), fmt=(v,d=1)=>num(v)?v.toFixed(d):'—',pct=(v,d=1)=>num(v)?`${v.toFixed(d)}%`:'—',money=v=>num(v)?'$'+v.toFixed(2):'—',sign=v=>num(v)?`${v>0?'+':''}${v.toFixed(1)}%`:'—',cl=v=>num(v)?v>=0?'pos':'neg':'', pending=t=>`<span class="pending">${E(t||'Awaiting student input')}</span>`, text=(v,t)=>v?E(v).replace(/\n/g,'<br>'):pending(t), safeUrl=v=>{try{let u=new URL(v);return ['http:','https:'].includes(u.protocol)?u.href:''}catch{return''}}, link=(url,label)=>safeUrl(url)?`<a href="${E(safeUrl(url))}" target="_blank" rel="noopener">${E(label)}</a>`:pending('Link needed');
 const original=JSON.parse($('briefing-data').textContent); let D=structuredClone(original);try{let saved=localStorage.getItem('catalyst-eos-2026-final-merged-v1');if(saved&&(location.protocol==='file:'||new URLSearchParams(location.search).get('edit')==='1'))D=JSON.parse(saved)}catch{};let scenario='base';let live=null;let trialWeight=null;
 const evidence=(v,k)=>v?text(v):`<p>${E(D.researchNotes?.[k]||'')}</p><small class="muted">AI-assisted supporting analysis / interpretation prompt. Student assessment not independently supplied.</small>`;const sections=['Verdict','Related video','Price performance','Risk and return','Business fundamentals','Interactive DCF','Credit and rates','Portfolio impact','Model verification','Sources and build log'];const sec=(i,body)=>`<section class="section" id="s${i}"><div class="eyebrow">${String(i).padStart(2,'0')} / Investment briefing</div><h2>${sections[i-1]}</h2>${body}</section>`;const card=(title,body)=>`<div class="card"><h3>${title}</h3>${body}</div>`;const table=(heads,rows)=>`<div class="tablewrap"><table><thead><tr>${heads.map(h=>`<th>${E(h)}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;const kpi=(label,value,sub='',color='')=>`<div class="card porthole"><small>${label}</small><div class="big ${color}">${value}</div><small>${sub}</small></div>`;
@@ -1925,7 +1927,7 @@ content+=card('Cash flow and funding / source cross-check',table(['$M','FY2023',
 content+=sec(6,`<div class="notice">Five-year FCFF model reconciled to the supplied Excel workbook, which the student confirmed was the DCF template received from class. Enter student-sourced inputs and reconcile against the accompanying Excel model before submission. All currency inputs are in millions except value per share. Approved assumptions dated Dec 13: tax 20.1%, D&A 4.25%, capex 5%, incremental NWC 3%. Historical D&A scope and WACC rationale require review. Use the editor to test alternative assumptions.</div><div class="grid">${card('Scenario assumptions',`<label>Scenario<select id="scenario">${['bear','base','bull'].map(x=>`<option value="${x}" ${x===scenario?'selected':''}>${x[0].toUpperCase()+x.slice(1)}</option>`).join('')}</select></label><div class="inputs spaced">${[['Revenue growth (%)','growth'],['EBIT margin (%)','margin'],['Discount rate (%)','discount'],['Terminal growth (%)','terminal']].map(([a,k])=>`<label>${a}<input type="number" step="0.1" id="dcf-${k}" value="${live&&num(live[k])?live[k]:''}" placeholder="Enter %"></label>`).join('')}</div><p><button id="resetCase">Reset scenario</button> <button id="saveCase">Save scenario to data</button></p><h3 class="spaced">Shared model inputs</h3><div class="inputs">${[['Base revenue ($M)','baseRevenue'],['Net debt ($M)','netDebt'],['Shares outstanding (M)','shares'],['Tax rate (%)','taxPct'],['D&A / revenue (%)','daPct'],['Capex / revenue (%)','capexPct'],['Incremental NWC / change in revenue (%)','nwcPct']].map(([a,k])=>`<label>${a}<input type="number" step="any" id="shared-${k}" value="${num(D.dcf[k])?D.dcf[k]:''}"></label>`).join('')}</div><small>Use unlevered cash flow and WACC. Changes are saved locally; export when finished.</small>`)}${card('Estimated equity value / share',`<div class="big pos" id="dcfPrice">—</div><p id="dcfUpside" class="muted"></p><div id="dcfDetail"></div>`)}</div><div class="grid spaced">${card('Three-case valuation',`<div id="caseTable"></div>`)}${card('Sensitivity / selected scenario',`<div id="sensitivity"></div><small>Discount rate and terminal growth vary by 0.5 and 1 percentage point.</small>`)}</div>${card('Excel ↔ website input handoff',`<p class="muted">In PepsiCo_DCF_Final.xlsx, enter your shared inputs in Inputs B7:B10 and assumptions in B14:D17 (bear/base/bull). Paste the 4×3 Excel assumptions block below. Enter the same tax, D&A, capex and working-capital percentages in the shared inputs above.</p><textarea id="excelBlock" rows="4" placeholder="Paste 4 rows × 3 columns from Excel"></textarea><div class="actions spaced"><button id="importBlock">Import assumptions</button><button id="exportBlock">Download assumptions TSV</button></div><p id="blockStatus" class="muted"></p><small>Excel base-case output: DCF!B23. Copy that value into section 9 for reconciliation.</small>`)}${card('DCF projection',`<div id="projection"></div>`)}${card('New stock competitors / provisional research',comp(D.newComps)+`<p class="muted">PEP forward P/E is student-supplied; other multiples are data pulls awaiting student verification. Stock Analysis, December 11 closing-price snapshot.</p>`)}`);
 content+=card('Scenario assumption rationale / technical notes',`<p><b>Bear:</b> 1% growth, 14.5% operating margin and 2% terminal growth test slower growth and margin compression. <b>Base:</b> 3% growth and 16% margin approximate recent organic growth and the supplied TTM operating margin. <b>Bull:</b> 4.5% growth and 17% margin test stronger demand and operating leverage. WACC is held constant at 7.25% so the operating assumptions drive the scenario comparison. These are illustrative model assumptions, not predictions. Confirm your rationale against company filings.</p>`);content+=card('Discount rate construction / assumptions',`<p>Market equity = $133.97 × 1.364B = $182.73B; gross debt proxy = $51.881B. Weights are approximately 77.9% equity and 22.1% debt.</p><p>Illustrative CAPM: 4.93% + 0.60 × 5% = 7.93%. Estimated marginal borrowing cost: 6.0%; after tax = 4.794%. Weighted result ≈ 7.24%, rounded to the approved 7.25% model input.</p><p class="muted">0.60 beta is a conservative modeling assumption, not the observed short-window beta. ERP and borrowing cost are assumptions. Book debt proxies for market debt. FRED 10-year yield observed Dec 10, 2026.</p>`);
 content+=sec(7,`<div class="grid">${card('Credit & funding',`<p><small>Current holding rating</small><br>${E(D.credit.ttwoRating)}</p><p><small>New stock rating</small><br>${text(n.creditRating)}</p><p>Interest coverage: ${num(n.interestCoverage)?fmt(n.interestCoverage,2)+'×':'—'}</p>${evidence(n.creditExplanation,'creditExplanation')}`)}${card('+100 bp discount-rate stress',`<div class="big" id="rateStress">—</div><div id="rateDetail" class="muted"></div><small>Only the discount rate changes; operating assumptions are held constant. Uses the selected DCF scenario.</small>`)}</div>${card('Treasury yields / observed points',`${lines(D.treasury,[{key:'bill',label:'3-month T-bill (DTB3)',color:'#087c71'},{key:'tenYear',label:'10-year Treasury (DGS10)',color:'#bf8533'}],{suffix:'%',digits:2,label:'Treasury yields'})}<p class="muted">FRED observed points only; December 8–10 extension awaits student verification. Latest displayed observation December 10 (released December 11). Lines connect available points; not a complete daily series.</p><p><small>Feature inspired by Brandon’s earlier class briefing.</small></p>`)}`);
-content+=sec(8,`<div class="grid">${card('Candidate screening',table(['Candidate','Corr. vs TTWO','Return','Volatility','Beta','70/30 vol.'],D.candidates.map(r=>[E(r.ticker||'Pending'),fmt(r.correlation,3),sign(r.returnPct),pct(r.volatility,2),fmt(r.beta,3),pct(r.portfolioVolatility,2)]))+`<p class="muted">Student-supplied Yahoo adjusted closes, Sep 1–Dec 11, 2026; 71 daily returns. 70/30 weights are a comparison assumption only. Screenshot transcription should be checked against original data.</p>`)}${card('Proposed allocation',`<label>Illustrative new stock weight (%)<input type="number" min="0" max="100" step="1" id="weight" value="${num(trialWeight??n.weightPct)?(trialWeight??n.weightPct):''}" placeholder="Enter your allocation"></label><p class="muted">TTWO weight = 100% minus new stock weight. This models a two-stock portfolio with no cash; use 100% new stock for a full sale/replacement. The class holdings are recovered; the class-wide risk calculator below includes a shorter observed daily window and accepts complete daily prices. This control models the position only.</p><div id="allocation"></div>`)}</div>${card('Portfolio Decision',`<p>${text(n.portfolioDecision,'Student portfolio explanation pending.')}</p>`)}${card('Before versus after',`<div id="portfolioTable"></div><p class="muted">Portfolio variance uses both volatilities and their pairwise return correlation. Portfolio beta is the weighted average. The correlation is calculated from the supplied daily returns; allocation is your decision.</p><div class="notice">The preceding verdict describes volatility of the individual holding, not the whole class portfolio. Student-approved trade: sell TTWO and hold 100% PEP. Changing the control only explores alternative weights. This is a lower-volatility single-stock replacement, not a diversified portfolio. The hypothetical 50/50 mix below is a separate test of the diversification requirement.</div><div class="spaced">${table(['Comparison','TTWO weight','PEP weight','Volatility','Beta'],[['Original','100%','0%',pct(s.TTWO.volatility,2),fmt(s.TTWO.beta,3)],['Hypothetical mix','50%','50%',pct(Math.sqrt(.25*s.TTWO.volatility**2+.25*s.new.volatility**2+.5*s.TTWO.volatility*s.new.volatility*D.stats.candidateCorrelation),2),fmt((s.TTWO.beta+s.new.beta)/2,3)],['Approved replacement','0%','100%',pct(s.new.volatility,2),fmt(s.new.beta,3)]])}</div>`)}<div class="grid spaced">${card('Risks, ranked',`<ol>${n.risks.map((x,i)=>`<li>${x?text(x):i===0?E('Interest-rate sensitivity: identified as the greatest concern in the supplied verdict; +100 bp WACC lowers base value to $126.93.'):E(i===1?'Rank 2 to decide: consider consumer volume/pricing weakness and margin pressure.':'Rank 3 to decide: consider input-cost, debt/refinancing or execution risk.')}</li>`).join('')}</ol>`)}${card('Bear case / response',evidence(n.bearArgument,'bearArgument'))}</div>`);
+content+=sec(8,`<div class="grid">${card('Candidate screening',table(['Candidate','Corr. vs TTWO','Return','Volatility','Beta','70/30 vol.'],D.candidates.map(r=>[E(r.ticker||'Pending'),fmt(r.correlation,3),sign(r.returnPct),pct(r.volatility,2),fmt(r.beta,3),pct(r.portfolioVolatility,2)]))+`<p class="muted">Student-supplied Yahoo adjusted closes, Sep 1–Dec 11, 2026; 71 daily returns. 70/30 weights are a comparison assumption only. Screenshot transcription should be checked against original data.</p>`)}${card('Proposed allocation',`<label>Illustrative new stock weight (%)<input type="number" min="0" max="100" step="1" id="weight" value="${num(trialWeight??n.weightPct)?(trialWeight??n.weightPct):''}" placeholder="Enter your allocation"></label><p class="muted">TTWO weight = 100% minus new stock weight. This models a two-stock portfolio with no cash; use 100% new stock for a full sale/replacement. The class holdings are recovered; the class-wide risk calculator below includes a shorter observed daily window and accepts complete daily prices. This control models the position only.</p><div id="allocation"></div>`)}</div>${card('Portfolio Decision',`<p>${text(n.portfolioDecision,'Student portfolio explanation pending.')}</p>`)}${card('Before versus after',`<div id="portfolioTable"></div><p class="muted">Portfolio variance uses both volatilities and their pairwise return correlation. Portfolio beta is the weighted average. The correlation is calculated from the supplied daily returns; allocation is your decision.</p><div class="notice">The preceding verdict describes volatility of the individual holding, not the whole class portfolio. Student-approved trade: sell TTWO and hold 100% PEP. Changing the control only explores alternative weights. This is a lower-volatility single-stock replacement, not a diversified portfolio. The hypothetical 50/50 mix below is a separate test of the diversification requirement.</div><div class="spaced">${table(['Comparison','TTWO weight','PEP weight','Volatility','Beta'],[['Original','100%','0%',pct(s.TTWO.volatility,2),fmt(s.TTWO.beta,3)],['Hypothetical mix','50%','50%',pct(Math.sqrt(.25*s.TTWO.volatility**2+.25*s.new.volatility**2+.5*s.TTWO.volatility*s.new.volatility*D.stats.candidateCorrelation),2),fmt((s.TTWO.beta+s.new.beta)/2,3)],['Approved replacement','0%','100%',pct(s.new.volatility,2),fmt(s.new.beta,3)]])}</div>`)}<div class="grid spaced">${card('Risks, ranked',`<ol>${n.risks.map((x,i)=>`<li>${x?text(x):i===0?E('Interest-rate sensitivity: identified as the greatest concern in the supplied verdict; +100 bp WACC lowers base value to $126.93.'):E(i===1?'Rank 2 to decide: consider consumer volume/pricing weakness and margin pressure.':'Rank 3 to decide: consider input-cost, debt/refinancing or execution risk.')}</li>`).join('')}</ol>`)}${card('Bear case / response',evidence(n.bearArgument,'bearArgument'))}</div><p class="muted">Risk ranking and bear-case response: AI-assisted analytical assessment based on the supplied financial evidence; review and confirm the ranking and conclusion.</p>`);
 content=content.slice(0,-10)+classCard()+"</section>";
 content+=sec(9,`<div class="grid">${card('Beta model test',table(['Stock','Calculated','Yahoo'],[[E(c.ticker),fmt(s.TTWO.beta,2),fmt(D.tests.yahooBetaTTWO,2)],[E(n.ticker||'New stock'),fmt(s.new.beta,2),fmt(D.tests.yahooBetaNew,2)]])+`<p>TTWO explanation: ${text(D.tests.betaExplanation,'Your interpretation pending. Method: covariance of daily stock and SPY returns divided by SPY variance; 71 daily observations versus Yahoo’s five years of monthly returns. A single volatile session can materially change a short-window estimate.')}</p><p>New stock explanation: ${text(D.tests.newBetaExplanation,'Your interpretation pending. The same short-window versus long-window comparison applies to PEP.')} <small>PEP Yahoo 0.31 confirmed in indexed results; Stock Analysis separately reports 0.30. Full Yahoo page access was limited.</small></p>`)}${card('Excel reconciliation / base case',`<label>Excel base-case value per share<input id="excelVal" type="number" step="0.01" value="${num(D.dcf.excelValue)?D.dcf.excelValue:''}" placeholder="Enter verified Excel value"></label><div id="reconciliation" class="spaced"></div><p class="muted">Compare both outputs rounded to cents. Excel cells DCF!B11, B23, B35, B24. A match tests implementation, not forecast accuracy. The original workbook’s cached formula values and an independent FCFF calculation were compared on December 13; Excel itself was not rerun. <a href="spreadsheets/PepsiCo_DCF_Final.xlsx">Download DCF workbook</a> · <a href="MODEL_VERIFICATION.md">Verification notes</a>.</p><p>${text(D.dcf.templateNotes,'Enter formula mapping / model notes.')}</p>`)}</div>`);
 content+=sec(10,`<div class="grid">${card('Source register',`<ul class="source-list">${D.sources.map(x=>`<li>${safeUrl(x.url)?link(x.url,x.label):E(x.label)} · ${x.date?E(x.date):pending('Date needed')}</li>`).join('')}</ul><p class="muted">Confirm exact filing links, price download dates and original source values. AI cross-checks are not independent student verification.</p><p><a href="SOURCES.md">Source audit</a> · <a href="REASONING_REFERENCE.md">AI-assisted supporting notes</a> · <a href="data/Candidate_Prices_Dec11.csv">Candidate prices CSV</a> · <a href="spreadsheets/TTWO_Part1_Dec11.xlsx">TTWO workbook</a></p>`)}${card('Build log and development record',`<p><a href="BUILD_LOG.md">Open repository build log (Markdown)</a></p>${D.buildLogUrl?`<p>${link(D.buildLogUrl,'Open student-maintained build log')}</p>`:''}<p class="muted">The linked and embedded record is AI-assisted; student-maintained entries remain separate.</p>`)}</div>${card('Development timeline and technical record',`<p>AI-assisted reconstruction of the project development record, assembled from the conversation, supplied files and technical audits. Dates describe the project stages, not a claim of independent daily logging. This record is not a substitute for the student-maintained log required by the assignment.</p><h4>December 14 update</h4><p>AI-assisted recovery of 29 complete daily observations for all 16 class holdings, PEP and SPY; current-weight class risk comparison and date-slider heatmap added. Source register and data files document the limited observation window.</p><h4>Development timeline</h4><ul><li><strong>December 9 — TTWO valuation and risk:</strong> Initial historical return, volatility, beta, peer multiples and reverse DCF work. The Dec. 9 valuation observations were retained as dated snapshots rather than represented as Dec. 11 values.</li><li><strong>December 11 — Website and model update:</strong> Updated the equity analysis through the December 11 close. The website framework linked the price series, risk measures and valuation calculations.</li><li><strong>December 12 — Candidate screening:</strong> Compared PepsiCo, Coca-Cola and Procter &amp; Gamble using supplied historical prices and valuation evidence. Separated the acquisition window from the requested full August–December window.</li><li><strong>December 13 — PEP DCF and investment decision:</strong> Reviewed PepsiCo financial statements and challenged the forecast assumptions. Andres selected TTWO SELL ($240), PEP BUY ($155), and full replacement with PEP. He approved the three DCF scenarios and chose interest-rate sensitivity as his primary risk.</li><li><strong>December 13 — Website revisions and verification:</strong> Implemented the requested Miami Art Deco styling, Poiret One headings, the selected PepsiCo interview, and the supplied verdict. Reconciled cached spreadsheet outputs against independent calculations. Prepared a static repository with supporting files and source documentation.</li></ul><h4>AI prompts (paraphrased)</h4><ul><li>Compare volatility, beta and correlations of candidate investments.</li><li>Build an interactive bear/base/bull DCF and WACC sensitivity test.</li><li>Challenge growth, operating margins and discount-rate assumptions.</li><li>Verify the website outputs against the spreadsheet and identify source inconsistencies.</li><li>Apply the Miami Streamline design, change the heading font to Poiret One, embed the video and organize the GitHub repository.</li></ul><h4>Corrections and checks</h4><ul><li><strong>Price series and beta:</strong> Adjusted prices were used for the return comparison. The short-window beta calculation was distinguished from Yahoo’s five-year monthly beta.</li><li><strong>Reverse DCF:</strong> An earlier formula issue was corrected; remaining cash-flow-definition and discount-rate limitations were documented rather than hidden.</li><li><strong>Operating cash flow:</strong> Corrected an earlier attribution of the free cash flow improvement to capital expenditure. Approximately 89% of the increase came from operating cash flow.</li><li><strong>Recurring spending:</strong> Corrected the denominator: TTWO recurrent consumer spending was 81% of bookings, not revenue.</li><li><strong>Valuation assumptions:</strong> The initial bull estimate of $274.86 fell to $185.89 after revising assumptions. Kept WACC constant across the final scenarios.</li><li><strong>Credit and valuation sources:</strong> Distinguished provider-specific multiples and dated observations. December 7 is the reported TTWO upgrade date, not a verified Moody’s action date.</li></ul><h4>Source register and timing</h4><ul><li><strong>Yahoo Finance:</strong> Supplied adjusted price observations and external beta comparisons; direct access was limited during cross-checking.</li><li><strong>Stock Analysis:</strong> Financial statement figures and peer multiples; dates vary by observation. See source register.</li><li><strong>SEC and company investor relations:</strong> Earnings releases and credit evidence; see linked filings in SOURCES.md.</li><li><strong>FRED:</strong> Treasury yield observations; Dec. 10 rates released Dec. 11. Full daily series not supplied to this version.</li><li><strong>PepsiCo video:</strong> Selected interview: https://www.youtube.com/watch?v=kl3bj5eEQ-E; hosted playback and duration remain to be tested.</li></ul><p><a href="SOURCES.md">Source register and dated observations</a>.</p><h4>Model verification</h4><p>Bear $114.76 · Base $160.01 · Bull $185.89 · WACC +1 pp $126.93. <a href="MODEL_VERIFICATION.md">Verification notes</a>.</p><h4>Reflection reference</h4><p>Andres identified DCF assumption sensitivity as a key lesson. The base value moves from $160.01 to $126.93 when WACC rises from 7.25% to 8.25%; the revised bull value is $185.89. These are supporting examples for his own reflection, not a claim that he independently wrote this entry.</p><h4>AI assistance and student decisions</h4><p>ChatGPT and Claude assisted with coding, formulas, research and source cross-checking, technical audits, explanations, stress-testing and drafting portions of the verdict and supporting analysis. Andres provided research material, chose the investments, price targets, allocation and reconsideration trigger, and approved the final model assumptions. This record was assembled with AI assistance.</p><h4>Classmate acknowledgment</h4><p>Brandon’s Treasury yield chart from an earlier market briefing inspired the credit and interest-rate chart.</p><h4>Limitations</h4><p>August equity observations for six series and inferred class initial weights were recovered; full class daily prices and independently written student assessments remain incomplete. The student confirmed that the supplied Excel workbook was the class DCF template. The exact date of the Moody’s action and some historical multiples remain unverified. The public website, external fonts and video playback have not been tested on a hosted URL.</p>`)}`);$('app').innerHTML=content+`<footer>CATALYST DESK / Educational briefing · Student data as supplied · No live market feed</footer>`;const corrCard=[...document.querySelectorAll('#s4 .card')].find(el=>el.querySelector('h3')?.textContent==='Correlation matrix');if(corrCard){const t=corrCard.querySelector('table');t.classList.add('corr-heat');t.querySelectorAll('tbody tr').forEach(row=>[...row.cells].slice(1).forEach(cell=>{let v=Number(cell.textContent);if(Number.isFinite(v)){cell.classList.add('heat');let a=Math.min(1,Math.abs(v));cell.style.backgroundColor=v<0?`rgba(242,92,138,${a*.3})`:`rgba(43,183,179,${a})`;}}));let caption=document.createElement('p');caption.className='chart-caption';caption.textContent='Correlation: white = zero; turquoise = positive; pale pink = negative.';corrCard.append(caption);}bind();bindExtras();bindClass();updateDcf();updatePortfolio()}
