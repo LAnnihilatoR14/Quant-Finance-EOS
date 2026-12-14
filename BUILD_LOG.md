@@ -74,7 +74,7 @@ Brandon’s Treasury yield chart from an earlier market briefing inspired the cr
 
 ## Limitations and remaining student work
 
-At this development stage, August equity observations, full class portfolio weights and independently written student assessments were not supplied. On December 14, the student clarified that the supplied Excel workbook was the DCF template received from class. The exact date of the Moody’s action and some historical multiples remain unverified. The public website, external fonts and video playback have not been tested on a hosted URL.
+At this development stage, August equity observations, full class portfolio weights and independently written student assessments were not supplied. On December 14, the student clarified that the supplied Excel workbook was the DCF template received from class. The exact date of the Moody’s action and some historical multiples remain unverified. At that stage the public website had not been deployed. GitHub Pages deployment succeeded on December 14; direct live browser rendering, external fonts and video playback still require a manual check.
 
 Student review: add original source-access dates, corrections personally identified and personal reflections before representing this as a student-maintained build log.
 
@@ -86,3 +86,27 @@ Recovered 29 daily rows for each missing holding from public historical tables; 
 
 ### December 14 technical source cross-check (AI-assisted)
 Added official quarterly GAAP margin calculations, December Fed policy decision and projections, PEP quarterly volume/core-margin evidence, and TTWO correlation with the other class holdings. No model assumptions or student decision wording changed. See SOURCES.md and AUDIT.md for evidence and remaining limitations.
+
+## Final publication and decision review — December 14, 2026
+
+AI-assisted retrospective summary of confirmed decisions and actual project actions. This is not a student-authored personal reflection or a substitute for the required independent log.
+
+| Decision or development | Evidence and rationale documented in the project |
+|---|---|
+| Sell TTWO | Andres selected a $240 target based on assumed $10 forward EPS and a 24x multiple. That is 3.47% price upside at the December 11 close, compared with historical annualized volatility of 44.00%. He chose GTA VI Online's launch and recurrent consumer spending growth exceeding 20% year over year as the reconsideration trigger. |
+| Select PEP | Andres selected a $155 target, informed by the $160.01 base DCF and approximately $151 multiple-based estimate. The selected peer comparison implies a 21.10% forward P/E discount. Coca-Cola and P&G had lower correlations with TTWO, so valuation and potential return, not correlation alone, informed the documented choice. |
+| Forecast and stress-test | The approved bear/base/bull cases use 1%/3%/4.5% annual revenue growth and 14.5%/16%/17% operating margins, with WACC at 7.25%. The base assumptions are close to supplied Q3 organic growth (3.1%) and TTM margin (16.05%). These are assumptions rather than verified forecasts. The base value falls to $126.93 with a one-point WACC increase. Andres identified this as his greatest concern. |
+| Portfolio impact | Andres chose full replacement of his TTWO position, not the entire class portfolio. The observed holding volatility comparison is 44.00% versus 22.28%. For the separate 28-return class sample, estimated fixed-weight volatility moves from 29.64% to 28.83% and beta from 0.992 to 0.968. The limited sample and estimated weights do not prove future diversification benefits. |
+| Publication | Andres authorized the GitHub integration, uploaded the ZIP containing both Excel workbooks, and enabled GitHub Pages. AI assisted in transferring the text files, extracting and checksum-verifying the workbooks, correcting the class-template description, and checking successful deployment. |
+| Risks and bear case | The student identified interest rates as his primary risk. AI proposed demand/pricing weakness and margin compression as risks two and three and drafted the evidence-based bear argument and counterargument. These additions are disclosed as AI-assisted analysis for student review. |
+
+### Final technical verification
+
+- Recalculated the four DCF values independently from the published assumptions: $114.76, $160.01, $185.89 and $126.93 for bear, base, bull and base plus one percentage point WACC. These match documented Excel caches; Excel was not rerun in this check.
+- Recomputed the class risk estimates from the uploaded daily CSV and embedded estimated weights. The before/after volatility and beta matched the published values.
+- Confirmed the repository includes both original Excel workbooks, the underlying datasets and documentation, and that the deployment containing the completed risk section succeeded.
+- Remaining limitations: full-window daily class history, exact September 1 TTWO valuation multiples, incomplete daily Treasury observations, two original source dates and unconfirmed live video playback/duration. Source values and the class-template lineage have not all been independently verified by the student.
+
+### Student reflection to complete personally
+
+The student should add their own brief account of what they learned from the DCF sensitivity test, which AI suggestion they accepted or rejected and why, and which original sources they personally checked. No personal reflection, source access, or independent authorship is claimed on the student's behalf.
