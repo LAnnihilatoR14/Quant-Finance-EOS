@@ -9,7 +9,7 @@ The attached workbook was inspected directly. Cached Excel formula results were 
 | Bull | DCF!B35 | $185.89 | $185.89 | $185.89 | Match |
 | Base +1 pp WACC | DCF!B24 | $126.93 | $126.93 | $126.93 | Match |
 
-Workbook uses a custom FCFF model; the teacher's original template is not among the supplied files. Base sensitivity center is Sensitivity!D6; base +1 pp is Sensitivity!D8. Calculation uses revenue × operating margin × (1 − tax), plus depreciation, minus capex and incremental working capital; discounts five years of FCFF and terminal value, subtracts net debt and divides by shares. Formula caches were inspected, not recalculated by Excel itself. All four independent calculations agree to the cent.
+The workbook implements a five-year FCFF model. On December 14, the student confirmed that the supplied Excel workbook was the DCF template received from class; no separate blank-template comparison has been performed. Base sensitivity center is Sensitivity!D6; base +1 pp is Sensitivity!D8. Calculation uses revenue × operating margin × (1 − tax), plus depreciation, minus capex and incremental working capital; discounts five years of FCFF and terminal value, subtracts net debt and divides by shares. Formula caches were inspected, not recalculated by Excel itself. All four independent calculations agree to the cent.
 
 ## Scope and source issues
 - Investment measurement window: September 1 to December 11, 2026, 72 prices / 71 returns. August equity prices are absent from the supplied dataset. Do not fill missing observations with synthetic values; label the limitation and keep since-acquisition returns distinct from any full-window risk statistics.

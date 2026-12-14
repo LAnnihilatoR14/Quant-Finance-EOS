@@ -9,7 +9,7 @@ Base: supplied Miami Review deployment ZIP. Add-on: supplied Claude Final Addon 
 | Price chart | TTWO, PEP and SPY; Sep 1–Dec 11 acquisition series plus separate Aug 3–Dec 11 derived alignment for six series. |
 | Risk and return | Short-window calculations; risk for the supplied holding only. |
 | Business fundamentals | Three-year data/charts and AI-assisted evidence; student assessments incomplete. |
-| Interactive DCF | Three scenarios; model values independently reconciled against workbook caches. Custom model, original class template absent. |
+| Interactive DCF | Three scenarios; model values independently reconciled against workbook caches. Student confirmed that the supplied Excel workbook was the class DCF template; original blank-template structure has not been independently compared. |
 | Credit and rates | Rating reporting date clarified; 1 pp stress; five Treasury observation points, not full daily series. |
 | Portfolio impact | 100% PEP replacement reduces historical position volatility; hypothetical mix separately shown. All holdings recovered, inferred initial equal weights, incomplete daily class prices. |
 | Model verification | Excel cache comparison and beta method explanation. No claim Excel was rerun. |
@@ -70,6 +70,6 @@ Final fresh Chromium check: ten sections render; desktop and 390px mobile layout
 - All three primary source pages accessed Dec 14, 2026 by AI for source cross-checking, not represented as the student's independent research.
 - Added TTWO correlation with other 15 holdings (0.190) on the same 28-return recent class sample. No DCF assumptions, price observations, verdicts or allocations changed.
 - Class portfolio uses recovered 16 distinct tickers and estimated weights; actual duplicated student positions are not independently confirmed. Longer price-history parameter requests were not accessible.
-- Original exact Sep 1 valuation multiples and complete August–December class history still not recovered. Teacher template not supplied. Student-authored verdict/log and source review remain independent-work requirements. Public video playback, duration and actual publication not verified.
+- Original exact Sep 1 valuation multiples and complete August–December class history still not recovered. Student confirmed on December 14 that the supplied Excel workbook was the DCF template received from class. Student-authored verdict/log and source review remain independent-work requirements. Public video playback, duration and actual publication not verified.
 
 Final Chromium check: local HTTP navigation was blocked by the environment; the exact HTML was rendered in memory. Ten sections, new earnings/Fed data, $160.01 base DCF, TTWO rest correlation 0.190, class risk before/after and zero-weight reset all rendered as expected. No uncaught JS errors, no horizontal overflow at 1440px or 390px. Remote playback and fonts remain unverified.

@@ -74,7 +74,7 @@ Brandon’s Treasury yield chart from an earlier market briefing inspired the cr
 
 ## Limitations and remaining student work
 
-August equity observations, full class portfolio weights, the teacher’s original DCF template and independently written student assessments were not supplied. The model uses a custom spreadsheet. The exact date of the Moody’s action and some historical multiples remain unverified. The public website, external fonts and video playback have not been tested on a hosted URL.
+At this development stage, August equity observations, full class portfolio weights and independently written student assessments were not supplied. On December 14, the student clarified that the supplied Excel workbook was the DCF template received from class. The exact date of the Moody’s action and some historical multiples remain unverified. The public website, external fonts and video playback have not been tested on a hosted URL.
 
 Student review: add original source-access dates, corrections personally identified and personal reflections before representing this as a student-maintained build log.
 
