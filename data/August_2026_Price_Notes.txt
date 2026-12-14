@@ -1,0 +1,17 @@
+August 3–31, 2026: 21 trading sessions. Unadjusted daily close values transcribed from Quiver Quant historical prices (retrieved Dec 13, 2026):
+https://www.quiverquant.com/stock/TTWO/historical-prices/
+https://www.quiverquant.com/stock/SPY/historical-prices/
+https://www.quiverquant.com/stock/XLC/historical-prices/
+https://www.quiverquant.com/stock/PG/historical-prices/
+https://www.quiverquant.com/stock/KO/historical-prices/
+https://www.quiverquant.com/stock/PEP/historical-prices/
+
+August_December_2026_Aligned_Prices.csv combines August closes rescaled by the existing September 1 adjusted-close / Quiver Quant September 1 raw-close factor, assuming no intervening August corporate actions, with the existing September–December project dataset unchanged. This is a derived alignment, not a fresh vendor adjusted-close download; confirm adjustment factors and corporate actions before final submission.
+September 1 remains acquisition date; full-window statistics are supplemental.
+Factors:
+TTWO    1.000000
+SPY     0.997519
+XLC     0.996753
+PG      0.993434
+KO      0.987386
+PEP     0.978968
