@@ -1,0 +1,18 @@
+{
+  "start": "2026-11-02",
+  "end": "2026-12-11",
+  "observations": 29,
+  "returns": 28,
+  "before": {
+    "volatility_pct": 29.644307825901173,
+    "beta": 0.9915618121546649
+  },
+  "after": {
+    "volatility_pct": 28.830483736605604,
+    "beta": 0.9681725802056192
+  },
+  "pep_corr_class": 0.1814956912081717,
+  "pep_corr_ex_tt": 0.11365879878892318,
+  "ttwo_weight_pct": 6.8039298543995335,
+  "class_since_purchase_price_return_pct": -1.6635642730559175
+}
